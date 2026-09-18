@@ -1,0 +1,165 @@
+[
+{
+  "id":"b2-louder-cities","lv":"B2","title":"Why Cities Are Getting Louder","zh":"城市為什麼越來越吵","tags":["城市","健康"],
+  "body":[
+    "Noise is the pollutant we have agreed to ignore. Air quality is measured hourly and reported on the evening news; noise is treated as a matter of manners, something to complain about rather than regulate. Yet the evidence linking chronic noise exposure to cardiovascular disease is now substantial enough that the World Health Organization treats it as a public health issue rather than a nuisance.",
+    "The mechanism is not mysterious. Sudden noise triggers a stress response — a small release of hormones, a slight rise in blood pressure. Repeated a few hundred times a night, in a bedroom facing a main road, this becomes a measurable long-term risk. Crucially, the response does not require you to wake up. People insist they have grown used to the traffic outside, and in terms of conscious annoyance they may be right; their arteries have not adapted.",
+    "Cities have grown louder for reasons that mostly look like progress. Deliveries arrive at all hours because we expect them to. Air conditioning units multiply as summers lengthen, and each one hums. Restaurants are designed with hard surfaces because concrete and steel photograph well, and the resulting reverberation makes conversation exhausting — which, incidentally, increases turnover, so the incentive runs the wrong way.",
+    "Electric vehicles were expected to solve much of this, and below about 30 km/h they do. Above that speed, most of the noise a car produces comes from tyres on the road surface, not from the engine, so a silent motor buys less than people hoped. The more effective interventions are duller: quieter road surfaces, lower speed limits, restrictions on night deliveries, and building codes that require decent glazing.",
+    "None of these make a good announcement. They are invisible when they work, which is the recurring problem with prevention. A city that has quietly resurfaced a road has nothing to show a camera, and a resident who sleeps better does not know why."
+  ],
+  "gloss":[
+    {"w":"pollutant","zh":"污染物"},
+    {"w":"chronic","zh":"長期的、慢性的"},
+    {"w":"cardiovascular","zh":"心血管的"},
+    {"w":"nuisance","zh":"擾人的小麻煩"},
+    {"w":"trigger","zh":"引發"},
+    {"w":"artery","zh":"動脈"},
+    {"w":"reverberation","zh":"回音、殘響"},
+    {"w":"turnover","zh":"翻桌率、周轉"},
+    {"w":"intervention","zh":"干預措施"},
+    {"w":"glazing","zh":"窗玻璃工程"}
+  ],
+  "quiz":[
+    {"q":"Why does the writer mention that people \"have grown used to\" traffic noise?","opts":["To show noise is harmless once you adapt","To contrast conscious habit with unchanged physical response","To argue that complaints are exaggerated","To explain why cities ignore noise laws"],"a":1,"why":"主觀上習慣了不代表生理反應消失：their arteries have not adapted。"},
+    {"q":"What does the writer say about electric vehicles?","opts":["They eliminate traffic noise","They only help at lower speeds","They are louder than petrol cars","They increase tyre noise"],"a":1,"why":"時速約 30 公里以下有效，超過之後主要噪音來自輪胎與路面。"},
+    {"q":"What does the restaurant example illustrate?","opts":["Diners prefer quiet rooms","An incentive that works against comfort","Concrete is cheaper than wood","Noise improves food quality"],"a":1,"why":"硬材質造成殘響、談話累人，反而提高翻桌率——誘因方向是反的。"},
+    {"q":"What is the \"recurring problem with prevention\"?","opts":["It costs too much","It is invisible when it succeeds","It requires new technology","It is unpopular with residents"],"a":1,"why":"預防有效時是看不見的，沒有畫面可以宣傳，睡得好的人也不知道原因。"}
+  ]
+},
+{
+  "id":"b2-free-app","lv":"B2","title":"The Economics of a Free App","zh":"免費 app 的經濟學","tags":["科技","商業"],
+  "body":[
+    "A free app is not a gift; it is a position in a market where attention is the scarce resource. Understanding which of several business models a given app has adopted tells you, fairly reliably, how it will behave towards you over time.",
+    "The advertising model needs engagement, because inventory is created by minutes spent inside the product. This does not make the designers villains, but it does mean that every decision is evaluated against a metric that rises when you stay. Features that would reduce time spent — a summary instead of an endless feed, a hard stop after twenty minutes — are structurally difficult to justify, even when everyone involved privately agrees they would be better for users.",
+    "The freemium model has a different logic. Revenue comes from a small minority who upgrade, often under five percent, which means the free tier exists mainly as a demonstration. Here the pressure is not to hold you but to make the limit felt at exactly the right moment: late enough that you are invested, early enough that you have not stopped caring.",
+    "The third model, increasingly common, is the one users understand least. The app is free because the company is buying market share with investors' money, and the price of that money is future growth. Nothing about the current experience is a promise. The generous free tier, the responsive support, the absence of ads — all of it is provisional, and the term for what happens later is a subject of some bitterness online.",
+    "The practical conclusion is not cynical. Plenty of free software is excellent and remains so for years. But it is worth asking, before you build a habit or store years of data somewhere, one question: who is paying for this, and what do they need from me? If the answer is nobody yet, that is not the same as nobody ever."
+  ],
+  "gloss":[
+    {"w":"scarce","zh":"稀缺的"},
+    {"w":"inventory","zh":"（廣告）可販賣的版位"},
+    {"w":"villain","zh":"壞人"},
+    {"w":"metric","zh":"衡量指標"},
+    {"w":"freemium","zh":"免費加值模式"},
+    {"w":"tier","zh":"層級、方案"},
+    {"w":"market share","zh":"市場占有率"},
+    {"w":"provisional","zh":"暫時的、非定案的"},
+    {"w":"cynical","zh":"憤世嫉俗的"}
+  ],
+  "quiz":[
+    {"q":"Why are time-reducing features hard to justify in an ad-funded app?","opts":["They are technically difficult","They reduce the metric the business depends on","Users dislike them","They breach advertising rules"],"a":1,"why":"廣告收入來自使用時間，任何減少停留時間的功能在結構上很難被通過。"},
+    {"q":"In the freemium model, what is the purpose of the free tier?","opts":["To earn most of the revenue","To serve as a demonstration that creates a well-timed limit","To collect user data","To satisfy regulators"],"a":1,"why":"收入來自少數升級者，免費版主要是展示，關鍵是限制出現的時機。"},
+    {"q":"What is the writer's warning about investor-funded apps?","opts":["They will certainly fail","The current experience is provisional, not a promise","Their software quality is poor","They always sell user data"],"a":1,"why":"目前的體驗是暫時的：Nothing about the current experience is a promise。"},
+    {"q":"What does \"nobody yet is not the same as nobody ever\" mean?","opts":["Free apps never charge","Someone will eventually need revenue from you","Investors are generous","Users should never pay"],"a":1,"why":"現在沒人向你收費，不代表永遠不會。"}
+  ]
+},
+{
+  "id":"b2-reading-the-room","lv":"B2","title":"Reading the Room","zh":"讀空氣","tags":["溝通","文化"],
+  "body":[
+    "In a meeting in Taipei, a manager says a proposal is \"interesting\" and asks whether the timeline has been fully considered. Everyone present understands that the proposal is dead. A visiting colleague from Chicago writes down that the feedback was positive and that he should send a revised timeline.",
+    "Anthropologists describe this difference in terms of high-context and low-context communication. In a high-context setting, meaning is carried by relationship, hierarchy, precedent and silence; the words are the smaller part of the message. In a low-context setting, the words are expected to carry the load, and anything unsaid is treated as genuinely unsaid.",
+    "Neither is more honest. A low-context colleague who says \"this won't work, here's why\" is being efficient and, by their own standards, respectful of your time. A high-context colleague who avoids a direct refusal is protecting a relationship that will outlast the project, and is also giving you an exit that costs you no face. Each finds the other faintly rude — one for bluntness, the other for evasion.",
+    "The practical difficulty is that mixed teams rarely name the difference. Instead they accumulate small misreadings. The direct speaker concludes that nobody will give them a straight answer; the indirect speaker concludes that their colleague cannot take a hint and must be handled carefully. Both then adjust, quietly and in opposite directions, which makes things worse.",
+    "What appears to help is embarrassingly mechanical. Decisions get written down and circulated, so that agreement has to survive contact with a sentence. Someone is given explicit permission to ask the stupid question — is this a yes? And crucially, silence stops being treated as data by either side, because in a mixed room it has no consistent meaning at all."
+  ],
+  "gloss":[
+    {"w":"proposal","zh":"提案"},
+    {"w":"hierarchy","zh":"層級關係"},
+    {"w":"precedent","zh":"先例"},
+    {"w":"refusal","zh":"拒絕"},
+    {"w":"face","zh":"面子"},
+    {"w":"bluntness","zh":"直言不諱"},
+    {"w":"evasion","zh":"迴避"},
+    {"w":"circulate","zh":"傳閱"},
+    {"w":"explicit","zh":"明確的"}
+  ],
+  "quiz":[
+    {"q":"What actually happened in the Taipei meeting?","opts":["The proposal was approved","The proposal was rejected indirectly","The timeline was the only problem","No decision was made"],"a":1,"why":"在場的人都懂 \"interesting\" 加上質疑時程等於否決。"},
+    {"q":"How does the writer judge the two styles?","opts":["Low-context is more honest","High-context is more polite","Neither is more honest; each has its own respect","Both are equally rude"],"a":2,"why":"Neither is more honest — 兩種各有其尊重對方的邏輯。"},
+    {"q":"What makes mixed teams worse over time?","opts":["They name the difference too often","They adjust in opposite directions without discussing it","They write too much down","They hire more managers"],"a":1,"why":"雙方各自默默往相反方向調整，誤讀就累積下去。"},
+    {"q":"Why should silence stop being treated as data?","opts":["It is impolite to be silent","In a mixed room it has no consistent meaning","Silence always means no","Meetings should be shorter"],"a":1,"why":"在混合團隊裡，沉默對不同人意義不同，因此不可靠。"}
+  ]
+},
+{
+  "id":"b2-repair-movement","lv":"B2","title":"The Right to Open Your Own Things","zh":"打開自己東西的權利","tags":["科技","消費"],
+  "body":[
+    "For most of the twentieth century, the assumption was that you could open what you owned. Radios came with circuit diagrams. Car manuals told you how to adjust the timing. Repair was a normal domestic skill, somewhere between cooking and driving.",
+    "That assumption has quietly reversed. Devices are sealed with adhesive rather than screws, and replacement parts are sold only to authorised partners. Some manufacturers have gone further and paired components to a specific unit in software, so that fitting a genuine part harvested from another identical device produces a warning, or disables a feature. The part is correct; the serial number is not.",
+    "Manufacturers defend these practices on grounds of safety, security and quality control, and the arguments are not empty. A badly fitted battery is a genuine hazard, and a sensor calibrated for one camera really can misbehave in another. But the same measures happen to make independent repair uneconomic, and it is difficult to establish which motive is doing the work.",
+    "Legislators in several jurisdictions have begun to intervene, with rules requiring that spare parts, tools and documentation be made available at reasonable prices for a period of years. Early evidence suggests the effect is smaller than campaigners hoped and larger than industry predicted: designs have started to change, partly because a repairability score printed next to the price turns out to influence buyers.",
+    "The deeper argument is not about screws. Ownership has traditionally included the right to understand and modify the thing owned. A product that can only be maintained by its maker is closer to a subscription with a large deposit, and the language we use — buying a phone — has not yet caught up with what is actually being sold."
+  ],
+  "gloss":[
+    {"w":"circuit diagram","zh":"電路圖"},
+    {"w":"adhesive","zh":"黏著劑"},
+    {"w":"authorised","zh":"經授權的"},
+    {"w":"harvest","zh":"（從舊機）拆取"},
+    {"w":"hazard","zh":"危險"},
+    {"w":"calibrate","zh":"校準"},
+    {"w":"uneconomic","zh":"不划算的"},
+    {"w":"jurisdiction","zh":"司法管轄區"},
+    {"w":"deposit","zh":"押金"}
+  ],
+  "quiz":[
+    {"q":"What is unusual about software-paired components?","opts":["They are cheaper","A genuine part can still be rejected","They cannot be manufactured","They improve battery life"],"a":1,"why":"零件本身是原廠的，但序號不對就會警告或關閉功能。"},
+    {"q":"How does the writer treat the manufacturers' arguments?","opts":["As entirely false","As not empty but hard to separate from commercial motives","As legally binding","As the main reason for legislation"],"a":1,"why":"the arguments are not empty，但同樣措施剛好讓獨立維修不划算，動機難以區分。"},
+    {"q":"What did the repairability score affect?","opts":["Manufacturing costs","Buyers' choices, and therefore designs","Repair shop licences","Warranty length"],"a":1,"why":"標在價格旁邊的可修復性評分會影響買家，因此設計開始改變。"},
+    {"q":"What is the \"deeper argument\"?","opts":["Screws are better than glue","Ownership should include the right to understand and modify","Repair should be free","Subscriptions are dishonest"],"a":1,"why":"最後一段把問題提升到「所有權」的定義。"}
+  ]
+},
+{
+  "id":"b2-algorithmic-news","lv":"B2","title":"When the Feed Chooses the News","zh":"當演算法決定你看到的新聞","tags":["媒體","科技"],
+  "body":[
+    "An editor who puts a story on the front page can be asked why. The answer may be poor, but it exists, it is attributable, and it can be argued with in public. A ranking system that places the same story at the top of ten million feeds has no equivalent obligation, and often no single person who could answer the question even if asked.",
+    "This is not because the engineers are hiding something. Modern ranking involves a model trained on behavioural signals, optimising a composite objective, and the reason any particular item ranked highly is genuinely difficult to state in a sentence. Explanation after the fact is possible but approximate. The system is not lying when it says it does not know; it is describing its own architecture.",
+    "The consequences are frequently misdescribed. The popular account is that algorithms trap each user in a bubble of agreeable opinion. The measured picture is messier: audiences reached through feeds are often exposed to a wider range of sources than people who read one newspaper, but the material that travels furthest within any group tends to be the material that provokes, and outrage about the other side circulates more efficiently than the other side's actual arguments.",
+    "There is also a quieter structural effect. Because distribution is rented rather than owned, publishers write for the ranking system, and the ranking system changes without notice. A change to a recommendation weight can halve a newsroom's traffic in a week, which shapes what gets commissioned long before any question of censorship arises.",
+    "Proposed remedies split into two families: transparency, which asks platforms to disclose how ranking works and to permit outside audits, and structural change, which reduces how much any single ranking decision matters. The second is harder and less popular, and is probably the one that would make a difference."
+  ],
+  "gloss":[
+    {"w":"attributable","zh":"可歸屬於某人的"},
+    {"w":"obligation","zh":"義務"},
+    {"w":"composite","zh":"綜合的、複合的"},
+    {"w":"approximate","zh":"近似的"},
+    {"w":"provoke","zh":"挑起情緒"},
+    {"w":"outrage","zh":"公憤"},
+    {"w":"commission","zh":"委託製作（稿件）"},
+    {"w":"censorship","zh":"審查"},
+    {"w":"audit","zh":"稽核"}
+  ],
+  "quiz":[
+    {"q":"What is the key difference between an editor and a ranking system?","opts":["The editor is slower","The editor's decision is attributable and can be argued with","The system is more accurate","The editor reaches more people"],"a":1,"why":"編輯的決定有人可以負責、可以被公開質疑；排序系統往往沒有對應的義務或對象。"},
+    {"q":"How does the writer correct the \"bubble\" account?","opts":["Bubbles do not exist","Feeds may widen sources, but provocative material travels furthest","Newspapers are worse","Users choose their own bubbles"],"a":1,"why":"實測較混亂：來源可能更廣，但傳最遠的是最能激起情緒的內容。"},
+    {"q":"What does \"distribution is rented rather than owned\" imply for publishers?","opts":["They pay platforms directly","Their traffic can collapse when ranking changes","They cannot publish online","They must hire more editors"],"a":1,"why":"推薦權重一改，一週內流量可能腰斬，這在任何審查問題之前就已經影響選題。"},
+    {"q":"Which remedy does the writer think would matter more?","opts":["Transparency","Structural change","Both equally","Neither"],"a":1,"why":"作者說第二種（結構性改變）較難也較不受歡迎，但大概才是有效的。"}
+  ]
+},
+{
+  "id":"b2-second-language-self","lv":"B2","title":"The Person You Are in Another Language","zh":"你在另一個語言裡的樣子","tags":["語言","心理"],
+  "body":[
+    "Bilingual speakers report, with striking consistency, that they feel like slightly different people in each of their languages. This has been dismissed as romantic nonsense often enough that it is worth noting the experimental literature broadly supports it, though not for the reason usually assumed.",
+    "One line of research concerns moral judgement. Presented with the classic dilemma in which one person must be sacrificed to save five, participants working in a foreign language are more likely to choose the coldly utilitarian option than when the same problem is posed in their mother tongue. The favoured explanation is that emotional language is learned in context, and the taboo words and moral reflexes of a later language sit at a slight distance. That distance is not wisdom; it is anaesthetic.",
+    "A second line concerns self-presentation. Personality inventories completed in a second language tend to shift towards the norms of the culture associated with it — a phenomenon called cultural frame switching. Part of this is genuine adaptation. Part is simply constraint: with a smaller vocabulary you make blunter, more assertive statements, because the hedges and qualifications you would reach for at home are not available. Learners often mistake their own limited range for a change in character.",
+    "There is a cost that language courses rarely mention. Operating in a second language for long periods is tiring, and the fatigue falls unevenly on exactly the activities that require nuance: disagreeing politely, being funny, comforting someone, negotiating. Competent professionals routinely find themselves rated as less warm in their second language, having spent all available capacity on being correct.",
+    "The consoling finding is that the effect fades with exposure rather than with instruction. As a language becomes the medium of ordinary emotional life — arguments, jokes, apologies, boredom — the distance closes. You do not learn your way back to yourself. You live your way back."
+  ],
+  "gloss":[
+    {"w":"bilingual","zh":"雙語的"},
+    {"w":"dismiss","zh":"駁斥、不予理會"},
+    {"w":"dilemma","zh":"兩難"},
+    {"w":"utilitarian","zh":"功利主義的"},
+    {"w":"taboo","zh":"禁忌的"},
+    {"w":"anaesthetic","zh":"麻醉劑"},
+    {"w":"assertive","zh":"直接強勢的"},
+    {"w":"hedge","zh":"模糊保留的說法"},
+    {"w":"nuance","zh":"細微差別"}
+  ],
+  "quiz":[
+    {"q":"What happens in moral dilemmas posed in a foreign language?","opts":["People refuse to answer","People choose the utilitarian option more often","People become more emotional","Results are unchanged"],"a":1,"why":"外語作答時更傾向冷靜的功利選項，因為情緒距離較遠。"},
+    {"q":"How does the writer describe that emotional distance?","opts":["As wisdom","As anaesthetic","As maturity","As bias"],"a":1,"why":"That distance is not wisdom; it is anaesthetic — 是麻痺，不是智慧。"},
+    {"q":"Why might learners seem blunter in a second language?","opts":["They are more confident","They lack the hedges and qualifications they would use at home","They copy native speakers","They dislike politeness"],"a":1,"why":"詞彙有限，講不出母語裡那些緩衝與保留的說法。"},
+    {"q":"What closes the gap, according to the final paragraph?","opts":["Formal instruction","Living ordinary emotional life in the language","Translation practice","Studying grammar"],"a":1,"why":"the effect fades with exposure rather than with instruction — You live your way back。"}
+  ]
+}
+]

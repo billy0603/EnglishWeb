@@ -1,0 +1,202 @@
+[
+{
+  "id":"b1-convenience-store","lv":"B1","title":"The Store That Never Closes","zh":"不關門的那家店","tags":["社會","台灣"],
+  "body":[
+    "In most countries, a convenience store sells drinks, snacks and cigarettes. In Taiwan, it does considerably more than that. You can pay your electricity bill, collect a parcel, print a document, buy a train ticket, drop off your laundry, and sit down with a hot coffee — all before eight in the morning.",
+    "There are roughly 13,000 of these stores on an island smaller than the Netherlands. In parts of Taipei you can stand on a corner and see three of them at once. Foreign visitors find this funny at first, and then, after about a week, they find it impossible to live without.",
+    "The reason is partly geography. Taiwanese cities are dense, so a small shop can survive on the traffic from a single block. But the deeper reason is that the stores kept saying yes. When banks were slow, the stores added bill payments. When online shopping grew, they became pick-up points. Each new service made the store harder to replace.",
+    "There is a cost to this convenience. Staff handle dozens of different tasks for modest pay, and the job has a reputation for being exhausting. A cashier in Taipei once told a reporter that she had been asked, in one shift, to heat a lunchbox, tape a parcel, find a lost cat on the security camera, and explain a tax form.",
+    "Still, when a typhoon is coming and every other shutter on the street is down, the light is always on in one place. That is not nothing."
+  ],
+  "gloss":[
+    {"w":"convenience store","zh":"便利商店"},
+    {"w":"parcel","zh":"包裹"},
+    {"w":"laundry","zh":"待洗衣物、洗衣店"},
+    {"w":"dense","zh":"密集的"},
+    {"w":"replace","zh":"取代"},
+    {"w":"modest","zh":"不高的、適度的"},
+    {"w":"exhausting","zh":"累人的"},
+    {"w":"shutter","zh":"鐵捲門"}
+  ],
+  "quiz":[
+    {"q":"According to the writer, why did the stores become so useful?","opts":["The government ordered it","They kept adding services others were slow to offer","They are cheaper than banks","Tourists asked for it"],"a":1,"why":"銀行慢的時候他們接了帳單，網購起來的時候他們變成取貨點——「一直說 yes」讓自己難以被取代。"},
+    {"q":"What does \"they find it impossible to live without\" suggest?","opts":["Visitors dislike the stores","Visitors quickly become dependent on them","The stores are too expensive","The stores are hard to find"],"a":1,"why":"先覺得好笑，一週後就離不開了——變得依賴。"},
+    {"q":"What is the writer's attitude to the cost of convenience?","opts":["He ignores it","He mentions it honestly but still values the stores","He thinks the stores should close","He blames the customers"],"a":1,"why":"作者點出店員負擔重、薪水不高，但最後仍肯定颱風夜那盞燈的價值。"}
+  ]
+},
+{
+  "id":"b1-bubble-tea","lv":"B1","title":"How Bubble Tea Escaped Taichung","zh":"珍珠奶茶怎麼離開台中的","tags":["飲食","文化"],
+  "body":[
+    "Two teahouses in Taichung both claim to have invented bubble tea in the 1980s, and neither can prove it. One story involves a shop manager pouring her dessert into her tea during a boring staff meeting. The other involves a product manager experimenting with cold tea and tapioca balls. Both stories are probably a little true and a little improved.",
+    "What is certain is that nobody patented it. If the drink had been protected, it might have stayed a local speciality. Instead the recipe spread freely: first across Taiwan, then to Chinese communities abroad, and eventually into shopping malls in cities where nobody could point to Taichung on a map.",
+    "The drink changed as it travelled. In Japan it became less sweet. In the United States it grew larger and gained fruit syrups. In parts of Southeast Asia it absorbed local ingredients such as grass jelly and durian. Purists complain about this, but adaptation is exactly why the drink survived.",
+    "There is one detail that most people miss. The straw matters. A normal straw is too narrow for tapioca, so the wide straw had to be manufactured and distributed alongside the drink. An entire supply chain grew around a piece of plastic that exists for one purpose.",
+    "These days that straw is a problem rather than an achievement, and shops are testing paper and metal versions. The drink will adapt again. It always has."
+  ],
+  "gloss":[
+    {"w":"claim","zh":"聲稱"},
+    {"w":"tapioca","zh":"樹薯粉、粉圓原料"},
+    {"w":"patent","zh":"申請專利"},
+    {"w":"speciality","zh":"特產、招牌"},
+    {"w":"absorb","zh":"吸收、納入"},
+    {"w":"purist","zh":"純粹主義者"},
+    {"w":"adaptation","zh":"改良、適應"},
+    {"w":"supply chain","zh":"供應鏈"}
+  ],
+  "quiz":[
+    {"q":"Why does the writer say it matters that nobody patented the drink?","opts":["It made the inventors poor","The recipe could spread freely","It caused legal problems","It kept the price low"],"a":1,"why":"沒有專利保護，配方才能自由流傳出去，否則可能只是地方特產。"},
+    {"q":"How does the writer view the changes made in other countries?","opts":["As a betrayal of the original","As the reason the drink survived","As a marketing mistake","As proof Taiwan lost control"],"a":1,"why":"adaptation is exactly why the drink survived — 作者認為改良是存活的原因。"},
+    {"q":"What point does the writer make about the wide straw?","opts":["It was invented before the drink","A whole supply chain grew around one small object","It is cheaper than a normal straw","It was designed in Japan"],"a":1,"why":"為了一個只有單一用途的塑膠製品，長出了一整條供應鏈。"}
+  ]
+},
+{
+  "id":"b1-tool-library","lv":"B1","title":"The Library That Lends Drills","zh":"借電鑽的圖書館","tags":["社會","消費"],
+  "body":[
+    "The average electric drill is used for about thirteen minutes in its entire life. It spends the rest of its existence in a cupboard, slowly becoming an object you feel guilty about.",
+    "A tool library takes this seriously. It looks like an ordinary library, except the shelves hold sanders, ladders, tents, sewing machines and pressure washers. You pay a small annual fee, you borrow what you need, and you bring it back. Some of these libraries now hold several thousand items.",
+    "The idea is not new — the first ones appeared in the 1970s — but it has grown quickly in the last decade, for two reasons. Housing has become smaller, so storage is expensive. And people have become more suspicious of owning things they rarely use.",
+    "Running one is harder than it sounds. Tools break, and unlike books, a broken tool can injure someone. Volunteers need to inspect returns, sharpen blades and keep records. Insurance is complicated. The libraries that last are the ones that treat maintenance as the main job rather than an afterthought.",
+    "The unexpected result, according to several organisers, is social rather than practical. People come in for a drill and stay for twenty minutes, because someone at the desk knows how to use it and is willing to show them. The tool is the excuse. The knowledge is the collection."
+  ],
+  "gloss":[
+    {"w":"drill","zh":"電鑽"},
+    {"w":"guilty","zh":"有罪惡感的"},
+    {"w":"annual fee","zh":"年費"},
+    {"w":"suspicious of","zh":"對…感到懷疑"},
+    {"w":"injure","zh":"使受傷"},
+    {"w":"maintenance","zh":"維護、保養"},
+    {"w":"afterthought","zh":"事後才想到的事"},
+    {"w":"excuse","zh":"藉口"}
+  ],
+  "quiz":[
+    {"q":"Why does the writer mention thirteen minutes?","opts":["To show drills break quickly","To show how little a drill is actually used","To show how long borrowing takes","To show drills are cheap"],"a":1,"why":"一支電鑽一生只用十三分鐘，說明「擁有」有多浪費。"},
+    {"q":"According to the writer, what makes a tool library survive?","opts":["Low fees","A large collection","Treating maintenance as the main job","Government support"],"a":2,"why":"The libraries that last are the ones that treat maintenance as the main job。"},
+    {"q":"What does \"The tool is the excuse. The knowledge is the collection\" mean?","opts":["Tools are less valuable than books","The real value is the advice people share","Members should not borrow tools","Knowledge should be free"],"a":1,"why":"人們為了借工具而來，留下來是因為有人願意教——真正的館藏是知識。"}
+  ]
+},
+{
+  "id":"b1-sleep-schedule","lv":"B1","title":"The Myth of the Early Riser","zh":"早起的人比較優秀？","tags":["科普","習慣"],
+  "body":[
+    "We are told that successful people wake at five. Books are written about it. But sleep researchers describe something less flattering to the early riser: your preferred sleep timing is largely inherited, and arguing with it is like arguing with your height.",
+    "Roughly speaking, people fall along a range. Some are genuinely alert at six in the morning and useless by nine at night. Others do their best thinking at eleven in the evening. Most of us sit somewhere in the middle, and our position shifts with age — teenagers drift later, older adults drift earlier.",
+    "The problem is that schools and offices are built for one type. A late chronotype forced to start at eight is not lazy; they are working while a part of their body still thinks it is night. Studies of shift workers show measurable costs: more errors, more accidents, worse health over decades.",
+    "Some employers have started to take this seriously by allowing flexible start times, and a few schools have moved their first class later. Where this has been tried, attendance and test scores have generally improved.",
+    "None of this means you can sleep until noon and call it biology. Sleep length still matters, and so does regularity. But the moral tone around waking early deserves to be retired. Waking at five is not a virtue. For some people, it is simply a fact, and for others it is a slow injury."
+  ],
+  "gloss":[
+    {"w":"flattering","zh":"讓人有面子的、好聽的"},
+    {"w":"inherited","zh":"遺傳來的"},
+    {"w":"alert","zh":"清醒警覺的"},
+    {"w":"chronotype","zh":"生理時型（作息傾向）"},
+    {"w":"measurable","zh":"可測量的"},
+    {"w":"attendance","zh":"出席率"},
+    {"w":"regularity","zh":"規律性"},
+    {"w":"virtue","zh":"美德"}
+  ],
+  "quiz":[
+    {"q":"What comparison does the writer use for sleep timing?","opts":["Arguing with the weather","Arguing with your height","Arguing with your boss","Arguing with a child"],"a":1,"why":"arguing with it is like arguing with your height — 強調大半是天生的。"},
+    {"q":"What happened where schools started later?","opts":["Nothing changed","Attendance and scores generally improved","Students slept less","Teachers objected"],"a":1,"why":"文章說出席率與成績普遍有改善。"},
+    {"q":"What is the writer's conclusion?","opts":["Everyone should wake at five","Waking early is a moral virtue","Early waking is a fact for some and harmful for others","Sleep length does not matter"],"a":2,"why":"最後一段：對某些人是事實，對某些人是「a slow injury」。"}
+  ]
+},
+{
+  "id":"b1-wrong-bug","lv":"B1","title":"The Engineer Who Fixed the Wrong Bug","zh":"修錯 bug 的工程師","tags":["工作","科技"],
+  "body":[
+    "A payment system was failing for about one user in every two thousand. The error message said the card had been declined. The engineer on duty assumed the payment provider was at fault, and spent two days building a retry mechanism to handle it.",
+    "The retries worked beautifully. The failure rate dropped. Everyone was pleased, and the ticket was closed.",
+    "Three weeks later, a support agent noticed that a handful of customers had been charged twice. Not many — a few dozen. The retry mechanism had been retrying payments that had, in fact, already succeeded. The original error message had been wrong: the card was fine, and the response had simply arrived too late.",
+    "The engineer had fixed a real problem. It just wasn't the problem. And because the fix was clever, nobody questioned whether the diagnosis was correct.",
+    "The lesson that gets repeated afterwards is usually \"read the logs more carefully\", which is fair but not very useful. The more uncomfortable lesson is about incentives. Building a retry mechanism is interesting work that looks impressive in a review. Spending two days proving that the error message is lying looks like two days with nothing to show. Teams get the debugging they reward."
+  ],
+  "gloss":[
+    {"w":"decline","zh":"（信用卡）被拒絕"},
+    {"w":"on duty","zh":"值班中"},
+    {"w":"at fault","zh":"有過失、該負責"},
+    {"w":"retry","zh":"重試"},
+    {"w":"charge","zh":"收費、扣款"},
+    {"w":"diagnosis","zh":"診斷、判斷病因"},
+    {"w":"incentive","zh":"誘因、激勵"},
+    {"w":"reward","zh":"獎勵"}
+  ],
+  "quiz":[
+    {"q":"What was actually wrong?","opts":["The cards were being declined","The response arrived late, so the error message was misleading","The retry code had a typo","Customers entered wrong numbers"],"a":1,"why":"卡片其實沒問題，只是回應太慢，錯誤訊息在說謊。"},
+    {"q":"What did the retry mechanism cause?","opts":["More declined cards","Some customers being charged twice","The system to crash","Slower payments"],"a":1,"why":"它重試了其實已經成功的付款，造成重複扣款。"},
+    {"q":"What is the \"uncomfortable lesson\"?","opts":["Engineers should read logs","Clever fixes are always wrong","Teams reward impressive work over careful diagnosis","Support agents should test more"],"a":2,"why":"Teams get the debugging they reward — 是誘因結構的問題，不只是個人粗心。"}
+  ]
+},
+{
+  "id":"b1-typhoon-day","lv":"B1","title":"Waiting for the Typhoon Announcement","zh":"等颱風假的那個晚上","tags":["生活","台灣"],
+  "body":[
+    "By eight in the evening, nobody in Taiwan is talking about the wind. They are talking about the announcement.",
+    "Each city and county decides separately whether work and school are suspended the next day, and the decisions are released in the evening, one by one, on television and social media. The rules involve wind speed and rainfall thresholds, but the outcome still feels like a lottery, especially if you live in one city and work in another.",
+    "The mayor who announces a day off when the storm turns out to be mild will be mocked online for weeks. The mayor who refuses one and then watches the rain arrive will face something considerably worse than mockery. Neither error is forgiven quickly, which explains why the announcements arrive so late: nobody wants to commit before the data does.",
+    "For students the wait is pure hope. For parents it is logistics — a day off school is not a day off work. For anyone paid by the hour, a suspension can mean lost income rather than rest, which is a part of the story that the celebration online tends to skip.",
+    "Then the notification arrives. Half the island cheers, the other half complains about unfairness, and the wind, which has been the actual subject all along, keeps rising outside the window."
+  ],
+  "gloss":[
+    {"w":"suspend","zh":"停止、暫停（上班上課）"},
+    {"w":"threshold","zh":"門檻、臨界值"},
+    {"w":"lottery","zh":"抽籤、樂透"},
+    {"w":"mock","zh":"嘲笑"},
+    {"w":"forgiven","zh":"被原諒的"},
+    {"w":"commit","zh":"承諾、做出決定"},
+    {"w":"logistics","zh":"安排調度的問題"},
+    {"w":"unfairness","zh":"不公平"}
+  ],
+  "quiz":[
+    {"q":"Why do the announcements come late?","opts":["The data is hard to collect","Officials fear being blamed for a wrong call","Television schedules require it","The law requires an evening release"],"a":1,"why":"兩種錯誤都不會被原諒，所以沒人想在數據明朗前先表態。"},
+    {"q":"What point does the writer make about hourly workers?","opts":["They enjoy typhoon days most","A suspension can mean lost income","They are not affected","They must still travel to work"],"a":1,"why":"對時薪者來說停班可能是收入損失，不是休息。"},
+    {"q":"What is the effect of the last sentence?","opts":["It explains the rules","It reminds us the storm itself was the real subject","It criticises the mayor","It predicts the weather"],"a":1,"why":"大家在吵公平不公平，真正的主角——風——始終在窗外變強。"}
+  ]
+},
+{
+  "id":"b1-four-day-week","lv":"B1","title":"Four Days, Same Pay","zh":"一週四天，薪水不變","tags":["工作","社會"],
+  "body":[
+    "The four-day week has moved from a slogan to something companies actually test. In the largest trials, staff work about 80 percent of their previous hours for 100 percent of their previous pay, on the condition that output does not fall.",
+    "The published results have been surprisingly consistent. Most participating companies chose to keep the policy after the trial ended. Reported burnout fell, and the number of staff leaving dropped sharply. Revenue, in most cases, stayed flat or rose slightly.",
+    "Sceptics raise two fair objections. First, the companies that volunteer for such trials are unusual — often small, often knowledge-based, and already interested in reform. Second, some of the reported gains may come from cutting waste that could have been cut anyway. If a trial removes four hours of pointless meetings a week, the lesson may be about meetings rather than about the calendar.",
+    "The harder cases are the ones rarely discussed. A hospital ward, a bus route or a restaurant kitchen cannot simply compress its output into four days; covering the fifth day requires hiring, which costs money that a software company saving on meetings does not have to find.",
+    "So the honest summary is narrower than the headlines. For a certain kind of office, the four-day week appears to work and to be popular. Whether it can reach the jobs where exhaustion is worst remains genuinely unproven."
+  ],
+  "gloss":[
+    {"w":"slogan","zh":"口號"},
+    {"w":"trial","zh":"試辦、試驗"},
+    {"w":"output","zh":"產出"},
+    {"w":"burnout","zh":"職業倦怠"},
+    {"w":"revenue","zh":"營收"},
+    {"w":"sceptic","zh":"懷疑論者"},
+    {"w":"objection","zh":"反對意見"},
+    {"w":"compress","zh":"壓縮"}
+  ],
+  "quiz":[
+    {"q":"What condition applies in these trials?","opts":["Pay is reduced by 20 percent","Output must not fall","Staff must work weekends","Only managers take part"],"a":1,"why":"80% 工時、100% 薪水，前提是產出不能下降。"},
+    {"q":"What is the sceptics' first objection?","opts":["The results were not published","Volunteering companies are unusual","Staff worked longer secretly","Customers complained"],"a":1,"why":"自願參加試辦的公司多半是小型、知識型、本來就想改革的公司，不能代表全體。"},
+    {"q":"Why are hospitals and restaurants harder cases?","opts":["Their staff work less","Covering the fifth day requires costly hiring","They have no meetings to cut","Their revenue is fixed"],"a":1,"why":"這類工作無法把產出壓縮到四天，第五天要有人補，就得花錢招人。"}
+  ]
+},
+{
+  "id":"b1-language-after-thirty","lv":"B1","title":"Starting a Language After Thirty","zh":"三十歲後才開始學語言","tags":["學習","科普"],
+  "body":[
+    "There is a comfortable belief that adults cannot learn languages properly. It is comfortable because it removes responsibility. The research supports a much narrower version of the claim.",
+    "Pronunciation is the part that really does get harder. Learners who begin after puberty rarely lose their accent completely, and no amount of motivation reliably fixes this. But accent and comprehensibility are different things. Being clearly understood is achievable at any age; sounding indistinguishable from a native speaker mostly is not, and matters far less than learners assume.",
+    "In almost every other area, adults have advantages. They can use grammatical explanations, which are wasted on a four-year-old. They can read. They can manage their own study, notice their errors, and deliberately practise the same difficult structure fifty times, which no child would tolerate.",
+    "What adults lack is not capacity but hours, and a particular kind of permission. A child spends thousands of hours surrounded by the language and is expected to sound ridiculous while learning it. An adult gets four hours a week and feels humiliated by every mistake in front of colleagues.",
+    "Seen that way, the useful question is not whether you are too old. It is whether you can arrange enough hours, and tolerate sounding foolish for long enough to get through them."
+  ],
+  "gloss":[
+    {"w":"puberty","zh":"青春期"},
+    {"w":"motivation","zh":"動機"},
+    {"w":"comprehensibility","zh":"能否被聽懂"},
+    {"w":"indistinguishable","zh":"分辨不出差異的"},
+    {"w":"deliberately","zh":"刻意地"},
+    {"w":"tolerate","zh":"容忍"},
+    {"w":"capacity","zh":"能力、容量"},
+    {"w":"humiliated","zh":"感到羞辱的"}
+  ],
+  "quiz":[
+    {"q":"Which part genuinely gets harder with age?","opts":["Grammar","Reading","Pronunciation","Vocabulary"],"a":2,"why":"發音是真的變難，青春期後開始學的人很少能完全去掉口音。"},
+    {"q":"What advantage do adults have over children?","opts":["More hours of exposure","They can use explanations and manage their own practice","They make fewer mistakes","They have better hearing"],"a":1,"why":"成人能利用文法解釋、能自我管理、願意重複練同一個結構五十次。"},
+    {"q":"What does the writer say adults lack?","opts":["Ability","Hours and permission to sound foolish","Interest","Good teachers"],"a":1,"why":"not capacity but hours, and a particular kind of permission。"}
+  ]
+}
+]

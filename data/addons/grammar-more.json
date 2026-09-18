@@ -1,0 +1,1838 @@
+{
+ "L1": [
+  {
+   "t": "Possessives: 's and of",
+   "zh": "所有格：'s 與 of",
+   "points": [
+    "人與動物用 <code>'s</code>：<code>Amy's desk</code>、<code>the dog's tail</code>。複數已經有 s 就只加撇號：<code>the students' reports</code>。",
+    "沒有生命的東西多半用 <code>of</code>：<code>the end of the meeting</code>（不說 the meeting's end）。組織、國家、時間是例外，兩種都行：<code>the company's policy</code>。",
+    "<b>所有格代名詞後面不加名詞</b>：<code>This is mine</code>，不是 this is my。而 <code>its</code> 沒有撇號，<code>it's</code> 是 it is。"
+   ],
+   "ex": [
+    {
+     "en": "I borrowed my colleague's charger.",
+     "zh": "我借了同事的充電器。",
+     "note": "人 → 's"
+    },
+    {
+     "en": "Please check the title of the report.",
+     "zh": "請確認報告的標題。",
+     "note": "無生命 → of"
+    },
+    {
+     "en": "That desk is hers, not mine.",
+     "zh": "那張桌子是她的，不是我的。",
+     "note": "所有格代名詞後面不接名詞"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "This is the ___ report.",
+     "o": [
+      "manager's",
+      "managers",
+      "manager of",
+      "manager"
+     ],
+     "a": 0,
+     "why": "人的所有格用 <code>'s</code>。"
+    },
+    {
+     "q": "We are still waiting for the ___ .",
+     "o": [
+      "meeting's result",
+      "result of the meeting",
+      "meeting result's",
+      "results meeting"
+     ],
+     "a": 1,
+     "why": "無生命的東西用 <code>of</code> 比較自然。"
+    },
+    {
+     "q": "The company changed ___ logo last year.",
+     "o": [
+      "it's",
+      "its",
+      "its'",
+      "it is"
+     ],
+     "a": 1,
+     "why": "<code>its</code> 是所有格，沒有撇號；<code>it's</code> 是 it is。"
+    }
+   ]
+  },
+  {
+   "t": "Some, any and no",
+   "zh": "some / any / no 怎麼選",
+   "points": [
+    "肯定句用 <code>some</code>，否定與疑問用 <code>any</code>：<code>I have some questions</code> / <code>Do you have any questions?</code>",
+    "<b>請求與邀約是例外</b>，用 <code>some</code> 才客氣：<code>Would you like some coffee?</code>、<code>Could I have some water?</code>",
+    "<code>no</code> ＝ not any，但一個句子只能有一個否定：<code>I have no idea</code>（不是 I don't have no idea）。"
+   ],
+   "ex": [
+    {
+     "en": "There are some messages for you.",
+     "zh": "有幾則訊息給你。",
+     "note": "肯定句用 some"
+    },
+    {
+     "en": "Do you have any experience with this system?",
+     "zh": "你有用過這個系統嗎？",
+     "note": "疑問句用 any"
+    },
+    {
+     "en": "Would you like some help with that?",
+     "zh": "需要我幫忙嗎？",
+     "note": "邀約用 some 才客氣"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "I didn't get ___ replies.",
+     "o": [
+      "some",
+      "any",
+      "no",
+      "none"
+     ],
+     "a": 1,
+     "why": "否定句用 <code>any</code>。"
+    },
+    {
+     "q": "Would you like ___ tea?",
+     "o": [
+      "any",
+      "some",
+      "no",
+      "a"
+     ],
+     "a": 1,
+     "why": "邀約是 some 的例外，用 <code>some</code> 才客氣。"
+    },
+    {
+     "q": "Sorry, we have ___ rooms available tonight.",
+     "o": [
+      "not any",
+      "no",
+      "any not",
+      "none of"
+     ],
+     "a": 1,
+     "why": "兩個選項都對，但空格只有一個詞，<code>no</code> ＝ not any。"
+    }
+   ]
+  },
+  {
+   "t": "Adverbs: form and position",
+   "zh": "副詞：怎麼變、放哪裡",
+   "points": [
+    "多數副詞是形容詞加 <code>-ly</code>：<code>quick → quickly</code>、<code>easy → easily</code>。但 <code>fast / hard / late / early</code> 本身就是副詞，加 ly 意思會變（<code>hardly</code> 是「幾乎不」）。",
+    "<b>方式副詞放句尾</b>：<code>She explained it clearly</code>。不要插在動詞和受詞中間（不說 explained clearly it）。",
+    "<code>good</code> 是形容詞、<code>well</code> 是副詞：<code>He speaks English well</code>，不是 speaks good。"
+   ],
+   "ex": [
+    {
+     "en": "He answered the question politely.",
+     "zh": "他很有禮貌地回答了問題。",
+     "note": "方式副詞放句尾"
+    },
+    {
+     "en": "She works hard, but she hardly complains.",
+     "zh": "她很努力，但幾乎不抱怨。",
+     "note": "hard 與 hardly 完全不同"
+    },
+    {
+     "en": "The presentation went well.",
+     "zh": "簡報進行得很順利。",
+     "note": "動詞後面要用 well"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "She handled the complaint ___ .",
+     "o": [
+      "careful",
+      "carefully",
+      "care",
+      "carefulness"
+     ],
+     "a": 1,
+     "why": "修飾動詞 handled 要用副詞 <code>carefully</code>。"
+    },
+    {
+     "q": "He speaks Japanese ___ .",
+     "o": [
+      "good",
+      "well",
+      "goodly",
+      "best"
+     ],
+     "a": 1,
+     "why": "修飾動詞用 <code>well</code>，good 是形容詞。"
+    },
+    {
+     "q": "I ___ ever use that app.",
+     "o": [
+      "hard",
+      "hardly",
+      "hardness",
+      "harder"
+     ],
+     "a": 1,
+     "why": "<code>hardly ever</code> 是「幾乎不曾」，hard 是「努力地」。"
+    }
+   ]
+  },
+  {
+   "t": "This, that, these, those",
+   "zh": "this / that / these / those",
+   "points": [
+    "近的用 <code>this / these</code>，遠的用 <code>that / those</code>；單數 this / that，複數 these / those。",
+    "講電話時介紹自己用 <code>This is…</code>，問對方用 <code>Who's calling?</code>（不說 I am / who are you）。",
+    "<code>that / those</code> 也能指剛提過的事：<code>That's a good point</code>、<code>Those were the days</code>。"
+   ],
+   "ex": [
+    {
+     "en": "This is the file you asked for.",
+     "zh": "這就是你要的檔案。",
+     "note": "手上的東西用 this"
+    },
+    {
+     "en": "Those boxes need to go upstairs.",
+     "zh": "那些箱子要搬到樓上。",
+     "note": "遠、複數 → those"
+    },
+    {
+     "en": "Hello, this is Wei from the product team.",
+     "zh": "你好，我是產品部的 Wei。",
+     "note": "電話上介紹自己"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "___ shoes over there are on sale.",
+     "o": [
+      "This",
+      "That",
+      "These",
+      "Those"
+     ],
+     "a": 3,
+     "why": "遠 ＋ 複數 → <code>Those</code>。"
+    },
+    {
+     "q": "Hi, ___ Dana. Is David available?",
+     "o": [
+      "I am",
+      "this is",
+      "that is",
+      "here is"
+     ],
+     "a": 1,
+     "why": "電話上介紹自己固定說 <code>this is</code>。"
+    },
+    {
+     "q": "___ is exactly what I meant.",
+     "o": [
+      "These",
+      "Those",
+      "That",
+      "Them"
+     ],
+     "a": 2,
+     "why": "指剛講過的一件事，用單數的 <code>That</code>。"
+    }
+   ]
+  },
+  {
+   "t": "And, but, or, so, because",
+   "zh": "最基本的五個連接詞",
+   "points": [
+    "<code>and</code> 加、<code>but</code> 轉折、<code>or</code> 選擇、<code>so</code> 結果、<code>because</code> 原因。so 和 because 是一體兩面：<code>It rained, so we stayed in</code> ＝ <code>We stayed in because it rained</code>。",
+    "<b>一個句子不要同時用 because 和 so</b>。中文說「因為…所以…」，英文只能留一個。",
+    "連接兩個完整句子時，<code>and / but / so / or</code> 前面要加逗號：<code>I called him, but he didn't pick up</code>。"
+   ],
+   "ex": [
+    {
+     "en": "The train was late, so I missed the meeting.",
+     "zh": "火車誤點，所以我錯過了會議。",
+     "note": "so 接結果"
+    },
+    {
+     "en": "I missed the meeting because the train was late.",
+     "zh": "我錯過會議，因為火車誤點。",
+     "note": "because 接原因"
+    },
+    {
+     "en": "We can meet today or tomorrow.",
+     "zh": "我們可以今天或明天見。",
+     "note": "or 給選擇"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "___ it was raining, we took a taxi.",
+     "o": [
+      "So",
+      "Because",
+      "But",
+      "And"
+     ],
+     "a": 1,
+     "why": "前面是原因、後面是結果，原因用 <code>Because</code>。"
+    },
+    {
+     "q": "He studied hard, ___ he still felt nervous.",
+     "o": [
+      "so",
+      "because",
+      "but",
+      "or"
+     ],
+     "a": 2,
+     "why": "前後相反，用 <code>but</code>。"
+    },
+    {
+     "q": "Which sentence is correct?",
+     "o": [
+      "Because it rained, so we stayed home.",
+      "Because it rained, we stayed home.",
+      "It rained because so we stayed home.",
+      "So it rained, because we stayed home."
+     ],
+     "a": 1,
+     "why": "英文不能同時用 because 和 so，留一個就好。"
+    }
+   ]
+  },
+  {
+   "t": "Look, sound, taste, feel + adjective",
+   "zh": "感官動詞後面接形容詞",
+   "points": [
+    "<code>look / sound / taste / smell / feel</code> 後面接<b>形容詞</b>不是副詞：<code>It looks good</code>（不是 looks well）。",
+    "要接名詞就多一個 <code>like</code>：<code>It looks like a mistake</code>、<code>That sounds like a plan</code>。",
+    "<code>feel</code> 講心情用形容詞（<code>I feel tired</code>），講「摸起來」也是形容詞（<code>The fabric feels soft</code>）。"
+   ],
+   "ex": [
+    {
+     "en": "Your plan sounds reasonable.",
+     "zh": "你的計畫聽起來合理。",
+     "note": "sound + 形容詞"
+    },
+    {
+     "en": "This looks like the wrong invoice.",
+     "zh": "這看起來像是錯的發票。",
+     "note": "接名詞要加 like"
+    },
+    {
+     "en": "I feel much better today.",
+     "zh": "我今天感覺好多了。",
+     "note": "feel + 形容詞"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The soup tastes ___ .",
+     "o": [
+      "well",
+      "good",
+      "goodly",
+      "nicely"
+     ],
+     "a": 1,
+     "why": "感官動詞後面接形容詞 <code>good</code>。"
+    },
+    {
+     "q": "That ___ a great idea.",
+     "o": [
+      "sounds",
+      "sounds like",
+      "sound like",
+      "sounds as"
+     ],
+     "a": 1,
+     "why": "後面是名詞 a great idea，要用 <code>sounds like</code>。"
+    },
+    {
+     "q": "She looked ___ when she heard the news.",
+     "o": [
+      "happily",
+      "happiness",
+      "happy",
+      "happier than"
+     ],
+     "a": 2,
+     "why": "look 後面用形容詞 <code>happy</code>。"
+    }
+   ]
+  },
+  {
+   "t": "How much / how many",
+   "zh": "問數量與價錢",
+   "points": [
+    "可數用 <code>how many</code>（<code>how many people</code>），不可數用 <code>how much</code>（<code>how much time</code>）。",
+    "問價錢固定 <code>How much is it?</code> / <code>How much does it cost?</code>，不說 how many money。",
+    "問長度、距離、頻率各有固定說法：<code>How long…?</code>、<code>How far…?</code>、<code>How often…?</code>"
+   ],
+   "ex": [
+    {
+     "en": "How many copies do you need?",
+     "zh": "你需要幾份？",
+     "note": "copies 可數 → how many"
+    },
+    {
+     "en": "How much does shipping cost?",
+     "zh": "運費多少？",
+     "note": "問價錢用 how much"
+    },
+    {
+     "en": "How long is the warranty?",
+     "zh": "保固多久？",
+     "note": "問時間長度用 how long"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "___ luggage can I take?",
+     "o": [
+      "How many",
+      "How much",
+      "How long",
+      "How often"
+     ],
+     "a": 1,
+     "why": "luggage 是不可數，用 <code>How much</code>。"
+    },
+    {
+     "q": "___ is the ticket?",
+     "o": [
+      "How many",
+      "How much",
+      "How far",
+      "How long"
+     ],
+     "a": 1,
+     "why": "問價錢用 <code>How much</code>。"
+    },
+    {
+     "q": "___ do you check your email?",
+     "o": [
+      "How much",
+      "How many",
+      "How often",
+      "How far"
+     ],
+     "a": 2,
+     "why": "問頻率用 <code>How often</code>。"
+    }
+   ]
+  },
+  {
+   "t": "Must, have to, should",
+   "zh": "must / have to / should：規定與建議",
+   "points": [
+    "<code>must</code> 多半是說話者自己的決心或規則本身；<code>have to</code> 是外在的規定。日常口語 have to 更常用。",
+    "<b>否定意思差很多</b>：<code>mustn't</code> 是「禁止」，<code>don't have to</code> 是「不必」。<code>You mustn't park here</code> ≠ <code>You don't have to park here</code>。",
+    "<code>should</code> 是建議，語氣最輕：<code>You should ask her first</code>。過去要用 <code>had to</code>，沒有 musted。"
+   ],
+   "ex": [
+    {
+     "en": "You have to show your badge at the gate.",
+     "zh": "你必須在門口出示識別證。",
+     "note": "外在規定"
+    },
+    {
+     "en": "You mustn't share this file.",
+     "zh": "你不可以外傳這個檔案。",
+     "note": "mustn't ＝ 禁止"
+    },
+    {
+     "en": "You don't have to come in on Friday.",
+     "zh": "你週五不必進辦公室。",
+     "note": "don't have to ＝ 不必"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Visitors ___ sign in at reception.",
+     "o": [
+      "must to",
+      "have to",
+      "has to",
+      "musts"
+     ],
+     "a": 1,
+     "why": "外在規定用 <code>have to</code>；must 後面不加 to。"
+    },
+    {
+     "q": "You ___ tell anyone. It's confidential.",
+     "o": [
+      "don't have to",
+      "mustn't",
+      "shouldn't have",
+      "needn't"
+     ],
+     "a": 1,
+     "why": "這是禁止，用 <code>mustn't</code>。"
+    },
+    {
+     "q": "I ___ work late yesterday.",
+     "o": [
+      "must",
+      "have to",
+      "had to",
+      "must to"
+     ],
+     "a": 2,
+     "why": "must 沒有過去式，過去用 <code>had to</code>。"
+    }
+   ]
+  },
+  {
+   "t": "Question tags",
+   "zh": "附加問句",
+   "points": [
+    "前面肯定、後面否定；前面否定、後面肯定：<code>You're coming, aren't you?</code> / <code>He didn't call, did he?</code>",
+    "用<b>前面出現的助動詞</b>；沒有助動詞就借 <code>do / does / did</code>：<code>She works here, doesn't she?</code>",
+    "<code>I am</code> 的附加問句是 <code>aren't I?</code>；祈使句用 <code>will you?</code>；Let's 用 <code>shall we?</code>"
+   ],
+   "ex": [
+    {
+     "en": "You've sent the invoice, haven't you?",
+     "zh": "你已經寄出發票了吧？",
+     "note": "借前面的 have"
+    },
+    {
+     "en": "He doesn't work on Fridays, does he?",
+     "zh": "他週五不上班，對吧？",
+     "note": "前否定 → 後肯定"
+    },
+    {
+     "en": "Let's start at nine, shall we?",
+     "zh": "我們九點開始，好嗎？",
+     "note": "Let's 固定配 shall we"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "You're joining the call, ___ ?",
+     "o": [
+      "are you",
+      "aren't you",
+      "don't you",
+      "isn't it"
+     ],
+     "a": 1,
+     "why": "前面肯定、借 are，後面用否定 <code>aren't you</code>。"
+    },
+    {
+     "q": "She didn't reply, ___ ?",
+     "o": [
+      "didn't she",
+      "did she",
+      "does she",
+      "was she"
+     ],
+     "a": 1,
+     "why": "前面否定，後面用肯定 <code>did she</code>。"
+    },
+    {
+     "q": "Close the window, ___ ?",
+     "o": [
+      "do you",
+      "will you",
+      "aren't you",
+      "shall we"
+     ],
+     "a": 1,
+     "why": "祈使句的附加問句用 <code>will you</code>。"
+    }
+   ]
+  },
+  {
+   "t": "Dates, times and days",
+   "zh": "日期、時刻與星期怎麼講",
+   "points": [
+    "星期與日期用 <code>on</code>（<code>on Monday</code>、<code>on May 3</code>），月份與年用 <code>in</code>，時刻用 <code>at</code>。",
+    "日期用<b>序數</b>唸：<code>May 3</code> 唸 May third。美式寫 <code>May 3, 2026</code>，英式寫 <code>3 May 2026</code>。",
+    "時刻可以直接唸數字（<code>nine thirty</code>），或用 <code>past / to</code>（<code>half past nine</code>、<code>ten to six</code>）。"
+   ],
+   "ex": [
+    {
+     "en": "The workshop is on Tuesday at ten.",
+     "zh": "工作坊在星期二十點。",
+     "note": "星期 on、時刻 at"
+    },
+    {
+     "en": "We launched in March 2025.",
+     "zh": "我們在 2025 年三月上線。",
+     "note": "月份與年用 in"
+    },
+    {
+     "en": "Let's meet at a quarter past two.",
+     "zh": "我們兩點十五分見。",
+     "note": "a quarter past ＝ 過十五分"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The deadline is ___ Friday.",
+     "o": [
+      "in",
+      "at",
+      "on",
+      "by the"
+     ],
+     "a": 2,
+     "why": "星期用 <code>on</code>。"
+    },
+    {
+     "q": "She joined the team ___ 2023.",
+     "o": [
+      "on",
+      "in",
+      "at",
+      "since"
+     ],
+     "a": 1,
+     "why": "年份用 <code>in</code>。"
+    },
+    {
+     "q": "The flight leaves ___ 6:40 a.m.",
+     "o": [
+      "in",
+      "on",
+      "at",
+      "by"
+     ],
+     "a": 2,
+     "why": "明確時刻用 <code>at</code>。"
+    }
+   ]
+  }
+ ],
+ "L2": [
+  {
+   "t": "Present perfect continuous",
+   "zh": "現在完成進行式：強調「一直在做」",
+   "points": [
+    "<code>have / has been + V-ing</code>：從過去持續到現在、而且還在進行或剛停下。<code>I've been waiting for an hour</code>。",
+    "和現在完成式的分工：<b>完成式看結果，完成進行式看過程</b>。<code>I've read three reports</code>（讀完三份）vs <code>I've been reading reports all morning</code>（讀了一早上）。",
+    "狀態動詞（<code>know / believe / own / belong</code>）不用進行式：說 <code>I've known her for years</code>，不說 I've been knowing。"
+   ],
+   "ex": [
+    {
+     "en": "We've been testing the new system since Monday.",
+     "zh": "我們從星期一就一直在測試新系統。",
+     "note": "還在進行"
+    },
+    {
+     "en": "He's tired because he's been driving all day.",
+     "zh": "他很累，因為他開了一整天的車。",
+     "note": "剛停下，結果還在"
+    },
+    {
+     "en": "I've known the client for five years.",
+     "zh": "我認識這個客戶五年了。",
+     "note": "狀態動詞不用進行式"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Sorry I'm late — I ___ for a parking space.",
+     "o": [
+      "look",
+      "have looked",
+      "have been looking",
+      "looked"
+     ],
+     "a": 2,
+     "why": "強調「一直在找」的過程，用現在完成進行式。"
+    },
+    {
+     "q": "She ___ this company since 2019.",
+     "o": [
+      "has been owning",
+      "owns",
+      "has owned",
+      "is owning"
+     ],
+     "a": 2,
+     "why": "own 是狀態動詞，用完成式不用進行式。"
+    },
+    {
+     "q": "How long ___ you ___ Chinese?",
+     "o": [
+      "did / study",
+      "have / been studying",
+      "are / studying",
+      "do / study"
+     ],
+     "a": 1,
+     "why": "問持續多久且還在學，用完成進行式。"
+    }
+   ]
+  },
+  {
+   "t": "Future perfect and future continuous",
+   "zh": "未來完成式與未來進行式",
+   "points": [
+    "<code>will have + p.p.</code>：到某個未來時間點<b>已經完成</b>。<code>By Friday we will have shipped everything</code>。",
+    "<code>will be + V-ing</code>：某個未來時間點<b>正在進行</b>。<code>This time tomorrow I'll be flying to Osaka</code>。",
+    "商務書信常用未來進行式表示「已排定的例行事」，語氣比 will 中性：<code>I'll be sending the file this afternoon</code>。"
+   ],
+   "ex": [
+    {
+     "en": "By the end of the quarter, we will have hired six people.",
+     "zh": "到這一季結束，我們就已經招了六個人。",
+     "note": "到某時間點完成"
+    },
+    {
+     "en": "At three o'clock I'll be presenting to the client.",
+     "zh": "三點的時候我正在跟客戶簡報。",
+     "note": "某時間點正在做"
+    },
+    {
+     "en": "I'll be sending you the revised quote tomorrow.",
+     "zh": "我明天會把修改後的報價寄給你。",
+     "note": "已排定，語氣中性"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "By next month, they ___ the building.",
+     "o": [
+      "will finish",
+      "will have finished",
+      "are finishing",
+      "will be finishing"
+     ],
+     "a": 1,
+     "why": "<code>by + 未來時間</code> ＋ 已完成 → 未來完成式。"
+    },
+    {
+     "q": "Don't call at eight — I ___ dinner with clients.",
+     "o": [
+      "will have",
+      "will be having",
+      "have",
+      "will have had"
+     ],
+     "a": 1,
+     "why": "那個時間點正在進行，用未來進行式。"
+    },
+    {
+     "q": "She ___ here for ten years by December.",
+     "o": [
+      "will work",
+      "works",
+      "will have worked",
+      "is working"
+     ],
+     "a": 2,
+     "why": "到十二月為止累積十年，用未來完成式。"
+    }
+   ]
+  },
+  {
+   "t": "Used to / be used to / get used to",
+   "zh": "三個 used to 完全不同",
+   "points": [
+    "<code>used to + 原形</code>：過去的習慣，現在沒有了。<code>I used to commute by bus</code>。",
+    "<code>be used to + 名詞 / V-ing</code>：<b>已經習慣了</b>。<code>I'm used to working late</code>（不是 used to work late）。",
+    "<code>get used to + 名詞 / V-ing</code>：正在習慣的過程。<code>It took a month to get used to the new system</code>。"
+   ],
+   "ex": [
+    {
+     "en": "He used to smoke, but he quit last year.",
+     "zh": "他以前抽菸，去年戒了。",
+     "note": "過去的習慣"
+    },
+    {
+     "en": "She's used to dealing with difficult clients.",
+     "zh": "她很習慣應付難搞的客戶。",
+     "note": "已經習慣了"
+    },
+    {
+     "en": "I'm still getting used to the new office.",
+     "zh": "我還在適應新辦公室。",
+     "note": "正在適應"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "I ___ live in Kaohsiung, but now I'm in Taipei.",
+     "o": [
+      "am used to",
+      "used to",
+      "get used to",
+      "was used to"
+     ],
+     "a": 1,
+     "why": "過去的習慣用 <code>used to + 原形</code>。"
+    },
+    {
+     "q": "After a while you'll ___ the noise.",
+     "o": [
+      "used to",
+      "use to",
+      "get used to",
+      "be used"
+     ],
+     "a": 2,
+     "why": "「逐漸習慣」用 <code>get used to</code>。"
+    },
+    {
+     "q": "She isn't used to ___ so early.",
+     "o": [
+      "get up",
+      "gets up",
+      "getting up",
+      "got up"
+     ],
+     "a": 2,
+     "why": "<code>be used to</code> 後面接動名詞。"
+    }
+   ]
+  },
+  {
+   "t": "Relative adverbs: where, when, why",
+   "zh": "關係副詞 where / when / why",
+   "points": [
+    "先行詞是地點用 <code>where</code>、時間用 <code>when</code>、原因用 <code>why</code>：<code>the office where I work</code>、<code>the day when we met</code>。",
+    "<b>關係副詞後面是完整句子</b>；關係代名詞後面缺主詞或受詞。比較 <code>the hotel where we stayed</code>（完整）與 <code>the hotel that we booked</code>（缺受詞）。",
+    "口語常把 when / why 省略：<code>the day we met</code>、<code>the reason I called</code>。where 通常留著。"
+   ],
+   "ex": [
+    {
+     "en": "This is the room where the interview will be held.",
+     "zh": "這就是面試要進行的房間。",
+     "note": "地點 → where"
+    },
+    {
+     "en": "I still remember the day when we signed the deal.",
+     "zh": "我還記得我們簽約的那一天。",
+     "note": "時間 → when"
+    },
+    {
+     "en": "That's the reason I asked for an extension.",
+     "zh": "那就是我申請延期的原因。",
+     "note": "why 常被省略"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The warehouse ___ we store the samples is on the second floor.",
+     "o": [
+      "which",
+      "that",
+      "where",
+      "when"
+     ],
+     "a": 2,
+     "why": "先行詞是地點、後面是完整句子，用 <code>where</code>。"
+    },
+    {
+     "q": "Do you remember the year ___ the company moved?",
+     "o": [
+      "where",
+      "when",
+      "which",
+      "what"
+     ],
+     "a": 1,
+     "why": "先行詞是時間，用 <code>when</code>。"
+    },
+    {
+     "q": "This is the file ___ I mentioned in the email.",
+     "o": [
+      "where",
+      "when",
+      "that",
+      "why"
+     ],
+     "a": 2,
+     "why": "後面缺受詞（mentioned 什麼），要用關係代名詞 <code>that</code>。"
+    }
+   ]
+  },
+  {
+   "t": "-ing and -ed adjectives",
+   "zh": "boring 還是 bored：-ing 與 -ed 形容詞",
+   "points": [
+    "<code>-ing</code> 描述<b>那個東西給人的感覺</b>：<code>The meeting was boring</code>。<code>-ed</code> 描述<b>人的感受</b>：<code>I was bored</code>。",
+    "說 <code>I am boring</code> 是在說「我這個人很無聊」，不是「我很無聊」—— 這是台灣人最常出的一個錯。",
+    "同一組還有 interesting / interested、confusing / confused、surprising / surprised、tiring / tired、frustrating / frustrated。"
+   ],
+   "ex": [
+    {
+     "en": "The instructions were confusing, so I was confused.",
+     "zh": "說明很讓人困惑，所以我很困惑。",
+     "note": "一句話看完兩者的差別"
+    },
+    {
+     "en": "I'm interested in the marketing role.",
+     "zh": "我對行銷這個職位有興趣。",
+     "note": "人的感受 → -ed"
+    },
+    {
+     "en": "That was a surprising result.",
+     "zh": "那是個令人意外的結果。",
+     "note": "事物的性質 → -ing"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The flight was delayed again. Everyone was ___ .",
+     "o": [
+      "frustrating",
+      "frustrated",
+      "frustrate",
+      "frustration"
+     ],
+     "a": 1,
+     "why": "描述人的感受用 <code>-ed</code>。"
+    },
+    {
+     "q": "This report is ___ . I can't follow it.",
+     "o": [
+      "confused",
+      "confusing",
+      "confuse",
+      "confusion"
+     ],
+     "a": 1,
+     "why": "描述事物給人的感覺用 <code>-ing</code>。"
+    },
+    {
+     "q": "I'm ___ in learning more about the position.",
+     "o": [
+      "interesting",
+      "interested",
+      "interest",
+      "interestingly"
+     ],
+     "a": 1,
+     "why": "人有興趣用 <code>interested in</code>。"
+    }
+   ]
+  },
+  {
+   "t": "Compound nouns and noun modifiers",
+   "zh": "複合名詞：名詞當形容詞用",
+   "points": [
+    "名詞放在另一個名詞前面就變成修飾語：<code>a sales report</code>、<code>the project deadline</code>。<b>前面那個名詞不加 's 也不變形容詞</b>。",
+    "帶數字的修飾語<b>一律用單數、加連字號</b>：<code>a two-hour meeting</code>、<code>a 30-day trial</code>、<code>a five-star hotel</code>。說 a two-hours meeting 是台灣人最常見的錯之一。",
+    "重音在<b>前面</b>那個字：<code>a GREENhouse</code>（溫室）不同於 <code>a green HOUSE</code>（綠色的房子）。念錯意思就變了。"
+   ],
+   "ex": [
+    {
+     "en": "We scheduled a three-day workshop.",
+     "zh": "我們安排了三天的工作坊。",
+     "note": "three-day 單數加連字號"
+    },
+    {
+     "en": "Please update the customer database.",
+     "zh": "請更新客戶資料庫。",
+     "note": "customer 當修飾語，不用 customer's"
+    },
+    {
+     "en": "She gave a twenty-minute presentation.",
+     "zh": "她做了二十分鐘的簡報。",
+     "note": "twenty-minute 不加 s"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "They booked a ___ trip to Japan.",
+     "o": [
+      "ten-days",
+      "ten-day",
+      "ten days",
+      "ten day's"
+     ],
+     "a": 1,
+     "why": "數字修飾語用單數加連字號：<code>ten-day</code>。"
+    },
+    {
+     "q": "Send me the ___ , please.",
+     "o": [
+      "sale's figures",
+      "sales figures",
+      "sales' figures",
+      "figure of sales"
+     ],
+     "a": 1,
+     "why": "名詞當修飾語直接放前面，不加撇號。"
+    },
+    {
+     "q": "It's a ___ contract.",
+     "o": [
+      "two-years",
+      "two years",
+      "two-year",
+      "two year's"
+     ],
+     "a": 2,
+     "why": "<code>two-year</code>：單數、連字號。"
+    }
+   ]
+  },
+  {
+   "t": "Noun clauses: that, whether, if",
+   "zh": "名詞子句：that / whether / if / 疑問詞",
+   "points": [
+    "名詞子句可以當主詞或受詞：<code>I think (that) it's a good idea</code>。當受詞時 that 常省略，當主詞時不能省。",
+    "「是否」用 <code>whether</code> 或 <code>if</code>；但 <b>介系詞後面、or not 前面、當主詞時只能用 whether</b>：<code>whether or not to proceed</code>。",
+    "疑問詞帶頭的名詞子句要用<b>直述語序</b>：<code>I don't know where he is</code>（不是 where is he）。"
+   ],
+   "ex": [
+    {
+     "en": "She confirmed that the shipment left yesterday.",
+     "zh": "她確認貨昨天出了。",
+     "note": "that 子句當受詞"
+    },
+    {
+     "en": "Let me know whether you can join.",
+     "zh": "讓我知道你能不能參加。",
+     "note": "是否 → whether"
+    },
+    {
+     "en": "Could you tell me when the store opens?",
+     "zh": "可以告訴我店家幾點開嗎？",
+     "note": "名詞子句用直述語序"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "I'm not sure ___ the file was sent.",
+     "o": [
+      "that",
+      "whether",
+      "what",
+      "which"
+     ],
+     "a": 1,
+     "why": "「是否」用 <code>whether</code>。"
+    },
+    {
+     "q": "Do you know ___ ?",
+     "o": [
+      "where is the meeting room",
+      "where the meeting room is",
+      "where is meeting room",
+      "the meeting room where is"
+     ],
+     "a": 1,
+     "why": "名詞子句要用直述語序 <code>where the meeting room is</code>。"
+    },
+    {
+     "q": "It depends on ___ the client approves the budget.",
+     "o": [
+      "if",
+      "whether",
+      "that",
+      "what"
+     ],
+     "a": 1,
+     "why": "介系詞 on 後面只能用 <code>whether</code>。"
+    }
+   ]
+  },
+  {
+   "t": "So do I / Neither do I",
+   "zh": "附和：So do I 與 Neither do I",
+   "points": [
+    "同意肯定句用 <code>So + 助動詞 + 主詞</code>：<code>I like it. — So do I.</code> 同意否定句用 <code>Neither / Nor + 助動詞 + 主詞</code>。",
+    "<b>助動詞要跟前一句一致</b>：have 對 have、is 對 is、一般動詞借 do / does / did。",
+    "不同意就用普通語序加重音：<code>I do</code>（我會）、<code>I don't</code>（我不會）。注意 <code>So do I</code> 與 <code>So I do</code> 意思不同，後者是「對耶，我真的有」。"
+   ],
+   "ex": [
+    {
+     "en": "I've already signed. — So have I.",
+     "zh": "我已經簽了。——我也是。",
+     "note": "借前面的 have"
+    },
+    {
+     "en": "She doesn't drive. — Neither do I.",
+     "zh": "她不開車。——我也不。",
+     "note": "否定用 Neither"
+    },
+    {
+     "en": "I'm not free on Friday. — I am.",
+     "zh": "我週五沒空。——我有空。",
+     "note": "不同意就用普通語序"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "\"I was at the workshop.\" \"___ .\"",
+     "o": [
+      "So was I",
+      "So I was",
+      "So did I",
+      "Neither was I"
+     ],
+     "a": 0,
+     "why": "借前面的 was，倒裝成 <code>So was I</code>。"
+    },
+    {
+     "q": "\"I don't eat beef.\" \"___ .\"",
+     "o": [
+      "So do I",
+      "Neither do I",
+      "Neither I do",
+      "So don't I"
+     ],
+     "a": 1,
+     "why": "否定的附和用 <code>Neither do I</code>。"
+    },
+    {
+     "q": "\"She can't come.\" \"___ .\"",
+     "o": [
+      "So can I",
+      "Neither can I",
+      "Neither I can",
+      "So can't I"
+     ],
+     "a": 1,
+     "why": "借 can，否定用 <code>Neither can I</code>。"
+    }
+   ]
+  },
+  {
+   "t": "Verb patterns: V + O + to V",
+   "zh": "動詞後面到底接什麼",
+   "points": [
+    "<code>V + 受詞 + to V</code>：<code>ask / tell / advise / expect / want / allow / remind / encourage</code>。<code>He asked me to send the file</code>。",
+    "<code>suggest / recommend</code> 不走這個型：說 <code>suggest that we meet</code> 或 <code>suggest meeting</code>，<b>不說 suggest me to meet</b>。這是最常見的錯。",
+    "<code>make / let / have + 受詞 + 原形</code>（不加 to）；<code>help</code> 兩種都可以。"
+   ],
+   "ex": [
+    {
+     "en": "The manager asked me to lead the project.",
+     "zh": "主管要我主導這個專案。",
+     "note": "ask + 受詞 + to V"
+    },
+    {
+     "en": "She suggested moving the deadline.",
+     "zh": "她建議把期限往後延。",
+     "note": "suggest 後面接動名詞"
+    },
+    {
+     "en": "They made us fill out three forms.",
+     "zh": "他們要我們填三張表。",
+     "note": "make + 受詞 + 原形"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "He advised me ___ a lawyer.",
+     "o": [
+      "consult",
+      "to consult",
+      "consulting",
+      "that consult"
+     ],
+     "a": 1,
+     "why": "advise 走 <code>V + 受詞 + to V</code>。"
+    },
+    {
+     "q": "I suggest ___ the meeting to Monday.",
+     "o": [
+      "you to move",
+      "to move",
+      "moving",
+      "move"
+     ],
+     "a": 2,
+     "why": "suggest 後面接動名詞或 that 子句，不接「受詞 + to V」。"
+    },
+    {
+     "q": "Let me ___ you the file.",
+     "o": [
+      "to send",
+      "sending",
+      "send",
+      "sent"
+     ],
+     "a": 2,
+     "why": "<code>let + 受詞 + 原形</code>。"
+    }
+   ]
+  },
+  {
+   "t": "Linking adverbs",
+   "zh": "連接副詞：however / therefore / moreover",
+   "points": [
+    "<code>however / therefore / moreover / nevertheless</code> 是<b>副詞不是連接詞</b>，不能用逗號黏兩個句子：<code>It rained; however, we went.</code> 或分成兩句。",
+    "位置很彈性：句首、主詞後、句尾都行，前後要有逗號：<code>The result, however, was disappointing</code>。",
+    "常見分工：轉折 however / nevertheless、結果 therefore / thus、補充 moreover / in addition、對比 on the other hand。"
+   ],
+   "ex": [
+    {
+     "en": "The samples arrived late. However, we still met the deadline.",
+     "zh": "樣品晚到，不過我們還是趕上了期限。",
+     "note": "分成兩句最安全"
+    },
+    {
+     "en": "Costs rose sharply; therefore, we raised prices.",
+     "zh": "成本大幅上升，因此我們調漲了價格。",
+     "note": "分號 + 連接副詞"
+    },
+    {
+     "en": "The design is solid. Moreover, it is cheaper to produce.",
+     "zh": "設計很紮實，而且製造成本更低。",
+     "note": "moreover 補充"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which is correct?",
+     "o": [
+      "It was late, however we finished.",
+      "It was late, however, we finished.",
+      "It was late; however, we finished.",
+      "It was late however; we finished."
+     ],
+     "a": 2,
+     "why": "however 是副詞，要用分號或句號分開兩個句子。"
+    },
+    {
+     "q": "Sales fell. ___ , we cut the budget.",
+     "o": [
+      "However",
+      "Therefore",
+      "Moreover",
+      "Nevertheless"
+     ],
+     "a": 1,
+     "why": "前因後果，用 <code>Therefore</code>。"
+    },
+    {
+     "q": "The hotel was cheap. ___ , it was close to the station.",
+     "o": [
+      "However",
+      "Therefore",
+      "Moreover",
+      "Otherwise"
+     ],
+     "a": 2,
+     "why": "再補一個優點，用 <code>Moreover</code>。"
+    }
+   ]
+  }
+ ],
+ "L3": [
+  {
+   "t": "Inverted conditionals",
+   "zh": "條件句的倒裝：省略 if",
+   "points": [
+    "正式書面可以把 if 拿掉、把助動詞提前：<code>Should you need help…</code>（＝ If you should need help）、<code>Were I you…</code>、<code>Had we known…</code>。",
+    "只有三個助動詞能這樣做：<code>should / were / had</code>。其他動詞不行（不說 Wanted you to…）。",
+    "否定不能縮寫：說 <code>Had he not left</code>，<b>不說 Hadn't he left</b>（那會變成問句）。"
+   ],
+   "ex": [
+    {
+     "en": "Should you have any questions, please contact me.",
+     "zh": "如有任何問題，請與我聯絡。",
+     "note": "商務書信的固定句"
+    },
+    {
+     "en": "Had we known about the delay, we would have rebooked.",
+     "zh": "早知道會延誤，我們就改訂了。",
+     "note": "＝ If we had known"
+    },
+    {
+     "en": "Were the terms more flexible, we would sign today.",
+     "zh": "條件再彈性一點，我們今天就簽。",
+     "note": "＝ If the terms were"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "___ you require an invoice, let us know.",
+     "o": [
+      "Would",
+      "Should",
+      "Could",
+      "Might"
+     ],
+     "a": 1,
+     "why": "倒裝條件句用 <code>Should</code>。"
+    },
+    {
+     "q": "___ I in your position, I would negotiate.",
+     "o": [
+      "Was",
+      "Were",
+      "Am",
+      "Had"
+     ],
+     "a": 1,
+     "why": "假設語氣的 be 動詞一律用 <code>Were</code>。"
+    },
+    {
+     "q": "Which is correct?",
+     "o": [
+      "Hadn't he resigned, we would have promoted him.",
+      "Had he not resigned, we would have promoted him.",
+      "Had not he resigned, we would promote him.",
+      "He had not resigned, we would have promoted him."
+     ],
+     "a": 1,
+     "why": "倒裝條件句的否定不能縮寫，要寫成 <code>Had he not…</code>。"
+    }
+   ]
+  },
+  {
+   "t": "It and there as subjects",
+   "zh": "虛主詞 it 與 there：資訊該放哪",
+   "points": [
+    "英文不喜歡頭重腳輕。<code>To finish this by Friday is impossible</code> 改成 <code>It is impossible to finish this by Friday</code> 才自然。",
+    "<code>there</code> 用來<b>引入新資訊</b>：<code>There is a problem with the invoice</code>。已知的東西不用 there：說 <code>The invoice is wrong</code>。",
+    "<code>It is + 形容詞 + that / to V</code> 是報告與書信的主力句型：<code>It is worth noting that…</code>、<code>It is essential to confirm…</code>"
+   ],
+   "ex": [
+    {
+     "en": "It is unlikely that the shipment will arrive on time.",
+     "zh": "這批貨準時到的機會不大。",
+     "note": "虛主詞 it 接 that 子句"
+    },
+    {
+     "en": "There appears to be a discrepancy in the figures.",
+     "zh": "數字似乎有出入。",
+     "note": "there 引入新問題"
+    },
+    {
+     "en": "It took three weeks to get the permit.",
+     "zh": "申請許可花了三週。",
+     "note": "It takes + 時間 + to V"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "___ is essential that every claim be documented.",
+     "o": [
+      "There",
+      "It",
+      "That",
+      "This"
+     ],
+     "a": 1,
+     "why": "虛主詞用 <code>It</code>，真主詞是後面的 that 子句。"
+    },
+    {
+     "q": "___ has been a change to the schedule.",
+     "o": [
+      "It",
+      "There",
+      "That",
+      "This"
+     ],
+     "a": 1,
+     "why": "引入新資訊用 <code>There</code>。"
+    },
+    {
+     "q": "Which reads better in a report?",
+     "o": [
+      "To reconcile these accounts by Monday is difficult.",
+      "It is difficult to reconcile these accounts by Monday.",
+      "Reconciling by Monday these accounts is difficult.",
+      "Difficult it is to reconcile these accounts."
+     ],
+     "a": 1,
+     "why": "長的主詞往後移，用虛主詞 it 開頭。"
+    }
+   ]
+  },
+  {
+   "t": "Appositive that vs relative that",
+   "zh": "同位語 that 與關係代名詞 that",
+   "points": [
+    "關係代名詞 that <b>在子句裡有角色</b>（當主詞或受詞），拿掉會缺一塊：<code>the report that arrived</code>（that 是主詞）。",
+    "同位語 that <b>只是引號</b>，後面是完整句子，用來說明前面那個抽象名詞的內容：<code>the fact that he resigned</code>。",
+    "會接同位語 that 的名詞多半是抽象的：<code>fact / idea / belief / evidence / possibility / claim / news / assumption</code>。"
+   ],
+   "ex": [
+    {
+     "en": "The evidence that they submitted was incomplete.",
+     "zh": "他們提交的證據不完整。",
+     "note": "關係代名詞：submitted 缺受詞"
+    },
+    {
+     "en": "The evidence that the system failed is clear.",
+     "zh": "系統失效的證據很明確。",
+     "note": "同位語：後面是完整句"
+    },
+    {
+     "en": "We can't ignore the possibility that demand will fall.",
+     "zh": "我們不能忽視需求下滑的可能性。",
+     "note": "possibility + 同位語 that"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "In \"the idea that we should merge\", the that-clause is ___ .",
+     "o": [
+      "a relative clause",
+      "an appositive clause",
+      "a noun phrase",
+      "a conditional"
+     ],
+     "a": 1,
+     "why": "後面是完整句子、說明 idea 的內容，是同位語子句。"
+    },
+    {
+     "q": "Which noun normally takes an appositive that-clause?",
+     "o": [
+      "building",
+      "fact",
+      "engineer",
+      "invoice"
+     ],
+     "a": 1,
+     "why": "抽象名詞 <code>fact</code> 後面可以接同位語 that。"
+    },
+    {
+     "q": "\"The proposal ___ we rejected has been revised.\"",
+     "o": [
+      "that (appositive)",
+      "that (relative)",
+      "whether",
+      "what"
+     ],
+     "a": 1,
+     "why": "rejected 後面缺受詞，所以 that 是關係代名詞。"
+    }
+   ]
+  },
+  {
+   "t": "Ellipsis and substitution",
+   "zh": "省略與替代：不要一直重複",
+   "points": [
+    "重複的動詞用 <code>do / does / did / do so</code> 替代：<code>She finished before I did</code>、<code>He was asked to resign and he did so</code>。",
+    "重複的名詞用 <code>one / ones</code>：<code>I prefer the blue one</code>。整個子句用 <code>so / not</code>：<code>I think so</code>、<code>I hope not</code>。",
+    "並列時省略共同的部分：<code>She can, and probably will, resign</code>。省略之後<b>還原要能成立</b>，不然就是病句。"
+   ],
+   "ex": [
+    {
+     "en": "He submitted the form, and so did she.",
+     "zh": "他交了表格，她也交了。",
+     "note": "so did 替代整個動詞片語"
+    },
+    {
+     "en": "We have two options; the second one is cheaper.",
+     "zh": "我們有兩個選項，第二個比較便宜。",
+     "note": "one 替代名詞"
+    },
+    {
+     "en": "Will the deal close this quarter? I doubt it.",
+     "zh": "這一季會成交嗎？我很懷疑。",
+     "note": "it 替代整個子句"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "She works faster than I ___ .",
+     "o": [
+      "work",
+      "am",
+      "do",
+      "did"
+     ],
+     "a": 2,
+     "why": "替代 work，現在式用 <code>do</code>。"
+    },
+    {
+     "q": "I don't have a laptop, but I need ___ .",
+     "o": [
+      "it",
+      "one",
+      "the one",
+      "some"
+     ],
+     "a": 1,
+     "why": "泛指「一台」用 <code>one</code>。"
+    },
+    {
+     "q": "\"Is the office closed tomorrow?\" \"I believe ___ .\"",
+     "o": [
+      "it",
+      "that",
+      "so",
+      "yes it"
+     ],
+     "a": 2,
+     "why": "<code>I believe so</code> 用 so 替代整個子句。"
+    }
+   ]
+  },
+  {
+   "t": "Semicolons, colons and dashes",
+   "zh": "分號、冒號、破折號",
+   "points": [
+    "<b>分號</b>連接兩個關係緊密、各自完整的句子：<code>The data was late; the analysis suffered.</code> 也用來分隔本身含逗號的長列表。",
+    "<b>冒號</b>後面是前面那句話的說明、清單或引言：<code>We need three things: budget, people, and time.</code> 冒號前面必須是完整句子。",
+    "<b>破折號</b>比逗號更突出、比括號更隨性：<code>The result — and nobody expected this — was a record quarter.</code> 一句話最多用一組。"
+   ],
+   "ex": [
+    {
+     "en": "The vendor missed two deadlines; we ended the contract.",
+     "zh": "廠商錯過兩次期限，我們終止了合約。",
+     "note": "分號連接兩個完整句"
+    },
+    {
+     "en": "Please bring the following: your ID, the form, and a photo.",
+     "zh": "請攜帶下列物品：證件、表格與一張照片。",
+     "note": "冒號引出清單"
+    },
+    {
+     "en": "Their offer — surprisingly — beat ours by ten percent.",
+     "zh": "他們的報價竟然比我們低一成。",
+     "note": "破折號插入評論"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which is punctuated correctly?",
+     "o": [
+      "We have one goal: to ship on time.",
+      "We have one goal, to ship on time;",
+      "We have one goal; to ship on time.",
+      "We have one goal — to ship on time:"
+     ],
+     "a": 0,
+     "why": "冒號前是完整句、後面是說明。"
+    },
+    {
+     "q": "A semicolon can join ___ .",
+     "o": [
+      "a phrase and a clause",
+      "two independent clauses",
+      "a list and its heading",
+      "a quote and its speaker"
+     ],
+     "a": 1,
+     "why": "分號連接兩個各自完整的句子。"
+    },
+    {
+     "q": "Which uses dashes correctly?",
+     "o": [
+      "The plan — which cost millions was scrapped.",
+      "The plan — which cost millions — was scrapped.",
+      "The plan, which cost millions — was scrapped.",
+      "The plan — which cost millions, was scrapped."
+     ],
+     "a": 1,
+     "why": "插入語的破折號要成對。"
+    }
+   ]
+  },
+  {
+   "t": "Advanced article use",
+   "zh": "冠詞的高階用法",
+   "points": [
+    "抽象名詞泛指時<b>不加冠詞</b>：<code>Education matters</code>。特指某一個就要 the：<code>the education he received</code>。",
+    "職稱在 as 或補語位置常省略冠詞：<code>as chair of the committee</code>、<code>He was elected president</code>。",
+    "專有名詞多半不加 the，但<b>河流、海洋、山脈、複數國名、機構、報紙</b>要加：<code>the Netherlands</code>、<code>the Alps</code>、<code>the World Bank</code>。"
+   ],
+   "ex": [
+    {
+     "en": "Innovation drives growth in this sector.",
+     "zh": "創新推動這個產業的成長。",
+     "note": "抽象泛指不加冠詞"
+    },
+    {
+     "en": "The innovation they introduced changed everything.",
+     "zh": "他們引進的那項創新改變了一切。",
+     "note": "特指 → the"
+    },
+    {
+     "en": "She serves as director of operations.",
+     "zh": "她擔任營運總監。",
+     "note": "as + 職稱不加冠詞"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "___ trust takes years to build.",
+     "o": [
+      "A",
+      "The",
+      "（不加）",
+      "An"
+     ],
+     "a": 2,
+     "why": "抽象名詞泛指不加冠詞。"
+    },
+    {
+     "q": "He was appointed ___ CEO last March.",
+     "o": [
+      "a",
+      "the",
+      "（不加）",
+      "an"
+     ],
+     "a": 2,
+     "why": "任命某人擔任職位時，職稱前面通常不加冠詞。"
+    },
+    {
+     "q": "They opened an office in ___ Philippines.",
+     "o": [
+      "a",
+      "the",
+      "（不加）",
+      "an"
+     ],
+     "a": 1,
+     "why": "複數形的國名要加 <code>the</code>。"
+    }
+   ]
+  },
+  {
+   "t": "Illogical comparisons",
+   "zh": "比較的邏輯：than 後面比錯對象",
+   "points": [
+    "比較的兩邊要是<b>同一類東西</b>。<code>Our prices are lower than our competitors</code> 是拿價格比公司，要寫 <code>than our competitors'</code> 或 <code>than those of our competitors</code>。",
+    "同一群體內比較要排除自己：<code>He is taller than any other player</code>（加 other），不然等於說他比自己高。",
+    "<code>as … as</code> 的第二個 as 不能省，否定時可以用 <code>not so … as</code>：<code>not so complex as it looks</code>。"
+   ],
+   "ex": [
+    {
+     "en": "Our margins are higher than those of last year.",
+     "zh": "我們的毛利比去年高。",
+     "note": "用 those of 對齊比較對象"
+    },
+    {
+     "en": "This model sells better than any other in the range.",
+     "zh": "這一款比同系列任何其他型號都賣得好。",
+     "note": "any other 排除自己"
+    },
+    {
+     "en": "The setup is not as complicated as it looks.",
+     "zh": "安裝沒有看起來那麼複雜。",
+     "note": "as … as 成對出現"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which comparison is logical?",
+     "o": [
+      "Her salary is higher than her manager.",
+      "Her salary is higher than her manager's.",
+      "Her salary is more high than her manager.",
+      "Her salary is higher than of her manager."
+     ],
+     "a": 1,
+     "why": "要拿薪水比薪水，用 <code>her manager's</code>。"
+    },
+    {
+     "q": "Tokyo is larger than ___ city in Japan.",
+     "o": [
+      "any",
+      "any other",
+      "other any",
+      "the other"
+     ],
+     "a": 1,
+     "why": "同一群體內比較要用 <code>any other</code>。"
+    },
+    {
+     "q": "The process is not ___ difficult ___ people think.",
+     "o": [
+      "so / than",
+      "as / as",
+      "more / than",
+      "too / to"
+     ],
+     "a": 1,
+     "why": "<code>as … as</code> 要成對。"
+    }
+   ]
+  },
+  {
+   "t": "Nominal clauses in formal writing",
+   "zh": "把子句當名詞用：正式書寫的骨架",
+   "points": [
+    "<code>What / How / Whether</code> 帶頭的子句可以整塊當主詞或補語：<code>What matters is the deadline</code>、<code>How we present it will decide the outcome</code>。",
+    "這是報告裡把重點前推的常用手法，比 <code>The deadline is what matters</code> 更有力道。",
+    "動詞要跟<b>整個子句</b>一致，用單數：<code>What the customers want is clear answers</code>（is 不是 are）。"
+   ],
+   "ex": [
+    {
+     "en": "What concerns me most is the timeline.",
+     "zh": "我最擔心的是時程。",
+     "note": "What 子句當主詞"
+    },
+    {
+     "en": "Whether we expand this year depends on funding.",
+     "zh": "今年要不要擴張取決於資金。",
+     "note": "Whether 子句當主詞"
+    },
+    {
+     "en": "How the data was collected is not documented.",
+     "zh": "資料是怎麼蒐集的沒有紀錄。",
+     "note": "How 子句當主詞"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What the team needs ___ clearer priorities.",
+     "o": [
+      "are",
+      "is",
+      "were",
+      "have"
+     ],
+     "a": 1,
+     "why": "整個 What 子句當單數主詞，動詞用 <code>is</code>。"
+    },
+    {
+     "q": "___ they accept the terms remains uncertain.",
+     "o": [
+      "That",
+      "What",
+      "Whether",
+      "Which"
+     ],
+     "a": 2,
+     "why": "「是否」帶頭的名詞子句用 <code>Whether</code>。"
+    },
+    {
+     "q": "Which sentence puts the emphasis on the cause?",
+     "o": [
+      "The delay was caused by the strike.",
+      "What caused the delay was the strike.",
+      "The strike caused a delay.",
+      "A delay resulted from the strike."
+     ],
+     "a": 1,
+     "why": "<code>What … was</code> 把焦點推到 was 後面的成分。"
+    }
+   ]
+  },
+  {
+   "t": "End weight and information flow",
+   "zh": "資訊結構：舊的在前、重的在後",
+   "points": [
+    "英文句子的預設是<b>已知資訊在前、新資訊在後</b>，而且長的成分往句尾放。這就是被動語態、虛主詞、there 句型存在的理由。",
+    "把長受詞往後移：<code>We sent to the client the revised contract that legal approved</code> ← 應該是 <code>We sent the client the revised contract that legal approved</code>。",
+    "段落的黏著力靠<b>句尾接句首</b>：上一句結尾的新資訊，變成下一句開頭的舊資訊。"
+   ],
+   "ex": [
+    {
+     "en": "The delay was caused by a customs hold.",
+     "zh": "延誤是海關扣留造成的。",
+     "note": "已知的延誤在前，新原因在後"
+    },
+    {
+     "en": "Attached is the revised proposal you requested.",
+     "zh": "附件是您要的修改版提案。",
+     "note": "倒裝把長主詞推到句尾"
+    },
+    {
+     "en": "There remain three issues we have not resolved.",
+     "zh": "還有三個問題沒有解決。",
+     "note": "there 讓新資訊留在句尾"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which flows better as the second sentence of a paragraph about a delay?",
+     "o": [
+      "A customs hold caused the delay.",
+      "The delay was caused by a customs hold.",
+      "We had a delay from customs.",
+      "Customs held it, so delay."
+     ],
+     "a": 1,
+     "why": "上一句已經談延誤，讓「延誤」當舊資訊放句首。"
+    },
+    {
+     "q": "Where should a long modifier go?",
+     "o": [
+      "at the front of the sentence",
+      "right after the subject",
+      "at the end of the sentence",
+      "before the verb"
+     ],
+     "a": 2,
+     "why": "英文偏好把重的成分放句尾（end weight）。"
+    },
+    {
+     "q": "Which is the natural order?",
+     "o": [
+      "We gave to the auditors all the documents they requested.",
+      "We gave all the documents they requested to the auditors.",
+      "We gave the auditors all the documents they requested.",
+      "To the auditors we gave all documents requested."
+     ],
+     "a": 2,
+     "why": "短的間接受詞在前、長的直接受詞在後。"
+    }
+   ]
+  },
+  {
+   "t": "Register: formal and informal",
+   "zh": "語域：什麼場合講什麼話",
+   "points": [
+    "正式書寫偏好<b>單字動詞與名詞化</b>：<code>request</code> 而非 ask for、<code>reduce</code> 而非 cut down on。口語相反，片語動詞更自然。",
+    "正式場合避免縮寫（<code>do not</code> 而非 don't）、避免 <code>get</code> 與 <code>a lot of</code>，改用 <code>receive / obtain</code>、<code>a great deal of</code>。",
+    "但<b>過度正式一樣是錯的</b>。給同事的信寫 <code>Pursuant to your inquiry</code> 只會顯得僵硬；分寸是「比對方正式一格」。"
+   ],
+   "ex": [
+    {
+     "en": "We would appreciate confirmation by Friday.",
+     "zh": "若能於週五前確認，我們將十分感謝。",
+     "note": "對外書信"
+    },
+    {
+     "en": "Can you confirm by Friday?",
+     "zh": "你週五前能確認嗎？",
+     "note": "對同事"
+    },
+    {
+     "en": "Please find attached the signed agreement.",
+     "zh": "隨信附上已簽署的合約。",
+     "note": "公文體的固定說法"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which is most appropriate in a formal report?",
+     "o": [
+      "We cut down on costs a lot.",
+      "We reduced costs significantly.",
+      "We got costs down loads.",
+      "Costs went down big time."
+     ],
+     "a": 1,
+     "why": "正式書寫用單字動詞 <code>reduce</code> 與 <code>significantly</code>。"
+    },
+    {
+     "q": "Which is too formal for a message to a teammate?",
+     "o": [
+      "Could you take a look?",
+      "Pursuant to my previous correspondence, kindly advise.",
+      "Any thoughts on this?",
+      "Let me know when you can."
+     ],
+     "a": 1,
+     "why": "對同事用公文體只會顯得僵硬。"
+    },
+    {
+     "q": "In formal writing, avoid ___ .",
+     "o": [
+      "passive voice",
+      "contractions like don't",
+      "subordinate clauses",
+      "the word however"
+     ],
+     "a": 1,
+     "why": "正式書寫避免縮寫，寫成 <code>do not</code>。"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+/* ── v4：進度備份與還原 ─────────────────────────────────── */
+.bkbox{
+  margin-top:16px; padding:15px 17px;
+  border:1px solid var(--line); border-radius:var(--r-lg);
+  background:var(--paper);
+}
+.bktab{
+  width:100%; margin-top:12px;
+  border-collapse:collapse; font-size:13px;
+}
+.bktab th{
+  font-family:var(--f-mono); font-size:9.5px; letter-spacing:.12em;
+  text-transform:uppercase; color:var(--ink-faint);
+  font-weight:500; text-align:right; padding:0 0 6px;
+}
+.bktab th:first-child{text-align:left}
+.bktab td{
+  padding:5px 0; text-align:right;
+  border-top:1px solid var(--line);
+  font-variant-numeric:tabular-nums;
+}
+.bktab td:first-child{text-align:left; color:var(--ink-soft)}
+.bktab td:last-child{color:var(--accent)}
+/* 和本機不一樣的數字標出來，一眼看得到檔案帶了什麼進來 */
+.bktab td.hi{color:var(--ink); font-weight:600}
+.btn.bkdanger{border-color:var(--signal); color:var(--signal)}

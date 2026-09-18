@@ -1,0 +1,13 @@
+/* ── v6：每日新聞 ───────────────────────────────────────── */
+
+.bandbar{
+  display:flex; height:8px; border-radius:99px; overflow:hidden;
+  background:var(--line-soft); margin-top:12px;
+}
+.bandbar i{display:block; height:100%}
+.bandbar i.b1{background:var(--line)}
+.bandbar i.b2{background:var(--accent)}
+.bandbar i.b3{background:var(--gold)}
+
+/* 來源那一排在窄螢幕會擠成一團，讓標籤自己換行 */
+.chips .chip-btn[data-src]{max-width:100%}

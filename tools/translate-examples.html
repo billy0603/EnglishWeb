@@ -1,0 +1,118 @@
+<meta charset="utf-8">
+<title>批次補中譯 · 英文練功房</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body{font:15px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+       max-width:820px; margin:40px auto; padding:0 20px; color:#10302E; background:#F2F4F1}
+  h1{font-size:24px; margin:0 0 6px}
+  .sub{color:#4A6462; font-size:14px; margin:0 0 20px}
+  button{font:inherit; padding:10px 18px; border-radius:8px; border:0; cursor:pointer;
+         background:#0E7A6B; color:#fff}
+  button:disabled{opacity:.5; cursor:default}
+  .card{background:#fff; border:1px solid #D3DBD6; border-radius:12px; padding:18px; margin-top:16px}
+  .bar{height:8px; background:#E3E8E4; border-radius:99px; overflow:hidden; margin-top:12px}
+  .bar i{display:block; height:100%; width:0; background:#0E7A6B; transition:width .2s}
+  .mono{font-family:"IBM Plex Mono",ui-monospace,Consolas,monospace; font-size:12px; color:#4A6462}
+  pre{background:#EAEEEA; padding:12px; border-radius:8px; overflow:auto; font-size:12.5px; max-height:320px}
+  code{background:#EAEEEA; padding:1px 5px; border-radius:4px}
+</style>
+
+<h1>批次補中譯</h1>
+<p class="sub">
+  用瀏覽器內建的翻譯模型（Chrome 138 起）替 <code>examples-tatoeba.jsonl</code> 裡
+  只有英文、沒有中譯的例句補上中文，結果寫成 <code>data/examples-mt.jsonl</code>。
+  全部在本機跑：不連外、不用金鑰、不花錢。<br>
+  要透過 <code>python data/mt-serve.py</code> 開的伺服器打開這一頁，網頁才寫得回檔案。
+</p>
+
+<div class="card">
+  <button id="go">開始</button>
+  <span class="mono" id="stat">尚未開始</span>
+  <div class="bar"><i id="bar"></i></div>
+  <pre id="log" hidden></pre>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const say = t => { $("#stat").textContent = t; };
+
+/* 通用繁體 → 台灣用詞，跟 app 裡的 twTerms 同一份表 */
+let TW = {};
+function twTerms(s){
+  let out = "", i = 0;
+  while(i < s.length){
+    let hit = null;
+    for(let n = Math.min(6, s.length - i); n >= 1; n--){
+      const seg = s.substr(i, n);
+      if(TW[seg]){ hit = [seg, TW[seg]]; break; }
+    }
+    if(hit){ out += hit[1]; i += hit[0].length; } else { out += s[i]; i++; }
+  }
+  return out;
+}
+
+/* 翻出來的東西不見得能用，擋掉明顯壞掉的：沒中文、太長、原樣吐回來 */
+function bad(en, zh){
+  if(!zh) return "空的";
+  if(!/[一-鿿]/.test(zh)) return "沒有中文";
+  if(zh.length > 60) return "太長";
+  if(zh.trim().toLowerCase() === en.trim().toLowerCase()) return "原樣吐回";
+  if(/[A-Za-z]{12,}/.test(zh)) return "夾帶大段英文";
+  return null;
+}
+
+$("#go").onclick = async () => {
+  const btn = $("#go");
+  btn.disabled = true;
+  try{
+    if(!("Translator" in self)) throw new Error("這個瀏覽器沒有內建翻譯（需要 Chrome 138 以上）");
+
+    say("讀取字典與例句…");
+    TW = await (await fetch("../data/addons/tw-terms.json")).json();
+    const text = await (await fetch("../data/examples-tatoeba.jsonl")).text();
+    const rows = text.trim().split("\n").map(l => JSON.parse(l));
+    const todo = rows.filter(r => !r.ez);
+    say(`共 ${rows.length} 筆，其中 ${todo.length} 筆缺中譯`);
+
+    const avail = await Translator.availability({sourceLanguage:"en", targetLanguage:"zh-Hant"});
+    if(avail === "unavailable") throw new Error("這台機器不支援 en → zh-Hant");
+    const tr = await Translator.create({
+      sourceLanguage:"en", targetLanguage:"zh-Hant",
+      monitor(m){ m.addEventListener("downloadprogress", e => say("下載模型 " + Math.round(e.loaded*100) + "%")); }
+    });
+
+    const out = [], skipped = [];
+    const t0 = Date.now();
+    for(let i = 0; i < todo.length; i++){
+      const r = todo[i];
+      let zh = "";
+      try{ zh = twTerms((await tr.translate(r.en)) || ""); }catch(e){ zh = ""; }
+      const why = bad(r.en, zh);
+      if(why) skipped.push(r.w + "（" + why + "）");
+      else out.push({w:r.w, en:r.en, ez:zh});
+      if(i % 25 === 0 || i === todo.length - 1){
+        const pct = Math.round((i + 1) / todo.length * 100);
+        $("#bar").style.width = pct + "%";
+        const rate = (i + 1) / ((Date.now() - t0) / 1000);
+        say(`${i + 1} / ${todo.length}（${pct}%）· ${rate.toFixed(0)} 句/秒 · 可用 ${out.length}`);
+        await new Promise(r2 => setTimeout(r2, 0));      /* 讓畫面更新 */
+      }
+    }
+
+    say("寫回檔案…");
+    const body = out.map(o => JSON.stringify(o)).join("\n") + "\n";
+    const res = await fetch("/save?name=examples-mt.jsonl", {method:"POST", body});
+    if(!res.ok) throw new Error("寫檔失敗，HTTP " + res.status);
+
+    say(`完成：${out.length} 筆寫進 data/examples-mt.jsonl，跳過 ${skipped.length} 筆`);
+    const log = $("#log");
+    log.hidden = false;
+    log.textContent =
+      out.slice(0, 12).map(o => o.w + "\n  " + o.en + "\n  " + o.ez).join("\n") +
+      (skipped.length ? "\n\n跳過：" + skipped.slice(0, 40).join("、") : "");
+  }catch(e){
+    say("失敗：" + (e.message || e));
+    btn.disabled = false;
+  }
+};
+</script>

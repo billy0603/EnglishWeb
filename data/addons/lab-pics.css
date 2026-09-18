@@ -1,0 +1,34 @@
+/* ── v10：單字圖示 ───────────────────────────────────────── */
+
+/* emoji 的行高在各系統差很多，用 line-height:1 加固定寬度，
+   不然清單每一列的高度會跟著有沒有圖跳來跳去。 */
+.wpic{
+  display:inline-block; line-height:1; font-size:19px; flex:none;
+  font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;
+}
+.wpic.sm{font-size:15px; width:1.15em; text-align:center}
+.wrow .wpic{font-size:15px; width:1.15em; text-align:center}
+
+/* 單字卡正面：圖放在字上面，大到一眼看見，但不搶走單字本身 */
+.cardpic{
+  font-size:56px; line-height:1; margin:2px 0 10px;
+  font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;
+}
+
+/* 看圖記憶：題目那張圖要夠大才叫「看圖」 */
+.picbig{
+  font-size:88px; line-height:1; text-align:center; margin:18px 0 22px;
+  font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;
+}
+@media (max-width:560px){ .picbig{font-size:68px} .cardpic{font-size:46px} }
+
+/* 借來的圖（同源字）：淡一點，並在卡片上寫出借自哪個字。
+   不標出來的話，photographer 配 📷 會讓人以為那就是「相機」。 */
+.wpic.lent{opacity:.62}
+.cardpicwrap{margin:2px 0 10px}
+.cardpic.lent{opacity:.68}
+.cardpicfrom{
+  font-family:var(--f-mono); font-size:10.5px; color:var(--ink-faint);
+  margin-top:2px; letter-spacing:.02em;
+}
+.cardpicfrom b{color:var(--ink-soft); font-weight:500}

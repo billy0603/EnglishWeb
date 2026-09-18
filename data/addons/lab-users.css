@@ -1,0 +1,86 @@
+/* ── v18：本機多使用者 ──────────────────────────────────── */
+
+/* 每個人一個色相（--uh 由 JS 依名字算出來），切錯人一眼看得出來 */
+.uav{
+  display:inline-flex; align-items:center; justify-content:center;
+  width:30px; height:30px; flex:none; border-radius:50%;
+  background:hsl(var(--uh,160) 45% 88%); color:hsl(var(--uh,160) 55% 24%);
+  font-family:var(--f-display); font-weight:600; font-size:15px; line-height:1;
+}
+.uav.lg{width:44px; height:44px; font-size:21px}
+.uav.sm{width:20px; height:20px; font-size:11px; margin-right:7px; vertical-align:-4px}
+:root[data-theme="dark"] .uav,
+html:not([data-theme="light"]) .uav{background:hsl(var(--uh,160) 30% 26%); color:hsl(var(--uh,160) 60% 82%)}
+@media (prefers-color-scheme:light){
+  :root:not([data-theme="dark"]) .uav{background:hsl(var(--uh,160) 45% 88%); color:hsl(var(--uh,160) 55% 24%)}
+}
+
+/* 側邊欄最下面的「目前是誰」 */
+.uchip{
+  display:flex; align-items:center; gap:10px; width:100%; text-align:left;
+  border:1px solid var(--line); border-radius:var(--r); background:var(--card-2);
+  padding:8px 10px; cursor:pointer; color:var(--ink); font-family:var(--f-body);
+}
+.uchip:hover{border-color:var(--accent)}
+.uwho{display:flex; flex-direction:column; min-width:0}
+.uwho b{font-size:13.5px; line-height:1.3; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.uwho small{font-family:var(--f-mono); font-size:9.5px; letter-spacing:.1em;
+  text-transform:uppercase; color:var(--ink-faint)}
+
+/* 選人畫面：蓋住整個畫面，後面那一份 S 是空的 */
+.ulock{
+  position:fixed; inset:0; z-index:60; overflow-y:auto;
+  background:var(--paper); display:flex; align-items:center; justify-content:center; padding:24px 16px;
+}
+.ulockbox{width:100%; max-width:460px}
+.ulockbox h1{margin:2px 0 6px}
+.ulist{display:flex; flex-direction:column; gap:8px; margin-top:20px}
+.ubig{
+  display:flex; align-items:center; gap:12px; width:100%; text-align:left;
+  border:1px solid var(--line); border-radius:var(--r-lg); background:var(--card);
+  padding:12px 14px; cursor:pointer; color:var(--ink); font-family:var(--f-body);
+}
+.ubig:hover{border-color:var(--accent)}
+.ubig.on{border-color:var(--accent); background:var(--accent-wash)}
+.ubig .uwho b{font-size:16px}
+
+/* PIN 與名稱的內嵌輸入框（不用 prompt()：那會把整個分頁卡住） */
+.upin{display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-top:16px}
+.upin.col{align-items:flex-start}
+.upin label{font-family:var(--f-mono); font-size:10.5px; letter-spacing:.1em;
+  text-transform:uppercase; color:var(--ink-faint)}
+.upin input{
+  border:1px solid var(--line); border-radius:var(--r); background:var(--card);
+  color:var(--ink); font-family:var(--f-mono); font-size:15px; padding:8px 10px; width:110px;
+}
+.upin input[type="text"]{font-family:var(--f-body); width:170px}
+.upin input:focus{outline:2px solid var(--accent); outline-offset:1px}
+.upin input.bad{border-color:var(--signal); animation:ushake .25s}
+@keyframes ushake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.upinmsg{color:var(--signal); font-size:12.5px}
+
+/* 使用者頁 */
+.utabwrap{overflow-x:auto}
+.utab{min-width:560px}
+.utab tr.now td{background:var(--accent-wash)}
+.utab td:last-child{text-align:right}
+.ubars{display:flex; flex-direction:column; gap:14px; margin-top:18px}
+.ubar{display:grid; grid-template-columns:90px minmax(0,1fr) 78px; gap:8px 10px; align-items:center}
+.ubarname{font-size:13.5px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.ubar .ubarname{grid-row:span 2}
+.ubartrack{height:8px; border-radius:99px; background:var(--card-2); overflow:hidden}
+.ubarfill{height:100%; border-radius:99px; background:hsl(var(--uh,160) 55% 45%)}
+.ubarfill.kn{opacity:.45}
+.ubar .mono{font-size:11.5px; text-align:right}
+
+.ugrid{display:grid; gap:14px; grid-template-columns:repeat(auto-fill,minmax(310px,1fr))}
+.ucard{border-left:3px solid hsl(var(--uh,160) 55% 45%)}
+.ucard.now{background:var(--card-2)}
+.upanel:empty{display:none}
+.urow{display:flex; align-items:flex-start; gap:9px; font-size:13.5px; cursor:pointer}
+.urow input{margin-top:3px; flex:none}
+
+@media (max-width:760px){
+  .ubar{grid-template-columns:70px minmax(0,1fr) 66px}
+  .ugrid{grid-template-columns:minmax(0,1fr)}
+}

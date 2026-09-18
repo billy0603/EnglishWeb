@@ -1,0 +1,90 @@
+[
+{"id":"toeic-a","name":"多益模擬卷 A","zh":"職場情境為主，句子填空＋段落填空＋單篇閱讀","kind":"TOEIC","band":"B1–B2","mins":20,
+ "note":"難度接近多益 550–750 分區間。作答時先看選項差異在哪：詞性、時態、還是介系詞。",
+ "sections":[
+  {"type":"gram","name":"Part 5 句子填空","desc":"每題一個空格，選最恰當的一個字。",
+   "items":[
+    {"q":"All visitors must ___ at the front desk before entering the lab.","opts":["register","registers","registering","registration"],"a":0,"why":"must 後面接原形動詞，所以是 register。"},
+    {"q":"The shipment was delayed ___ a problem at customs.","opts":["because","because of","although","however"],"a":1,"why":"後面是名詞片語 a problem，要用 because of；because 才接句子。"},
+    {"q":"Ms. Chen has worked here ___ 2018.","opts":["for","since","during","while"],"a":1,"why":"since 接時間點，for 接時間長度。"},
+    {"q":"Please make sure the invoice ___ to the client by Friday.","opts":["sends","is sent","sending","send"],"a":1,"why":"invoice 是被寄出的，要用被動 is sent。"},
+    {"q":"The new software is much easier ___ than the old one.","opts":["use","to use","using","used"],"a":1,"why":"easy / difficult 後面接 to V。"},
+    {"q":"Employees are encouraged to submit ideas, ___ small.","opts":["however","no matter how","whatever","even"],"a":1,"why":"no matter how small 是固定讓步結構。"},
+    {"q":"If the parts ___ tomorrow, we can finish the order on time.","opts":["will arrive","arrive","arrived","would arrive"],"a":1,"why":"第一類條件句：if 子句用現在式，主句用 will。"},
+    {"q":"The report contains ___ information about the new market.","opts":["a detailed","detailed","details","detail"],"a":1,"why":"information 不可數，前面不加 a；需要形容詞 detailed。"},
+    {"q":"Our sales figures this quarter are ___ higher than expected.","opts":["very","much","too","so"],"a":1,"why":"修飾比較級用 much / far / slightly，不用 very。"},
+    {"q":"The manager asked us ___ the meeting until Thursday.","opts":["postpone","postponing","to postpone","postponed"],"a":2,"why":"ask someone to V 是固定句型。"},
+    {"q":"Neither the supervisor nor the technicians ___ aware of the leak.","opts":["was","were","is","has been"],"a":1,"why":"neither A nor B 的動詞跟著最靠近的 B（technicians，複數）。"},
+    {"q":"We chose this supplier for its ___ delivery record.","opts":["rely","reliable","reliably","reliability"],"a":1,"why":"修飾名詞 record 要用形容詞 reliable。"}]},
+  {"type":"cloze","name":"Part 6 段落填空","desc":"讀完整段再選，四個空格的答案彼此有關。",
+   "text":["To: All staff\nFrom: Facilities\nSubject: Lift maintenance, 14–16 May","The east lift will be out of service from 14 May to 16 May. During this period, please (1) the west lift or the stairs. We expect longer waits between 8:30 and 9:30 in the morning, (2) we suggest arriving a little earlier if you have a morning meeting.","Deliveries will be redirected to the loading bay on level B1. If you are expecting a large package, (3) the front desk one day in advance so that we can arrange help.","We apologise for the inconvenience and thank you for your (4)."],
+   "items":[
+    {"q":"(1)","opts":["to use","use","using","used"],"a":1,"why":"please 開頭的祈使句用原形動詞 use。"},
+    {"q":"(2)","opts":["so","but","because","although"],"a":0,"why":"前面是原因（等更久），後面是建議，用 so 表結果。"},
+    {"q":"(3)","opts":["notify","notifying","notified","to notify"],"a":0,"why":"祈使句，用原形 notify；notify somebody 不加 to。"},
+    {"q":"(4)","opts":["patient","patiently","patience","patiently waiting"],"a":2,"why":"your 後面要名詞，thank you for your patience 是固定說法。"}]},
+  {"type":"read","name":"Part 7 單篇閱讀","desc":"讀一封信，回答四題。","text":["From: r.silva@nordicprint.example\nTo: purchasing@hualien-books.example\nDate: 3 June\nSubject: Order 88214 — partial shipment","Dear Ms. Kao,","Thank you for your order of 3,000 copies of Island Grammar. I am writing to let you know that we can ship 2,000 copies on 10 June as planned, but the remaining 1,000 will not be ready until 24 June. The delay is caused by a paper shortage at our mill, not by anything on your side.","You have two options. We can hold the whole order and ship 3,000 copies together on 24 June, or we can send 2,000 now at no extra freight cost and the rest later. Most schools we work with prefer the second option because it lets them start the term with stock on hand.","If we do not hear from you by 6 June, we will ship the 2,000 copies as scheduled. Please also note that the invoice will be issued once the full order has been delivered, so no payment is due this month.","Kind regards,\nRafael Silva\nAccount Manager, Nordic Print"],
+   "items":[
+    {"q":"What is the main purpose of the email?","opts":["To ask for payment of an invoice","To explain that part of an order will be late","To cancel an order of 3,000 copies","To offer a discount on freight"],"a":1,"why":"信的第二段就說明 1,000 本要到 6/24 才好，其餘都是延伸說明。"},
+    {"q":"Why is the shipment delayed?","opts":["The customer changed the order","A shortage of paper at the mill","A problem at customs","The books were printed incorrectly"],"a":1,"why":"caused by a paper shortage at our mill。"},
+    {"q":"What will happen if Ms. Kao does not reply by 6 June?","opts":["The order will be cancelled","The full order will ship on 24 June","2,000 copies will ship as scheduled","An invoice will be issued immediately"],"a":2,"why":"最後一段：If we do not hear from you by 6 June, we will ship the 2,000 copies as scheduled。"},
+    {"q":"What does Mr. Silva say about payment?","opts":["It is due this month","It is due when the full order arrives","It must be paid before shipping","A deposit is required"],"a":1,"why":"invoice 在全數交貨後才開出，所以本月不須付款。"}]}]},
+
+{"id":"ge-a","name":"學測模擬卷 A","zh":"詞彙、綜合測驗、閱讀理解，主題偏校園與社會","kind":"學測","band":"B1–B2","mins":25,
+ "note":"題型與大考中心的英文考科相近。綜合測驗要看整段語意，不要只看空格前後兩個字。",
+ "sections":[
+  {"type":"gram","name":"詞彙題","desc":"選出最適合空格的字。",
+   "items":[
+    {"q":"Because of the typhoon, the concert was ___ until next month.","opts":["postponed","promoted","protected","produced"],"a":0,"why":"postpone 是延期，符合颱風的語境。"},
+    {"q":"The museum offers a ___ tour every Saturday morning, so you do not have to pay.","opts":["formal","free","final","fluent"],"a":1,"why":"後半句說不用付錢，所以是免費導覽 free。"},
+    {"q":"Studies show that a short nap can ___ your memory.","opts":["improve","imagine","import","impress"],"a":0,"why":"improve memory 是固定搭配。"},
+    {"q":"She spoke so ___ that no one in the back row could hear her.","opts":["loudly","quietly","clearly","quickly"],"a":1,"why":"後排聽不到，所以是講得很小聲 quietly。"},
+    {"q":"The two brothers look alike, but their personalities are completely ___.","opts":["similar","different","familiar","popular"],"a":1,"why":"but 表示轉折，外表像但個性完全不同。"},
+    {"q":"Volunteers ___ over two tonnes of rubbish from the beach last weekend.","opts":["collected","connected","corrected","competed"],"a":0,"why":"collect rubbish 是撿垃圾。"},
+    {"q":"He is a ___ reader: he finishes three novels a week.","opts":["heavy","strong","keen","wide"],"a":2,"why":"keen reader 指熱衷的讀者，是常見搭配。"},
+    {"q":"The rules apply to everyone ___ of age or experience.","opts":["instead","regardless","because","in spite"],"a":1,"why":"regardless of 是不論；in spite 要接 of 且語意不合。"}]},
+  {"type":"cloze","name":"綜合測驗","desc":"依整段語意與語法選填。",
+   "text":["Ten years ago, the alley behind Guangfu Market was known for one thing: rubbish. Then a retired teacher named Mr. Hsu started sweeping it every morning. He did not (1) anyone to join him. He simply swept, and then he planted two pots of basil by the wall.","Within a year, the alley (2) into something else. Neighbours added their own pots. A café owner painted the back wall white and let students draw on it. The city, (3) noticing that the alley had become popular, installed two benches and a light.","Mr. Hsu is now eighty-one and no longer sweeps. He says the alley (4) itself, because too many people would notice if it went back to what it was."],
+   "items":[
+    {"q":"(1)","opts":["ask","asked","asking","to ask"],"a":0,"why":"did not 後面接原形動詞 ask。"},
+    {"q":"(2)","opts":["turns","turned","has turned","was turning"],"a":1,"why":"整段在敘述過去發生的事，用過去式 turned。"},
+    {"q":"(3)","opts":["after","before","upon","despite"],"a":2,"why":"upon noticing 是在注意到之後就立刻做，語意與時序都合。"},
+    {"q":"(4)","opts":["takes care of","takes place","takes off","takes over"],"a":0,"why":"take care of itself 是自己會顧好自己。"}]},
+  {"type":"read","name":"閱讀理解","desc":"讀完文章回答四題。","text":["In 2016, a small town in Hokkaido tried an experiment. Instead of building a new library, it turned twelve bus stops into book boxes. Each box held about forty books. There was no card, no fine, and no record of who borrowed what. Residents were simply asked to return a book when they finished it, or to leave a different one in its place.","Librarians in nearby cities predicted that most of the books would disappear within a month. They were half right. In the first three months, 380 books left the boxes and only 240 came back. But the boxes did not empty. Instead, they filled with books nobody had put there on purpose: cookbooks, manuals, novels in Russian, a 1974 atlas.","By the second year, the town counted more books in the boxes than it had started with. The collection had also changed character. The original forty titles per box had been chosen by a committee; what replaced them was chosen by whoever walked past. A librarian who studied the project called this the difference between a collection and a conversation.","The town still has no new library. It does have a rule, added in 2019 after a complaint: no textbooks. Students, it turned out, were leaving last year's exam books in the boxes and taking novels home."],
+   "items":[
+    {"q":"What was the town's experiment?","opts":["Building a library at a bus stop","Turning bus stops into book boxes","Giving free books to students","Lending books by mail"],"a":1,"why":"第一段：it turned twelve bus stops into book boxes。"},
+    {"q":"What did the nearby librarians expect?","opts":["That the books would mostly disappear","That the town would build a library","That residents would donate money","That students would use the boxes most"],"a":0,"why":"predicted that most of the books would disappear within a month。"},
+    {"q":"Why does the writer say the librarians were 'half right'?","opts":["Half the boxes were removed","More books left than returned, but the boxes still filled up","Half the books were in Russian","The project ended after three months"],"a":1,"why":"380 出去只有 240 回來（他們說對了），但箱子沒空，被別的書填滿（他們說錯了）。"},
+    {"q":"What does the 2019 rule suggest about the students?","opts":["They stopped using the boxes","They preferred textbooks to novels","They used the boxes to get rid of old exam books","They returned more books than they took"],"a":2,"why":"最後一句：學生把去年的考試用書留下、帶走小說，所以規則禁止教科書。"}]}]},
+
+{"id":"toeic-b","name":"多益模擬卷 B","zh":"進階職場英文，時態、語態、連接詞的細節辨析","kind":"TOEIC","band":"B2–C1","mins":22,
+ "note":"難度接近多益 750 分以上。這一卷刻意多放介系詞與慣用搭配，錯的題目直接抄進錯題本。",
+ "sections":[
+  {"type":"gram","name":"Part 5 句子填空","desc":"每題一個空格，選最恰當的一個字。",
+   "items":[
+    {"q":"The audit revealed that costs had risen ___ 18 percent over two years.","opts":["at","by","for","to"],"a":1,"why":"上升的幅度用 by；rise to 才是上升到某個數字。"},
+    {"q":"___ the delay, the team still delivered a working prototype.","opts":["Despite","Although","However","Because"],"a":0,"why":"後面是名詞片語 the delay，要用介系詞 Despite。"},
+    {"q":"Only after the second inspection ___ the fault identified.","opts":["was","it was","had","did"],"a":0,"why":"Only after 放句首要倒裝，助動詞或 be 動詞提前：was the fault identified。"},
+    {"q":"The board would have approved the budget if the forecast ___ more conservative.","opts":["was","were","had been","would be"],"a":2,"why":"與過去事實相反的條件句：if had been + would have approved。"},
+    {"q":"Staff are expected to comply ___ the new safety guidelines.","opts":["to","with","for","at"],"a":1,"why":"comply 固定接 with。"},
+    {"q":"The supplier attributed the shortage ___ a fire at its warehouse.","opts":["on","to","for","with"],"a":1,"why":"attribute A to B 是把 A 歸因於 B。"},
+    {"q":"We need a solution ___ does not require rewriting the whole module.","opts":["what","which","who","whose"],"a":1,"why":"先行詞是物且缺主格關係代名詞，用 which（或 that）。"},
+    {"q":"Sales in the region have grown steadily, ___ suggests the campaign worked.","opts":["that","which","what","it"],"a":1,"why":"逗號後補述整個前句，用 which，不能用 that。"},
+    {"q":"The contract stipulates that the deposit ___ refunded within 30 days.","opts":["is","be","will be","being"],"a":1,"why":"stipulate / require / demand 後的 that 子句用假設語氣原形 be。"},
+    {"q":"___ of the two proposals addresses the licensing issue.","opts":["Neither","None","Either","Both"],"a":0,"why":"兩者皆不用 Neither，且動詞是單數 addresses。"},
+    {"q":"The figures in the appendix are consistent ___ those in the summary.","opts":["to","with","of","for"],"a":1,"why":"consistent 固定接 with。"},
+    {"q":"He is the only member of staff ___ has access to the archive.","opts":["which","whom","who","whose"],"a":2,"why":"先行詞是人且做主詞，用 who。"}]},
+  {"type":"cloze","name":"Part 6 段落填空","desc":"注意整段的時態一致與邏輯連接。",
+   "text":["Notice to tenants — Water tank cleaning","The building's water tanks will be cleaned on 8 July. Water will be shut off between 9 a.m. and 3 p.m. We recommend that each household (1) enough water for the day in advance.","The cleaning is carried out annually and is required (2) city regulations. Last year the work finished two hours early, (3) we cannot promise the same this time.","If your unit has an independent pump, please leave it switched off during the shutdown. Running a pump with no water in the line can damage it, and repairs (4) the tenant's responsibility."],
+   "items":[
+    {"q":"(1)","opts":["stores","store","stored","storing"],"a":1,"why":"recommend that 子句用假設語氣原形 store。"},
+    {"q":"(2)","opts":["by","of","for","from"],"a":0,"why":"be required by regulations，被動的執行者用 by。"},
+    {"q":"(3)","opts":["so","but","therefore","because"],"a":1,"why":"去年提早結束但今年不保證，是轉折，用 but。"},
+    {"q":"(4)","opts":["is","are","be","being"],"a":1,"why":"主詞 repairs 是複數，動詞用 are。"}]},
+  {"type":"read","name":"Part 7 單篇閱讀","desc":"讀一則公告，回答四題。","text":["Internal memo — Expense policy update, effective 1 September","Two changes to the expense policy take effect on 1 September.","First, receipts must be submitted within 30 days of purchase. Claims older than 30 days will be processed only with a written approval from a department head. This replaces the previous 60-day window. The change follows an audit that found nearly a fifth of claims arriving more than three months late, which made quarterly reporting unreliable.","Second, taxi fares under NT$500 no longer require a receipt image, only the amount and the date. This applies to taxis and ride-hailing apps, but not to airport transfers, which still require full documentation regardless of amount.","Meals during domestic travel remain capped at NT$800 per day. The cap has not changed since 2021 and will be reviewed in December, not before. Please do not submit requests for exceptions in the meantime; they will be returned unread.","Questions should go to finance-ops, not to individual accountants."],
+   "items":[
+    {"q":"What is the main change to the deadline for receipts?","opts":["It has been extended to 60 days","It has been shortened to 30 days","It has been removed","It now depends on the amount"],"a":1,"why":"30 天內提交，取代原本 60 天的規定。"},
+    {"q":"Why was the deadline changed?","opts":["Employees asked for a simpler rule","An audit found many claims arrived very late","The finance team was short-staffed","Taxi costs had risen"],"a":1,"why":"The change follows an audit that found nearly a fifth of claims arriving more than three months late。"},
+    {"q":"Which expense still needs full documentation?","opts":["A NT$300 taxi ride","A NT$450 ride-hailing trip","An airport transfer","A NT$700 lunch"],"a":2,"why":"but not to airport transfers, which still require full documentation regardless of amount。"},
+    {"q":"What does the memo say about the meal cap?","opts":["It will rise in September","It will be reviewed in December","Exceptions can be requested now","It was last changed this year"],"a":1,"why":"will be reviewed in December, not before，且明確要求期間不要提例外申請。"}]}]}
+]

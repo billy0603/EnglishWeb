@@ -1,0 +1,35 @@
+/* ── v15：討論題目 ───────────────────────────────────────── */
+
+.dcard .zh{font-size:13px; color:var(--ink-soft); line-height:1.5}
+
+/* 題目本身要夠大 —— 這一頁的重點就是那一句話 */
+.dq .dqtext{
+  font-family:var(--f-display); font-size:21px; line-height:1.45;
+  margin-top:6px; text-wrap:balance;
+}
+.dq .dqzh{margin-top:6px; font-size:14px; color:var(--ink-soft)}
+
+/* 計時中的樣子：只換顏色，不閃爍 —— 閃爍會讓人分心去看時間 */
+#dClock{font-size:13px; letter-spacing:.04em}
+#dClock.hot{border-color:var(--signal); color:var(--signal)}
+
+.dlines{display:grid; gap:10px; margin-top:12px}
+.dline .en{font-size:14.5px; line-height:1.55}
+.dline .zh{font-size:13px; color:var(--ink-soft); margin-top:2px}
+
+.dask{margin:12px 0 0; padding-left:22px; display:grid; gap:12px}
+.dask li{padding-left:2px}
+.dask .en{font-size:15px; line-height:1.5}
+.dask .zh{font-size:13px; color:var(--ink-soft); margin-top:2px}
+
+.dside{margin:12px 0 0; padding:0; list-style:none; display:grid; gap:10px}
+.dside li{
+  padding:9px 12px; border-radius:var(--r); background:var(--card-2);
+  border-left:3px solid var(--line);
+}
+.dside.pro li{border-left-color:var(--accent)}
+.dside.con li{border-left-color:var(--signal)}
+.dside .en{display:block; font-size:14px; line-height:1.5}
+.dside .zh{display:block; font-size:12.5px; color:var(--ink-soft); margin-top:3px}
+
+@media (max-width:760px){ .dq .dqtext{font-size:18px} }

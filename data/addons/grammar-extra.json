@@ -1,0 +1,203 @@
+{
+"L1":[
+{"t":"Do / Does in questions and negatives","zh":"用 do / does 造問句與否定句",
+ "points":[
+  "一般動詞的問句要借 <code>do / does</code>：<code>You like coffee → Do you like coffee?</code>，主動詞回到原形。",
+  "第三人稱單數（he / she / it）用 <code>does</code>，而且 <b>s 只出現一次</b>：<code>Does she work here?</code>（不是 does she works）。",
+  "否定句同理：<code>I don't know</code>、<code>He doesn't drive</code>。過去式全部用 <code>did / didn't</code>，不分人稱。"],
+ "ex":[
+  {"en":"Do you take the MRT to work?","zh":"你搭捷運上班嗎？","note":"你／我們／他們用 do"},
+  {"en":"She doesn't eat beef.","zh":"她不吃牛肉。","note":"doesn't 後面接原形 eat"},
+  {"en":"Did they call you back?","zh":"他們回電給你了嗎？","note":"過去式一律 did + 原形"}],
+ "quiz":[
+  {"q":"___ your brother work on Saturdays?","o":["Do","Does","Is","Did"],"a":1,"why":"主詞 your brother 是第三人稱單數，現在式問句用 <code>Does</code>。"},
+  {"q":"I ___ have his number.","o":["don't","doesn't","am not","didn't have"],"a":0,"why":"主詞 I，現在式否定用 <code>don't</code>。"},
+  {"q":"He ___ finish the report yesterday.","o":["doesn't","don't","didn't","isn't"],"a":2,"why":"有 yesterday，是過去式否定，用 <code>didn't</code> 加原形。"}]},
+
+{"t":"Adverbs of frequency and their position","zh":"頻率副詞放哪裡",
+ "points":[
+  "常見順序由多到少：<code>always > usually > often > sometimes > rarely > never</code>。",
+  "位置規則：<b>be 動詞之後</b>、<b>一般動詞之前</b>：<code>She is always late</code>／<code>She always walks</code>。",
+  "有助動詞時放在助動詞後面：<code>I have never been to Kyoto</code>。<code>sometimes</code> 可以放句首，其他多數不行。"],
+ "ex":[
+  {"en":"He is usually in the office by eight.","zh":"他通常八點前就在辦公室。","note":"be 動詞之後"},
+  {"en":"I never drink coffee after lunch.","zh":"我午餐後從不喝咖啡。","note":"一般動詞之前"},
+  {"en":"Sometimes we eat out on Fridays.","zh":"我們有時星期五出去吃。","note":"sometimes 可放句首"}],
+ "quiz":[
+  {"q":"She ___ takes the bus to school.","o":["always is","is always","always","take always"],"a":2,"why":"takes 是一般動詞，頻率副詞放在它<b>前面</b>：always takes。"},
+  {"q":"They are ___ busy on Monday mornings.","o":["often","often are","are often busy","busy often"],"a":0,"why":"be 動詞 are 之後直接接 often。"},
+  {"q":"I have ___ tried surfing.","o":["never","never been","not never","ever not"],"a":0,"why":"有助動詞 have 時，副詞放 have 之後：have never tried。"}]},
+
+{"t":"Will and be going to","zh":"will 與 be going to 的分工",
+ "points":[
+  "<code>will</code>：說話當下才決定、預測、承諾。<code>I'll help you.</code>",
+  "<code>be going to</code>：早就計畫好的事，或眼前有跡象。<code>I'm going to visit my aunt on Sunday.</code>",
+  "看得到證據的預測偏好 be going to：<code>Look at the sky. It's going to rain.</code>"],
+ "ex":[
+  {"en":"I'll get it. Don't move.","zh":"我去拿，你別動。","note":"當下決定"},
+  {"en":"We're going to move house in July.","zh":"我們七月要搬家。","note":"已定的計畫"},
+  {"en":"Careful, that shelf is going to fall.","zh":"小心，那個架子要倒了。","note":"眼前的跡象"}],
+ "quiz":[
+  {"q":"A: The phone is ringing. B: I ___ answer it.","o":["am going to","will","going to","am answering"],"a":1,"why":"電話響了才決定去接，屬於當下決定，用 <code>will</code>。"},
+  {"q":"She ___ start a Japanese course next month. She already paid.","o":["will","is going to","would","is starting to"],"a":1,"why":"已經付錢，是既定計畫，用 <code>be going to</code>。"},
+  {"q":"Look at those clouds. It ___ rain.","o":["will","is going to","would","rains"],"a":1,"why":"有眼前證據的預測，慣用 <code>be going to</code>。"}]},
+
+{"t":"Imperatives and making suggestions","zh":"祈使句與提議的說法",
+ "points":[
+  "祈使句用<b>原形動詞</b>開頭，不寫主詞：<code>Sit down. / Don't touch that.</code>",
+  "加 <code>please</code> 會客氣，放句首或句尾都可以：<code>Please wait here. / Wait here, please.</code>",
+  "提議三種常用：<code>Let's + 原形</code>、<code>Why don't we + 原形</code>、<code>How about + V-ing</code>。"],
+ "ex":[
+  {"en":"Take the second left after the bank.","zh":"過銀行後第二個路口左轉。","note":"指路常用祈使句"},
+  {"en":"Let's meet at seven instead.","zh":"我們改七點見吧。","note":"Let's + 原形"},
+  {"en":"How about taking the train?","zh":"搭火車怎麼樣？","note":"How about + V-ing"}],
+ "quiz":[
+  {"q":"___ forget to bring your ID.","o":["Not","No","Don't","Doesn't"],"a":2,"why":"祈使句的否定用 <code>Don't</code> 加原形動詞。"},
+  {"q":"How about ___ a break?","o":["take","to take","taking","we take"],"a":2,"why":"<code>How about</code> 後面接 V-ing。"},
+  {"q":"___ ask her tomorrow.","o":["Let's","Let us to","Lets to","Let"],"a":0,"why":"提議用 <code>Let's</code> 加原形動詞。"}]},
+
+{"t":"Some, any, much, many, a lot of","zh":"數量詞怎麼選",
+ "points":[
+  "可數名詞用 <code>many / a few</code>；不可數用 <code>much / a little</code>；兩者都可用 <code>a lot of / some</code>。",
+  "<code>some</code> 多用於肯定句，<code>any</code> 多用於否定與疑問：<code>I have some time / I don't have any time</code>。",
+  "客氣邀請時常故意用 some：<code>Would you like some tea?</code>"],
+ "ex":[
+  {"en":"There aren't many seats left.","zh":"沒剩幾個位子了。","note":"seats 可數 → many"},
+  {"en":"We don't have much time.","zh":"我們時間不多。","note":"time 不可數 → much"},
+  {"en":"I bought a lot of fruit at the market.","zh":"我在市場買了很多水果。","note":"a lot of 兩種名詞都行"}],
+ "quiz":[
+  {"q":"How ___ money do you need?","o":["many","much","a lot","few"],"a":1,"why":"money 是不可數名詞，用 <code>much</code>。"},
+  {"q":"Do you have ___ questions?","o":["some","any","much","a little"],"a":1,"why":"疑問句配可數名詞，慣用 <code>any</code>。"},
+  {"q":"There are only ___ chairs in the room.","o":["a little","much","a few","any"],"a":2,"why":"chairs 可數，少量用 <code>a few</code>。"}]}
+],
+
+"L2":[
+{"t":"Causative verbs: make, let, have, get","zh":"使役動詞的四種接法",
+ "points":[
+  "<code>make / let / have</code> 後面接<b>原形動詞</b>：<code>She made me wait. / Let me try. / I had him check it.</code>",
+  "<code>get</code> 要用 to V：<code>I got him to check it.</code>（帶有說服的意味）",
+  "受詞是「被動作用」的東西時，一律用 p.p.：<code>I had my bike repaired.</code>（我把車送修）"],
+ "ex":[
+  {"en":"My boss made me rewrite the whole thing.","zh":"我老闆叫我整份重寫。","note":"make + 原形"},
+  {"en":"I finally got her to answer the email.","zh":"我終於讓她回了那封信。","note":"get + to V"},
+  {"en":"We had the contract reviewed by a lawyer.","zh":"我們請律師審過合約了。","note":"have + 受詞 + p.p."}],
+ "quiz":[
+  {"q":"She let her son ___ the tablet for an hour.","o":["to use","use","using","used"],"a":1,"why":"<code>let</code> 後面接原形動詞。"},
+  {"q":"I need to get someone ___ this translated.","o":["do","to do","doing","does"],"a":1,"why":"<code>get</code> 是四個裡唯一要 <code>to V</code> 的。"},
+  {"q":"He had his passport ___ at the counter.","o":["check","checking","checked","to check"],"a":2,"why":"護照是被檢查的，用 <code>have + 受詞 + p.p.</code>。"}]},
+
+{"t":"So, such, too, enough","zh":"程度與結果句型",
+ "points":[
+  "<code>so + 形容詞/副詞</code>、<code>such + (a) 形容詞 + 名詞</code>：<code>so hot / such a hot day</code>。",
+  "結果子句用 that：<code>It was so hot that we stayed inside.</code>",
+  "<code>too + 形容詞 + to V</code>（太…以致不能）；<code>形容詞 + enough + to V</code>（足夠…可以）。兩者語意相反。"],
+ "ex":[
+  {"en":"It was such a long meeting that I missed my train.","zh":"會議長到我錯過火車。","note":"such a + 形容詞 + 名詞"},
+  {"en":"The box is too heavy to carry alone.","zh":"這箱子太重，一個人搬不動。","note":"too...to 已含否定"},
+  {"en":"She is old enough to decide for herself.","zh":"她年紀足夠自己決定了。","note":"enough 放形容詞之後"}],
+ "quiz":[
+  {"q":"It was ___ a good film that I watched it twice.","o":["so","such","too","very"],"a":1,"why":"後面是「形容詞 + 名詞」（good film），要用 <code>such</code>。"},
+  {"q":"He spoke ___ quickly that nobody understood.","o":["such","too","so","enough"],"a":2,"why":"修飾副詞 quickly 要用 <code>so</code>。"},
+  {"q":"The coffee is too hot ___.","o":["to drink","to drink it","for drinking","drinking"],"a":0,"why":"<code>too + 形容詞 + to V</code>，受詞不重複，不能寫 to drink it。"}]},
+
+{"t":"Time clauses and tense agreement","zh":"時間連接詞與時態搭配",
+ "points":[
+  "<code>when / after / before / as soon as / until</code> 引導的時間子句<b>不用未來式</b>：<code>I'll call you when I get there</code>（不是 when I will get）。",
+  "<code>while</code> 多接進行式（同時發生），<code>as soon as</code> 強調一結束就接著。",
+  "<code>until</code> 是「直到…為止」，中文常誤譯成「直到…才」，注意配否定：<code>He didn't leave until she arrived.</code>"],
+ "ex":[
+  {"en":"As soon as the file uploads, I'll send the link.","zh":"檔案一上傳完我就把連結寄給你。","note":"時間子句用現在式"},
+  {"en":"While I was cooking, the power went out.","zh":"我在做菜時停電了。","note":"while + 進行式"},
+  {"en":"We won't start until everyone is here.","zh":"等大家都到我們才開始。","note":"until + 現在式"}],
+ "quiz":[
+  {"q":"I'll text you when the train ___.","o":["will arrive","arrives","arrived","is arriving"],"a":1,"why":"時間子句不用未來式，用現在式 <code>arrives</code>。"},
+  {"q":"___ I was walking home, it started to rain.","o":["As soon as","Until","While","After"],"a":2,"why":"兩件事同時進行，用 <code>While</code> 搭配過去進行式。"},
+  {"q":"She didn't say anything ___ the meeting ended.","o":["until","while","as soon as","since"],"a":0,"why":"「直到會議結束才說」＝ didn't ... <code>until</code>。"}]},
+
+{"t":"Punctuation and connectors","zh":"標點與連接詞的正確用法",
+ "points":[
+  "兩個完整句子不能只用逗號連接（逗號誤接）。要用<b>句號</b>、<b>分號</b>，或加上 <code>and / but / so</code> 等連接詞。",
+  "<code>however / therefore / moreover</code> 是連接<b>副詞</b>，不能像 but 一樣連兩句：<code>It rained; however, we went.</code>（分號或句號＋逗號）",
+  "從屬子句放句首時後面要逗號：<code>Although it rained, we went.</code>；放句尾則多不加。"],
+ "ex":[
+  {"en":"The test failed twice; we shipped anyway.","zh":"測試失敗兩次，我們還是出貨了。","note":"分號連兩個完整句"},
+  {"en":"The data looks clean. However, two rows are duplicated.","zh":"資料看起來乾淨，不過有兩列重複。","note":"however 自成一句的開頭"},
+  {"en":"Because the road was closed, we took the long way.","zh":"因為路封了，我們繞遠路。","note":"從屬子句在前，加逗號"}],
+ "quiz":[
+  {"q":"Which sentence is punctuated correctly?","o":["It was late, we left.","It was late; we left.","It was late, however we left.","It was late so, we left."],"a":1,"why":"兩個完整句用<b>分號</b>連接才正確；A 是逗號誤接。"},
+  {"q":"The plan is expensive; ___, it is the only option.","o":["but","however","although","and"],"a":1,"why":"分號後面接連接副詞 <code>however</code>（後面要逗號）。"},
+  {"q":"___ the budget was cut, the team still finished on time.","o":["Despite","Although","However","Because of"],"a":1,"why":"後面是完整子句，要用從屬連接詞 <code>Although</code>。"}]},
+
+{"t":"When to use the","zh":"the 該用不該用",
+ "points":[
+  "第一次提到用 a / an，之後再提用 the：<code>I saw a dog. The dog was limping.</code>",
+  "獨一無二、上下文唯一、最高級與序數前用 the：<code>the sun / the manager / the best / the first</code>。",
+  "泛指複數與不可數名詞<b>不加</b> the：<code>Books are expensive.</code>（書很貴，泛指）；<code>the books on my desk</code>（特定那些）。"],
+ "ex":[
+  {"en":"She works at a bank near the station.","zh":"她在車站附近的一家銀行工作。","note":"a bank 未特指，the station 上下文唯一"},
+  {"en":"Coffee keeps me awake.","zh":"咖啡讓我睡不著。","note":"泛指不可數，不加 the"},
+  {"en":"This is the third time you've asked.","zh":"這是你第三次問了。","note":"序數前加 the"}],
+ "quiz":[
+  {"q":"___ information in this report is out of date.","o":["A","An","The","（不加）"],"a":2,"why":"指這份報告裡<b>特定</b>的資訊，用 <code>The</code>。"},
+  {"q":"___ children learn languages faster than adults.","o":["The","A","（不加）","An"],"a":2,"why":"泛指所有兒童，複數名詞前不加冠詞。"},
+  {"q":"He is ___ only person who has the key.","o":["a","an","the","（不加）"],"a":2,"why":"<code>only</code> 表示唯一，前面用 <code>the</code>。"}]}
+],
+
+"L3":[
+{"t":"Advanced unreal conditionals","zh":"假設語氣的進階變體",
+ "points":[
+  "<code>Were it not for / But for + 名詞</code>＝要不是有…：<code>But for her notes, I would have failed.</code>",
+  "<code>If I were to + 原形</code>：假想未來的可能，語氣更迂迴；<code>Should you need help, call me</code>＝萬一你需要幫忙。",
+  "if 省略時要倒裝：<code>Had I known, I would have said something.</code>（= If I had known）"],
+ "ex":[
+  {"en":"Were it not for the subsidy, the line would have closed in 2011.","zh":"要不是有補貼，這條路線 2011 年就停駛了。","note":"Were it not for = If it were not for"},
+  {"en":"Should the server fail again, switch to the backup.","zh":"萬一伺服器再掛，就切到備援。","note":"Should 開頭 = If ... should"},
+  {"en":"Had the report arrived a day earlier, the vote would have gone differently.","zh":"報告若早一天到，投票結果會不同。","note":"Had 開頭的倒裝"}],
+ "quiz":[
+  {"q":"___ I known about the deadline, I would have applied.","o":["If","Had","Have","Should"],"a":1,"why":"省略 if 的倒裝：<code>Had I known</code> = If I had known。"},
+  {"q":"___ for the rain, the ceremony would have been outdoors.","o":["But","Except","Apart","Without being"],"a":0,"why":"<code>But for + 名詞</code>＝要不是有…。"},
+  {"q":"___ you change your mind, the offer stands until Friday.","o":["Should","Would","Had","Were"],"a":0,"why":"<code>Should you...</code>＝萬一你…，是 if you should 的倒裝。"}]},
+
+{"t":"Tricky subject-verb agreement","zh":"主謂一致的疑難雜症",
+ "points":[
+  "<code>each / every / either / neither / one of</code> 當主詞一律<b>單數</b>：<code>Each of the files is signed.</code>",
+  "<code>a number of + 複數</code>＝許多（複數動詞）；<code>the number of + 複數</code>＝數量（單數動詞）。",
+  "插入語不影響主詞：<code>The list of names, including mine, was posted.</code>；<code>Neither A nor B</code> 動詞跟著 B。"],
+ "ex":[
+  {"en":"A number of residents have complained.","zh":"有不少居民抱怨過。","note":"a number of → 複數動詞"},
+  {"en":"The number of complaints has doubled.","zh":"抱怨的件數翻倍了。","note":"the number of → 單數動詞"},
+  {"en":"Neither the files nor the log shows an error.","zh":"檔案和日誌都沒顯示錯誤。","note":"動詞跟著最近的 log"}],
+ "quiz":[
+  {"q":"Each of the samples ___ tested twice.","o":["were","have been","was","are"],"a":2,"why":"<code>Each of</code> 當主詞是單數，用 <code>was</code>。"},
+  {"q":"The number of applications ___ fallen this year.","o":["have","has","were","are"],"a":1,"why":"<code>The number of</code> 是單數主詞。"},
+  {"q":"Neither the manager nor the engineers ___ available.","o":["is","was","are","has been"],"a":2,"why":"neither A nor B 的動詞跟著最靠近的 engineers（複數）。"}]},
+
+{"t":"Dangling and misplaced modifiers","zh":"懸垂修飾與修飾語錯位",
+ "points":[
+  "分詞片語開頭時，<b>主詞必須是做那個動作的人</b>：<code>Walking home, I saw...</code>（不是 the streets saw）。",
+  "只有…的 <code>only</code>、<code>almost</code>、<code>just</code> 位置改變語意：<code>Only he signed</code> ≠ <code>He only signed</code>。",
+  "修飾語要靠近被修飾的字：<code>She almost drove the kids to school every day</code>（幾乎沒載）≠ <code>She drove the kids to school almost every day</code>（幾乎每天都載）。"],
+ "ex":[
+  {"en":"Rewritten twice, the paragraph finally made sense.","zh":"改寫兩次後，這段終於通了。","note":"主詞 paragraph 正是被改寫的東西"},
+  {"en":"Having missed the train, we took a taxi.","zh":"錯過火車後我們搭了計程車。","note":"we 就是錯過火車的人"},
+  {"en":"He read only the first page.","zh":"他只讀了第一頁。","note":"only 緊貼被限定的部分"}],
+ "quiz":[
+  {"q":"Which sentence has no dangling modifier?","o":["Running late, the bus was missed.","Running late, I missed the bus.","Running late, the door was locked.","Running late, my keys were gone."],"a":1,"why":"只有 B 的主詞 <code>I</code> 是真正在遲到跑的人。"},
+  {"q":"'She only eats fish on Fridays' most likely means:","o":["Nothing but fish, on Fridays","She eats fish only on Fridays","She is the only one who eats fish","She eats fish and nothing else, ever"],"a":0,"why":"only 緊貼 eats，限定的是「只吃」這個動作對象；要限定時間應寫 eats fish only on Fridays。"},
+  {"q":"Choose the clearer sentence.","o":["We nearly walked the whole trail.","We walked nearly the whole trail.","Nearly we walked the whole trail.","We walked the whole nearly trail."],"a":1,"why":"要說「走了幾乎整條步道」，nearly 必須貼著 the whole trail。"}]},
+
+{"t":"Modal verbs + have + p.p.","zh":"對過去的推測與懊悔",
+ "points":[
+  "<code>must have + p.p.</code>：對過去的<b>確信推測</b>（一定是）；<code>can't have + p.p.</code>：不可能是。",
+  "<code>might / may have + p.p.</code>：也許曾經；<code>could have + p.p.</code>：本來有能力做卻沒做。",
+  "<code>should have + p.p.</code>：早該做卻沒做（含責備或懊悔）；<code>needn't have + p.p.</code>：做了但其實不必。"],
+ "ex":[
+  {"en":"She must have left early; her coat is gone.","zh":"她一定早走了，外套不見了。","note":"由證據推斷"},
+  {"en":"You could have told me before I paid.","zh":"你本來可以在我付錢前告訴我。","note":"能做而未做"},
+  {"en":"We needn't have booked; the place was empty.","zh":"我們其實不必訂位，店裡空空的。","note":"做了但沒必要"}],
+ "quiz":[
+  {"q":"The lights are off. They ___ gone to bed.","o":["must have","can't have","needn't have","should have"],"a":0,"why":"由證據做出確信的推測，用 <code>must have + p.p.</code>。"},
+  {"q":"He ___ seen me; I was standing right behind the door.","o":["must have","can't have","should have","would have"],"a":1,"why":"躲在門後，他不可能看到，用 <code>can't have + p.p.</code>。"},
+  {"q":"I ___ backed up the file. Now it's gone.","o":["needn't have","can't have","should have","might have"],"a":2,"why":"早該備份卻沒做，帶懊悔，用 <code>should have + p.p.</code>。"}]}
+]
+}

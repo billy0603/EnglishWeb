@@ -1,0 +1,119 @@
+[
+{
+  "id":"c1-tyranny-of-metrics","lv":"C1","title":"The Tyranny of the Measurable","zh":"可測量之物的暴政","tags":["管理","思考"],
+  "body":[
+    "Every organisation eventually discovers that it cannot manage what it cannot see, and responds by measuring something. The trouble begins not with measurement but with the substitution that follows, in which the indicator quietly takes the place of the thing it was meant to indicate.",
+    "The pattern is well documented across domains that otherwise have little in common. Hospitals judged on waiting times found ways to reclassify the wait. Police forces assessed on recorded crime discovered discretion in what counted as a crime. Schools ranked by test performance narrowed their teaching towards the test, and universities evaluated by citation counts produced a literature in which citation became a currency to be traded rather than a trace of influence. In each case the professionals involved were not unusually dishonest. They were responding, rationally, to the only signal that carried consequences.",
+    "What makes this hard to legislate away is that the alternative — trusting expert judgement — has its own dismal history. Metrics gained authority precisely because unaccountable professional discretion was found, repeatedly, to conceal incompetence and protect insiders. Anyone arguing against measurement should be asked what they propose to put in its place, and should be suspicious of their own answer if it amounts to trusting people like themselves.",
+    "The more defensible position is procedural rather than philosophical. Measurement behaves reasonably well when the metric is one input among several rather than the decision itself; when those who are measured have a genuine hand in choosing the measure; when the indicator is rotated or retired before the system has finished adapting to it; and when someone retains the authority to override a number that is obviously producing an absurd result, and is expected to explain that override in public.",
+    "Notice that all four conditions concern power rather than statistics. The failure mode is not that the wrong quantity was counted. It is that counting was allowed to become the only argument admissible in the room, at which point the metric has stopped describing the organisation and started governing it — and no one, including the people it rewards, can say any longer what the original purpose was."
+  ],
+  "gloss":[
+    {"w":"substitution","zh":"替換、以此代彼"},
+    {"w":"indicator","zh":"指標"},
+    {"w":"reclassify","zh":"重新歸類"},
+    {"w":"discretion","zh":"裁量權"},
+    {"w":"citation","zh":"引用"},
+    {"w":"dismal","zh":"糟糕的、慘澹的"},
+    {"w":"unaccountable","zh":"無須負責的"},
+    {"w":"procedural","zh":"程序上的"},
+    {"w":"override","zh":"推翻、覆寫"},
+    {"w":"admissible","zh":"可被接受採納的"}
+  ],
+  "quiz":[
+    {"q":"Where does the writer locate the origin of the problem?","opts":["In measurement itself","In the substitution of the indicator for the thing indicated","In dishonest professionals","In statistical error"],"a":1,"why":"問題不在測量，而在指標悄悄取代了它原本要指示的東西。"},
+    {"q":"Why does the writer say the examples involve rational behaviour?","opts":["The professionals were unusually honest","They responded to the only signal that carried consequences","They misunderstood the metrics","They were following the law"],"a":1,"why":"人們是對「唯一有後果的訊號」做出理性反應，而非特別不誠實。"},
+    {"q":"What warning is given to critics of measurement?","opts":["They should propose no alternative","They should distrust an answer that amounts to trusting people like themselves","They should defend professional discretion","They should avoid statistics"],"a":1,"why":"專家裁量權自身有慘澹歷史，所以若你的替代方案等於「信任跟我一樣的人」，就該警覺。"},
+    {"q":"What do the four conditions have in common?","opts":["They are statistical","They concern power and procedure","They require new technology","They abolish metrics"],"a":1,"why":"all four conditions concern power rather than statistics。"},
+    {"q":"What is the ultimate failure mode described?","opts":["Counting the wrong quantity","Counting becoming the only admissible argument","Measuring too often","Publishing results too widely"],"a":1,"why":"當數字成為房間裡唯一可被接受的論證，指標就從描述變成統治。"}
+  ]
+},
+{
+  "id":"c1-translating-humour","lv":"C1","title":"On Translating a Joke","zh":"論翻譯一個笑話","tags":["語言","翻譯"],
+  "body":[
+    "Translators speak of humour the way engineers speak of tolerances: as the place where a system reveals what it is actually made of. A joke is a mechanism with almost no redundancy. Remove the timing, the register, or the shared assumption it quietly leans on, and nothing remains except a sentence that someone insists was funny.",
+    "The difficulty is rarely lexical. A pun looks like the hard case, and translators have developed a frank convention for it: abandon the words, keep the effect, and construct a different pun in the target language at the same point in the text. Purists object, but the alternative — a faithful rendering plus a footnote explaining the wordplay — converts a laugh into homework, which is a more serious infidelity than changing the words.",
+    "The genuinely intractable cases involve humour that depends on social knowledge the reader does not have. A line that works by gently violating a norm requires the audience to feel the norm first. Transplanted, the violation registers as merely odd, and the joke is not so much lost as never constituted. Subtitlers, working under a character limit and unable to add explanation, have the least room of anyone, which is why comedy subtitles are so often accused of laziness by viewers who understand the original well enough to notice the loss but not well enough to see the constraint.",
+    "There is a further asymmetry worth naming. Humour that punches upward — at power, at the pompous — travels comparatively well, since hierarchies are widely legible. Humour that depends on affectionate mockery within a group travels badly and dangerously, because the affection is precisely the part that does not survive the border, leaving the mockery exposed and looking like contempt.",
+    "None of which stops anyone. The honest translator's account of the work sounds less like fidelity and more like negotiation: something is going to be lost, the choice is what, and the reader is owed the version that produces the nearest available experience rather than the most defensible sentence. It is not a compromise of the craft. On this view it is the craft — and the pretence that a joke can be carried across intact is the only genuinely amateur position available."
+  ],
+  "gloss":[
+    {"w":"tolerance","zh":"（工程）容差"},
+    {"w":"redundancy","zh":"冗餘、備援"},
+    {"w":"register","zh":"語域、語言的正式程度"},
+    {"w":"lexical","zh":"詞彙層面的"},
+    {"w":"pun","zh":"雙關語"},
+    {"w":"infidelity","zh":"不忠實"},
+    {"w":"intractable","zh":"難以處理的"},
+    {"w":"transplant","zh":"移植"},
+    {"w":"asymmetry","zh":"不對稱"},
+    {"w":"pompous","zh":"自命不凡的"},
+    {"w":"contempt","zh":"輕蔑"}
+  ],
+  "quiz":[
+    {"q":"Why does the writer compare a joke to a system with no redundancy?","opts":["Jokes are short","Removing any single element destroys it","Jokes are badly designed","Jokes repeat themselves"],"a":1,"why":"時機、語域、共同預設任一被移除，笑話就不剩什麼了。"},
+    {"q":"What is the accepted convention for translating a pun?","opts":["Translate literally with a footnote","Build a new pun at the same point","Delete the line","Explain it in the preface"],"a":1,"why":"放棄原字面、保留效果，在同一位置另造一個雙關。"},
+    {"q":"Why does the writer call a footnote a \"more serious infidelity\"?","opts":["It is inaccurate","It turns a laugh into homework","It is too long","Readers skip footnotes"],"a":1,"why":"忠於字面卻把笑聲變成作業，違背的是笑話的目的。"},
+    {"q":"Why does in-group affectionate mockery travel badly?","opts":["It is offensive in the original","The affection does not survive, leaving only mockery","It relies on puns","It is usually political"],"a":1,"why":"跨過邊界後「情感」消失，只剩嘲弄，看起來像輕蔑。"},
+    {"q":"What does the writer consider the amateur position?","opts":["Negotiating losses","Rewriting the joke","Believing a joke can cross intact","Adding footnotes"],"a":2,"why":"最後一句：假裝笑話可以完好無損地被搬運，才是真正外行的立場。"}
+  ]
+},
+{
+  "id":"c1-case-for-boredom","lv":"C1","title":"The Quiet Case for Boredom","zh":"為無聊說幾句話","tags":["心理","專注"],
+  "body":[
+    "Boredom has been almost entirely eliminated from ordinary life, and the achievement has attracted surprisingly little scrutiny. The queue, the waiting room, the walk to the station, the four minutes before a meeting starts — each of these was once an interval with nothing in it, and each is now reliably filled. Whatever one thinks of what fills them, the interval itself has gone.",
+    "Psychologists distinguish between boredom as an aversive state and the mental condition that tends to accompany it, in which attention is unoccupied and drifts. That drifting has been studied in its own right for some decades now, and it appears to be doing work: consolidating memory, rehearsing social scenarios, generating the sort of loose recombination that people later describe as having an idea in the shower. It is not that boredom is pleasant. It is that the mind treats an unoccupied interval as an opportunity, and there are now very few unoccupied intervals.",
+    "The evidence here calls for some care, since a good deal of it comes from small studies with the usual weaknesses, and the popular versions overstate what has been shown. The claim that a specific quantity of idleness makes people measurably more creative is not established. The weaker claim — that mind-wandering is functional rather than merely wasted, and that attention which is continuously supplied with stimulus does less of it — has held up reasonably well.",
+    "What complicates any prescription is that boredom is not evenly distributed or equally optional. The professional who resolves to leave their phone in a drawer for an hour is exercising a kind of control that a carer, a shift worker or a parent of small children simply does not have; their empty intervals are already occupied by vigilance. Advice that treats attention as a matter of personal discipline tends to be written by people whose time is unusually their own.",
+    "Still, a modest observation survives all the hedging. The capacity to be unstimulated for a few minutes without reaching for something is a capacity, and unlike most capacities it is lost by disuse rather than by age. Whether it is worth keeping is a question each person can only answer from the inside — which is, inconveniently, the one place a filled interval never lets you get to."
+  ],
+  "gloss":[
+    {"w":"scrutiny","zh":"仔細審視"},
+    {"w":"interval","zh":"間隔、空檔"},
+    {"w":"aversive","zh":"令人厭惡的"},
+    {"w":"consolidate","zh":"鞏固（記憶）"},
+    {"w":"recombination","zh":"重新組合"},
+    {"w":"idleness","zh":"閒散、無所事事"},
+    {"w":"stimulus","zh":"刺激"},
+    {"w":"vigilance","zh":"警戒、隨時留意"},
+    {"w":"disuse","zh":"不使用、廢置"},
+    {"w":"hedging","zh":"保留、打模糊"}
+  ],
+  "quiz":[
+    {"q":"What has been eliminated, according to the opening?","opts":["Waiting rooms","The unoccupied interval","Public transport","Psychological research"],"a":1,"why":"空檔本身消失了——每個過去無事可做的間隔現在都被填滿。"},
+    {"q":"What distinction do psychologists draw?","opts":["Between boredom and laziness","Between boredom as an unpleasant state and unoccupied drifting attention","Between attention and memory","Between creativity and productivity"],"a":1,"why":"厭惡的情緒狀態，與伴隨它的「注意力無所事事而漂移」是兩件事。"},
+    {"q":"Which claim does the writer say is NOT established?","opts":["Mind-wandering is functional","Continuous stimulus reduces mind-wandering","A specific dose of idleness measurably increases creativity","Boredom is unpleasant"],"a":2,"why":"作者明說「特定量的閒散可測量地提升創造力」這個說法未被證實。"},
+    {"q":"What is the objection about distribution?","opts":["Boredom is unpleasant for everyone","Not everyone has intervals they can control","Research ignores older people","Phones are too expensive"],"a":1,"why":"照顧者、輪班者、幼兒家長的空檔早被警戒占滿，把注意力視為個人紀律的建議有階級盲點。"},
+    {"q":"What is unusual about this capacity, in the writer's view?","opts":["It improves with age","It is lost through disuse rather than age","It cannot be measured","It is purely genetic"],"a":1,"why":"unlike most capacities it is lost by disuse rather than by age。"}
+  ]
+},
+{
+  "id":"c1-digitising-memory","lv":"C1","title":"What We Lose When We Save Everything","zh":"當我們把一切存下來","tags":["記憶","科技"],
+  "body":[
+    "A family that photographs a birthday now generates more images in an afternoon than a nineteenth-century household accumulated in a lifetime. The obvious reading of this is abundance. A less comfortable reading is that we have industrialised the raw material of memory while quietly dismantling the process that used to turn it into anything.",
+    "Human recollection is not storage and retrieval; it is reconstruction. Each act of remembering rebuilds the event from fragments, and in doing so alters it slightly, which is usually described as a defect. It is at least as reasonable to call it a function. A memory that is rebuilt each time can be integrated with everything learned since, which is how experience becomes judgement rather than a list of things that happened.",
+    "External records interact with this in ways that are measurable and not straightforwardly bad. Photographing an object appears to impair recall of it in some experimental conditions — the effect is real but modest and depends heavily on how the photograph is taken and whether it is reviewed. Reviewing a photograph, by contrast, strengthens recall, but strengthens it around the photograph, so that the frame becomes the memory and what stood outside the frame quietly stops existing. The record does not so much preserve the past as select a version of it and then reinforce that version through repetition.",
+    "Deletion used to do necessary work here. When storage cost something, most of what happened was allowed to fade, and the small residue that survived was, by a rough and unsentimental process, the part that mattered to somebody. Now nothing needs to be discarded, and so nothing is, and the archive becomes both complete and unusable — a drive containing forty thousand photographs is functionally a drive containing none.",
+    "The plausible response is unglamorous and mostly manual: choose, name, arrange, throw away. Every generation that produced something worth inheriting — an album, a shelf, a shoebox of letters — did this labour, and the labour was itself an act of interpretation rather than a filing task. What we have automated is the capture. What we have not automated, and probably cannot, is the deciding what any of it was about."
+  ],
+  "gloss":[
+    {"w":"abundance","zh":"豐足"},
+    {"w":"dismantle","zh":"拆解"},
+    {"w":"recollection","zh":"回憶（行為）"},
+    {"w":"retrieval","zh":"取回、檢索"},
+    {"w":"reconstruction","zh":"重建"},
+    {"w":"impair","zh":"損害"},
+    {"w":"residue","zh":"殘留下來的部分"},
+    {"w":"unsentimental","zh":"不感情用事的"},
+    {"w":"archive","zh":"檔案庫"},
+    {"w":"unglamorous","zh":"不光鮮的"}
+  ],
+  "quiz":[
+    {"q":"Why does the writer call reconstruction a function rather than a defect?","opts":["It makes memories more accurate","It lets memory integrate with later learning, producing judgement","It saves storage space","It prevents forgetting"],"a":1,"why":"每次重建都能與後來所學整合，經驗才變成判斷力，而不只是事件清單。"},
+    {"q":"How does the writer characterise the photo-recall research?","opts":["As conclusive proof that photography harms memory","As real but modest and condition-dependent","As entirely mistaken","As irrelevant to memory"],"a":1,"why":"the effect is real but modest and depends heavily on… 作者刻意不誇大。"},
+    {"q":"What is the problem with reviewing photographs?","opts":["It weakens recall","Recall strengthens around the frame, and what lay outside it disappears","It takes too long","It creates duplicates"],"a":1,"why":"照片會變成記憶本身，框外的東西悄悄不存在了。"},
+    {"q":"What work did deletion once do?","opts":["It saved money","A rough process let the part that mattered to someone survive","It protected privacy","It improved photo quality"],"a":1,"why":"當儲存有成本，大部分會淡去，留下的殘餘剛好是對某人重要的部分。"},
+    {"q":"What has not been automated?","opts":["Capture","Storage","Deciding what any of it was about","Sharing"],"a":2,"why":"最後一句：自動化了拍攝，沒有（也大概無法）自動化「決定這一切是關於什麼」。"}
+  ]
+}
+]

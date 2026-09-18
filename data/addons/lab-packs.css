@@ -1,0 +1,50 @@
+/* ── v5：主題單字包 / 字根字首 / 對話排序 ─────────────── */
+
+.packcard .packbar{
+  display:block; height:5px; border-radius:99px; margin:9px 0 2px;
+  background:var(--line-soft); overflow:hidden;
+}
+.packcard .packbar i{
+  display:block; height:100%; border-radius:99px;
+  background:var(--accent); transition:width .3s ease;
+}
+
+.rootgrid{
+  display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
+  gap:12px; margin-top:14px;
+}
+.rootcard .raff{font-family:var(--f-mono); font-size:17px; letter-spacing:.01em}
+.rootcard .rzh{margin-left:10px; font-size:13.5px; color:var(--ink-soft)}
+.rootcard .rwords{display:grid; gap:8px; margin-top:12px}
+.rootcard .rword{
+  padding:8px 11px; border-radius:var(--r); background:var(--card-2);
+}
+.rootcard .rword b{font-size:14.5px}
+.rootcard .rsplit{font-size:11px; color:var(--ink-faint); margin-top:3px}
+
+/* ── 對話排序 ───────────────────────────────────────────── */
+.ordlist{display:grid; gap:8px; margin-top:14px}
+.ordcard{
+  display:grid; gap:3px; text-align:left; width:100%; cursor:pointer;
+  padding:11px 13px; border-radius:var(--r-lg);
+  border:1px solid var(--line); background:var(--card);
+  color:var(--ink); font:inherit;
+  transition:border-color .14s, transform .12s, opacity .2s;
+}
+.ordcard:hover:not(:disabled){border-color:var(--accent)}
+.ordcard:disabled{opacity:.4; cursor:default}
+.ordcard .who{font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-faint)}
+.ordcard .en{font-size:14.5px}
+.ordcard .zh{font-size:12.5px; color:var(--ink-soft)}
+.ordcard.right{border-color:var(--accent); background:var(--accent-wash)}
+.ordcard.wrong{border-color:var(--signal); background:var(--signal-wash); transform:translateX(3px)}
+
+.ordplaced{display:grid; gap:6px; margin-top:12px}
+.ordplaced:empty{margin-top:0}
+.ordrow{
+  display:grid; grid-template-columns:20px minmax(0,1fr); gap:9px; align-items:baseline;
+  padding:7px 11px; border-radius:var(--r); background:var(--accent-wash); font-size:13.5px;
+}
+.ordrow .mono{font-family:var(--f-mono); font-size:10.5px; color:var(--ink-faint)}
+
+.pill.hot{border-color:var(--signal); color:var(--signal)}

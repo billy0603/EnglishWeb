@@ -1,0 +1,158 @@
+{
+"root":[
+{"a":"spect / spic","zh":"看","from":"拉丁 specere（看）","words":[
+ {"w":"inspect","zh":"檢查","split":"in-（進去）＋ spect（看）→ 進去看"},
+ {"w":"prospect","zh":"前景","split":"pro-（往前）＋ spect（看）→ 往前看"},
+ {"w":"conspicuous","zh":"顯眼的","split":"con-（完全）＋ spic（看）＋ -uous → 一看就看到"},
+ {"w":"retrospect","zh":"回顧","split":"retro-（往後）＋ spect（看）→ 回頭看"}]},
+{"a":"dict","zh":"說","from":"拉丁 dicere（說）","words":[
+ {"w":"predict","zh":"預測","split":"pre-（事先）＋ dict（說）→ 事先說"},
+ {"w":"contradict","zh":"反駁、矛盾","split":"contra-（相反）＋ dict（說）→ 說反話"},
+ {"w":"verdict","zh":"判決","split":"ver（真實）＋ dict（說）→ 說出真相"},
+ {"w":"dictate","zh":"口述、命令","split":"dict（說）＋ -ate → 說了算"}]},
+{"a":"port","zh":"搬運","from":"拉丁 portare（帶）","words":[
+ {"w":"export","zh":"出口","split":"ex-（向外）＋ port（帶）→ 帶出去"},
+ {"w":"portable","zh":"可攜帶的","split":"port（帶）＋ -able（可以）"},
+ {"w":"deport","zh":"驅逐出境","split":"de-（離開）＋ port（帶）→ 帶走"},
+ {"w":"rapport","zh":"融洽關係","split":"re-（回）＋ apport（帶來）→ 互相帶來的感覺"}]},
+{"a":"duc / duct","zh":"引導","from":"拉丁 ducere（帶領）","words":[
+ {"w":"conduct","zh":"執行、指揮","split":"con-（一起）＋ duct（帶）→ 帶著大家走"},
+ {"w":"induce","zh":"引發","split":"in-（進入）＋ duce（帶）→ 帶進某個狀態"},
+ {"w":"deduce","zh":"推論","split":"de-（往下）＋ duce（帶）→ 從前提帶出結論"},
+ {"w":"reduce","zh":"減少","split":"re-（往回）＋ duce（帶）→ 帶回較小的量"}]},
+{"a":"ject","zh":"丟","from":"拉丁 jacere（投擲）","words":[
+ {"w":"reject","zh":"拒絕","split":"re-（往回）＋ ject（丟）→ 丟回去"},
+ {"w":"project","zh":"投射、專案","split":"pro-（往前）＋ ject（丟）→ 往前丟出去"},
+ {"w":"inject","zh":"注射","split":"in-（進去）＋ ject（丟）"},
+ {"w":"objection","zh":"反對","split":"ob-（對著）＋ ject（丟）→ 朝對方丟過去"}]},
+{"a":"scrib / script","zh":"寫","from":"拉丁 scribere（書寫）","words":[
+ {"w":"describe","zh":"描述","split":"de-（往下）＋ scribe（寫）→ 寫下來"},
+ {"w":"prescribe","zh":"開處方","split":"pre-（事先）＋ scribe（寫）→ 事先寫明"},
+ {"w":"manuscript","zh":"手稿","split":"manu（手）＋ script（寫）"},
+ {"w":"subscribe","zh":"訂閱","split":"sub-（在下面）＋ scribe（寫）→ 在下面簽名"}]},
+{"a":"tract","zh":"拉","from":"拉丁 trahere（拉）","words":[
+ {"w":"attract","zh":"吸引","split":"at-（朝向）＋ tract（拉）→ 拉過來"},
+ {"w":"extract","zh":"抽出","split":"ex-（向外）＋ tract（拉）"},
+ {"w":"distract","zh":"分心","split":"dis-（分開）＋ tract（拉）→ 把注意力拉走"},
+ {"w":"contract","zh":"合約；收縮","split":"con-（一起）＋ tract（拉）→ 把雙方拉在一起"}]},
+{"a":"mit / miss","zh":"送出","from":"拉丁 mittere（送）","words":[
+ {"w":"submit","zh":"提交","split":"sub-（在下）＋ mit（送）→ 送到上級手裡"},
+ {"w":"transmit","zh":"傳送","split":"trans-（跨越）＋ mit（送）"},
+ {"w":"dismiss","zh":"駁回、解散","split":"dis-（離開）＋ miss（送）→ 送走"},
+ {"w":"emission","zh":"排放","split":"e-（向外）＋ miss（送）＋ -ion"}]},
+{"a":"vert / vers","zh":"轉","from":"拉丁 vertere（轉）","words":[
+ {"w":"convert","zh":"轉換","split":"con-（完全）＋ vert（轉）"},
+ {"w":"reverse","zh":"倒轉","split":"re-（往回）＋ verse（轉）"},
+ {"w":"diverse","zh":"多樣的","split":"di-（分開）＋ verse（轉）→ 轉向不同方向"},
+ {"w":"introvert","zh":"內向的人","split":"intro-（向內）＋ vert（轉）"}]},
+{"a":"fer","zh":"帶、拿","from":"拉丁 ferre（攜帶）","words":[
+ {"w":"transfer","zh":"轉移","split":"trans-（跨越）＋ fer（帶）"},
+ {"w":"infer","zh":"推斷","split":"in-（進入）＋ fer（帶）→ 把結論帶進來"},
+ {"w":"refer","zh":"提及、轉介","split":"re-（往回）＋ fer（帶）"},
+ {"w":"defer","zh":"延後","split":"de-（離開）＋ fer（帶）→ 帶到以後"}]},
+{"a":"pos / pon","zh":"放置","from":"拉丁 ponere（放）","words":[
+ {"w":"impose","zh":"強加","split":"im-（在上）＋ pose（放）→ 放到別人身上"},
+ {"w":"postpone","zh":"延期","split":"post-（之後）＋ pone（放）→ 放到後面"},
+ {"w":"compose","zh":"組成、創作","split":"com-（一起）＋ pose（放）"},
+ {"w":"deposit","zh":"存放、押金","split":"de-（往下）＋ posit（放）→ 放下去"}]},
+{"a":"struct","zh":"建造","from":"拉丁 struere（堆疊）","words":[
+ {"w":"construct","zh":"建造","split":"con-（一起）＋ struct（建）"},
+ {"w":"instruct","zh":"指導","split":"in-（進入）＋ struct（建）→ 在腦中建起來"},
+ {"w":"obstruct","zh":"阻擋","split":"ob-（對著）＋ struct（建）→ 擋在前面蓋一道"},
+ {"w":"infrastructure","zh":"基礎建設","split":"infra-（下方）＋ structure（結構）"}]},
+{"a":"ced / cess","zh":"走、讓","from":"拉丁 cedere（前進、讓步）","words":[
+ {"w":"proceed","zh":"繼續進行","split":"pro-（往前）＋ ceed（走）"},
+ {"w":"recession","zh":"衰退","split":"re-（往回）＋ cess（走）→ 往後退"},
+ {"w":"concede","zh":"承認、讓步","split":"con-（完全）＋ cede（讓）"},
+ {"w":"access","zh":"存取、進入","split":"ac-（朝向）＋ cess（走）→ 走得進去"}]},
+{"a":"pel / puls","zh":"推","from":"拉丁 pellere（驅動）","words":[
+ {"w":"compel","zh":"迫使","split":"com-（強烈）＋ pel（推）"},
+ {"w":"expel","zh":"驅逐","split":"ex-（向外）＋ pel（推）"},
+ {"w":"impulse","zh":"衝動","split":"im-（向內）＋ puls（推）→ 內在推力"},
+ {"w":"repel","zh":"排斥","split":"re-（往回）＋ pel（推）"}]},
+{"a":"cred","zh":"相信","from":"拉丁 credere（相信）","words":[
+ {"w":"credible","zh":"可信的","split":"cred（信）＋ -ible（可以）"},
+ {"w":"credit","zh":"信用","split":"cred（信）＋ -it"},
+ {"w":"incredible","zh":"難以置信的","split":"in-（不）＋ cred（信）＋ -ible"},
+ {"w":"credentials","zh":"憑證、資歷","split":"cred（信）＋ -ential → 讓人相信的東西"}]},
+{"a":"vid / vis","zh":"看","from":"拉丁 videre（看見）","words":[
+ {"w":"evident","zh":"明顯的","split":"e-（向外）＋ vid（看）→ 看得出來"},
+ {"w":"revise","zh":"修訂","split":"re-（再）＋ vise（看）→ 再看一遍"},
+ {"w":"supervise","zh":"監督","split":"super-（上方）＋ vise（看）→ 從上面看"},
+ {"w":"visible","zh":"看得見的","split":"vis（看）＋ -ible"}]},
+{"a":"aud","zh":"聽","from":"拉丁 audire（聽）","words":[
+ {"w":"audience","zh":"聽眾","split":"aud（聽）＋ -ience"},
+ {"w":"audit","zh":"稽核；旁聽","split":"aud（聽）→ 原意是聽帳"},
+ {"w":"audible","zh":"聽得見的","split":"aud（聽）＋ -ible"},
+ {"w":"auditorium","zh":"禮堂","split":"aud（聽）＋ -orium（場所）"}]},
+{"a":"gress","zh":"走","from":"拉丁 gradi（前行）","words":[
+ {"w":"progress","zh":"進展","split":"pro-（往前）＋ gress（走）"},
+ {"w":"regress","zh":"退步","split":"re-（往回）＋ gress（走）"},
+ {"w":"aggressive","zh":"積極的、有攻擊性的","split":"ag-（朝向）＋ gress（走）→ 走向對方"},
+ {"w":"congress","zh":"國會","split":"con-（一起）＋ gress（走）→ 走到一起開會"}]},
+{"a":"cap / cept","zh":"拿、抓","from":"拉丁 capere（取）","words":[
+ {"w":"accept","zh":"接受","split":"ac-（朝向）＋ cept（拿）→ 拿過來"},
+ {"w":"capture","zh":"捕捉","split":"cap（抓）＋ -ture"},
+ {"w":"perceive","zh":"察覺","split":"per-（完全）＋ ceive（拿）→ 整個接收到"},
+ {"w":"exception","zh":"例外","split":"ex-（向外）＋ cept（拿）→ 被拿出來的那個"}]},
+{"a":"sist","zh":"站立","from":"拉丁 sistere（站）","words":[
+ {"w":"insist","zh":"堅持","split":"in-（在上）＋ sist（站）→ 站著不動"},
+ {"w":"resist","zh":"抵抗","split":"re-（相對）＋ sist（站）→ 站著擋"},
+ {"w":"consist","zh":"由…組成","split":"con-（一起）＋ sist（站）"},
+ {"w":"persist","zh":"持續","split":"per-（貫穿）＋ sist（站）"}]},
+{"a":"loc / loqu","zh":"說話、地方","from":"拉丁 loqui（說）／locus（地方）","words":[
+ {"w":"eloquent","zh":"口才好的","split":"e-（向外）＋ loqu（說）→ 說得出來"},
+ {"w":"colloquial","zh":"口語的","split":"col-（一起）＋ loqu（說）→ 大家一起講的話"},
+ {"w":"local","zh":"當地的","split":"loc（地方）＋ -al"},
+ {"w":"allocate","zh":"分配","split":"al-（朝向）＋ loc（地方）→ 分到位置上"}]},
+{"a":"nov","zh":"新","from":"拉丁 novus（新的）","words":[
+ {"w":"innovate","zh":"創新","split":"in-（進入）＋ nov（新）→ 帶進新東西"},
+ {"w":"novice","zh":"新手","split":"nov（新）＋ -ice"},
+ {"w":"renovate","zh":"翻新","split":"re-（再）＋ nov（新）"},
+ {"w":"novelty","zh":"新奇","split":"nov（新）＋ -elty"}]},
+{"a":"temp / tempor","zh":"時間","from":"拉丁 tempus（時間）","words":[
+ {"w":"temporary","zh":"暫時的","split":"tempor（時間）＋ -ary → 只有一段時間"},
+ {"w":"contemporary","zh":"當代的","split":"con-（同）＋ tempor（時間）→ 同一個時代"},
+ {"w":"tempo","zh":"速度、節奏","split":"temp（時間）"},
+ {"w":"extemporaneous","zh":"即席的","split":"ex-（脫離）＋ tempor（時間）→ 沒有準備時間"}]},
+{"a":"grat","zh":"感謝、愉快","from":"拉丁 gratus（令人愉快的）","words":[
+ {"w":"grateful","zh":"感激的","split":"grat（謝）＋ -ful"},
+ {"w":"gratitude","zh":"感激","split":"grat（謝）＋ -itude（狀態）"},
+ {"w":"congratulate","zh":"祝賀","split":"con-（一起）＋ gratul（喜悅）"},
+ {"w":"ingratiate","zh":"討好","split":"in-（進入）＋ grat（討喜）→ 讓人喜歡自己"}]}
+],
+"prefix":[
+{"a":"re-","zh":"再、往回","words":[{"w":"reconsider","zh":"重新考慮"},{"w":"rebuild","zh":"重建"},{"w":"retract","zh":"收回"}]},
+{"a":"un-","zh":"不、相反動作","words":[{"w":"unlikely","zh":"不太可能的"},{"w":"undo","zh":"復原"},{"w":"unfair","zh":"不公平的"}]},
+{"a":"dis-","zh":"否定、分開","words":[{"w":"disagree","zh":"不同意"},{"w":"disconnect","zh":"斷開"},{"w":"disclose","zh":"揭露"}]},
+{"a":"in- / im-","zh":"不；進入","words":[{"w":"incapable","zh":"沒有能力的"},{"w":"impossible","zh":"不可能的"},{"w":"immigrate","zh":"移入"}]},
+{"a":"pre-","zh":"事前","words":[{"w":"preview","zh":"預覽"},{"w":"precaution","zh":"預防措施"},{"w":"prerequisite","zh":"先決條件"}]},
+{"a":"post-","zh":"之後","words":[{"w":"postpone","zh":"延期"},{"w":"postwar","zh":"戰後的"},{"w":"postgraduate","zh":"研究所的"}]},
+{"a":"sub-","zh":"在下、次於","words":[{"w":"submit","zh":"提交"},{"w":"subtitle","zh":"字幕"},{"w":"subordinate","zh":"下屬"}]},
+{"a":"super- / sur-","zh":"在上、超過","words":[{"w":"supervise","zh":"監督"},{"w":"surpass","zh":"超越"},{"w":"surcharge","zh":"附加費"}]},
+{"a":"trans-","zh":"跨越","words":[{"w":"transfer","zh":"轉移"},{"w":"translate","zh":"翻譯"},{"w":"transparent","zh":"透明的"}]},
+{"a":"inter-","zh":"之間","words":[{"w":"interact","zh":"互動"},{"w":"intervene","zh":"介入"},{"w":"interval","zh":"間隔"}]},
+{"a":"ex-","zh":"向外、前任","words":[{"w":"exclude","zh":"排除"},{"w":"exhale","zh":"呼氣"},{"w":"ex-colleague","zh":"前同事"}]},
+{"a":"co- / con-","zh":"一起","words":[{"w":"cooperate","zh":"合作"},{"w":"coexist","zh":"共存"},{"w":"consensus","zh":"共識"}]},
+{"a":"anti-","zh":"反對","words":[{"w":"antibiotic","zh":"抗生素"},{"w":"antisocial","zh":"反社會的"},{"w":"antidote","zh":"解藥"}]},
+{"a":"over-","zh":"過度","words":[{"w":"overestimate","zh":"高估"},{"w":"overwhelm","zh":"淹沒"},{"w":"overdraft","zh":"透支"}]},
+{"a":"under-","zh":"不足、在下","words":[{"w":"underestimate","zh":"低估"},{"w":"undermine","zh":"暗中削弱"},{"w":"undergo","zh":"經歷"}]},
+{"a":"mis-","zh":"錯誤","words":[{"w":"misunderstand","zh":"誤解"},{"w":"misplace","zh":"放錯地方"},{"w":"misconduct","zh":"不當行為"}]},
+{"a":"auto-","zh":"自己","words":[{"w":"automatic","zh":"自動的"},{"w":"autonomy","zh":"自主"},{"w":"autobiography","zh":"自傳"}]},
+{"a":"multi-","zh":"多","words":[{"w":"multiple","zh":"多重的"},{"w":"multinational","zh":"跨國的"},{"w":"multitask","zh":"多工"}]}
+],
+"suffix":[
+{"a":"-able / -ible","zh":"可以…的","pos":"形容詞","words":[{"w":"scalable","zh":"可擴充的"},{"w":"credible","zh":"可信的"},{"w":"negotiable","zh":"可商量的"}]},
+{"a":"-tion / -sion","zh":"動作或結果","pos":"名詞","words":[{"w":"decision","zh":"決定"},{"w":"implication","zh":"意涵"},{"w":"transmission","zh":"傳送"}]},
+{"a":"-ment","zh":"行為或狀態","pos":"名詞","words":[{"w":"agreement","zh":"協議"},{"w":"assessment","zh":"評估"},{"w":"commitment","zh":"承諾"}]},
+{"a":"-ity","zh":"性質","pos":"名詞","words":[{"w":"ambiguity","zh":"含糊"},{"w":"scalability","zh":"擴充性"},{"w":"integrity","zh":"正直、完整"}]},
+{"a":"-ize / -ise","zh":"使成為","pos":"動詞","words":[{"w":"prioritize","zh":"排優先順序"},{"w":"summarize","zh":"摘要"},{"w":"standardize","zh":"標準化"}]},
+{"a":"-ify","zh":"使變成","pos":"動詞","words":[{"w":"clarify","zh":"釐清"},{"w":"justify","zh":"證明合理"},{"w":"simplify","zh":"簡化"}]},
+{"a":"-ous","zh":"充滿…的","pos":"形容詞","words":[{"w":"ambiguous","zh":"含糊的"},{"w":"conspicuous","zh":"顯眼的"},{"w":"hazardous","zh":"危險的"}]},
+{"a":"-ive","zh":"有…傾向的","pos":"形容詞","words":[{"w":"decisive","zh":"果斷的"},{"w":"comprehensive","zh":"全面的"},{"w":"aggressive","zh":"積極的"}]},
+{"a":"-less","zh":"沒有","pos":"形容詞","words":[{"w":"seamless","zh":"無縫的"},{"w":"pointless","zh":"沒意義的"},{"w":"relentless","zh":"不間斷的"}]},
+{"a":"-ful","zh":"充滿","pos":"形容詞","words":[{"w":"grateful","zh":"感激的"},{"w":"resourceful","zh":"善用資源的"},{"w":"insightful","zh":"有洞見的"}]},
+{"a":"-er / -or","zh":"做…的人或物","pos":"名詞","words":[{"w":"stakeholder","zh":"利害關係人"},{"w":"supervisor","zh":"主管"},{"w":"sender","zh":"寄件人"}]},
+{"a":"-ship","zh":"身分或關係","pos":"名詞","words":[{"w":"internship","zh":"實習"},{"w":"relationship","zh":"關係"},{"w":"scholarship","zh":"獎學金"}]}
+]
+}

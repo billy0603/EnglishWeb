@@ -1,0 +1,55 @@
+<meta charset="utf-8">
+<title>單字 · 英文練功房</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/app.css">
+
+<div class="shell">
+  <aside class="rail">
+    <div class="brand"><b>英文練功房</b><span>Level A1 → C2</span></div>
+    <nav class="nav" id="nav">
+      <div class="nav-en">Study</div>
+      <button data-view="home" aria-current="page"><svg class="ico" viewBox="0 0 24 24"><path d="M3 10.5 12 4l9 6.5V20a1 1 0 0 1-1 1h-5v-6H10v6H4a1 1 0 0 1-1-1z"/></svg>總覽</button>
+      <button data-view="grammar"><svg class="ico" viewBox="0 0 24 24"><path d="M4 5h9a3 3 0 0 1 3 3v11M20 5h-4M12 21H5a1 1 0 0 1-1-1V5"/><path d="M16 19a2 2 0 0 1 2-2h2"/></svg>文法</button>
+      <button data-view="vocab"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="6" width="14" height="13" rx="2"/><path d="M7 3h11a2 2 0 0 1 2 2v11M7 11h6M7 15h4"/></svg>單字</button>
+      <button data-view="toeic"><svg class="ico" viewBox="0 0 24 24"><path d="M4 5h13a2 2 0 0 1 2 2v12H6a2 2 0 0 1-2-2z"/><path d="M8 9h7M8 13h5"/><path d="M16.5 15.5 18 17l3-3.5"/></svg>多益 7000</button>
+      <button data-view="packs"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/><circle cx="17" cy="14.5" r="2"/></svg>主題單字包</button>
+      <button data-view="roots"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3v7M12 10 6 15v6M12 10l6 5v6"/><circle cx="12" cy="3" r="1.6"/></svg>字根字首</button>
+      <button data-view="phrases"><svg class="ico" viewBox="0 0 24 24"><path d="M4 6h10M4 12h16M4 18h7"/><circle cx="18.5" cy="6" r="2.2"/></svg>片語慣用語</button>
+      <div class="nav-en" style="margin-top:14px">Practice</div>
+      <button data-view="games"><svg class="ico" viewBox="0 0 24 24"><path d="M7 9v6M4 12h6M15.5 11h.01M18.5 14h.01"/><rect x="2" y="6" width="20" height="12" rx="5"/></svg>練習遊戲</button>
+      <button data-view="review"><svg class="ico" viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-2.5-6"/><path d="M20.5 3.5v4.5H16"/><path d="M12 8v4l3 2"/></svg>複習</button>
+      <button data-view="progress"><svg class="ico" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>進度</button>
+      <div class="nav-en" style="margin-top:14px">Read</div>
+      <button data-view="reading"><svg class="ico" viewBox="0 0 24 24"><path d="M12 6.5S9.5 4.5 4 5v13c5.5-1.5 8 1 8 1s2.5-2.5 8-1V5c-5.5-.5-8 1.5-8 1.5z"/><path d="M12 6.5V20"/></svg>分級閱讀</button>
+      <button data-view="news"><svg class="ico" viewBox="0 0 24 24"><path d="M4 5h13v14H5a1 1 0 0 1-1-1z"/><path d="M17 9h3v8a2 2 0 0 1-3 1.7"/><path d="M7 8.5h7M7 12h7M7 15.5h4"/></svg>每日新聞</button>
+      <button data-view="daily"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M7 9.5h5M7 13h10M7 16.5h10"/></svg>每日一篇</button>
+      <div class="nav-en" style="margin-top:14px">Speak</div>
+      <button data-view="dialogue"><svg class="ico" viewBox="0 0 24 24"><path d="M7 15H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/><rect x="8" y="9" width="13" height="9" rx="2"/><path d="M12 18v3l3-3"/></svg>情境會話</button>
+      <button data-view="discuss"><svg class="ico" viewBox="0 0 24 24"><path d="M7 15H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/><rect x="8" y="9" width="13" height="9" rx="2"/><path d="M11.5 13.5h6M11.5 15.5h3"/></svg>討論題目</button>
+      <button data-view="pron"><svg class="ico" viewBox="0 0 24 24"><path d="M4 12h3l2-5 2 10 2-7 2 4h5"/></svg>發音實驗室</button>
+      <div class="nav-en" style="margin-top:14px">Write</div>
+      <button data-view="writing"><svg class="ico" viewBox="0 0 24 24"><path d="M4 20h4L20 8l-4-4L4 16z"/><path d="M14 6l4 4"/></svg>寫作教室</button>
+      <div class="nav-en" style="margin-top:14px">Exam</div>
+      <button data-view="exam"><svg class="ico" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h4"/></svg>考試模擬</button>
+      <div class="nav-en" style="margin-top:14px">You</div>
+      <button data-view="users"><svg class="ico" viewBox="0 0 24 24"><path d="M4 20v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/><circle cx="12" cy="7" r="3.6"/></svg>使用者</button>
+    </nav>
+    <div class="railfoot">
+      <div class="streakbox">
+        <div><div class="k">Streak</div><div class="v" id="railStreak">0</div></div>
+        <div><div class="k">XP</div><div class="v" id="railXp">0</div></div>
+      </div>
+      <button class="ghost" id="themeBtn">切換配色</button>
+    </div>
+  </aside>
+
+  <main id="main"></main>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>window.PAGEVIEW = "vocab";</script>
+<script src="assets/vocab.js"></script>
+<script src="assets/app.js"></script>

@@ -1,0 +1,17 @@
+/* ── v8：內建翻譯 ───────────────────────────────────────── */
+
+.mtline{
+  margin-top:6px; font-size:13.5px; color:var(--ink-soft);
+  padding-left:10px; border-left:2px dashed var(--line);
+}
+.mtline .mtag{
+  font-family:var(--f-mono); font-size:9.5px; letter-spacing:.08em;
+  color:var(--ink-faint); margin-left:8px; text-transform:uppercase;
+  border:1px solid var(--line); border-radius:99px; padding:1px 6px; white-space:nowrap;
+}
+/* .para 是「喇叭欄 + 內文欄」的兩欄 grid，插進去的東西如果不指定欄位，
+   會掉到下一列的第一欄，把內文擠成一條。中譯與按鈕都對齊內文那一欄。 */
+.abody .para .mtline,
+.abody .para .mtbtn{grid-column:2 / -1}
+.abody .para .mtline{margin:6px 0 0}
+.btn.mtbtn{margin-top:8px; justify-self:start}

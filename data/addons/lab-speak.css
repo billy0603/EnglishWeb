@@ -1,0 +1,17 @@
+/* ── v17：開口練習 ───────────────────────────────────────── */
+
+/* 辨識結果的即時逐字稿。高度固定，講到一半不會讓按鈕跳動。 */
+.sptranscript{
+  min-height:52px; margin-top:12px; padding:10px 12px;
+  border-radius:var(--r); background:var(--card-2);
+  border:1px dashed var(--line); font-size:14.5px; line-height:1.5;
+}
+
+/* 關鍵詞比對：講到的綠、漏掉的紅。不看逐字相等，只看意思有沒有出來。 */
+.spdiff{display:flex; flex-wrap:wrap; gap:6px; margin-top:10px}
+.spdiff span{
+  font-family:var(--f-mono); font-size:11.5px; padding:3px 7px;
+  border-radius:99px; border:1px solid var(--line);
+}
+.spdiff .hit{border-color:var(--accent); color:var(--accent); background:var(--accent-wash)}
+.spdiff .miss{border-color:var(--signal); color:var(--signal); background:var(--signal-wash)}

@@ -1,0 +1,30 @@
+/* ── v9：多益必考單字 7000 ───────────────────────────────── */
+
+/* 四張分數帶卡片。單字包那邊是 auto-fill，這裡固定四欄：
+   350 / 550 / 750 / 900 是一條線上的四段，排成一列才看得出順序。 */
+.tbandgrid{
+  display:grid; grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:12px; margin-top:16px;
+}
+@media (max-width:960px){ .tbandgrid{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:560px){ .tbandgrid{grid-template-columns:1fr} }
+
+.tbandcard[aria-pressed="true"]{border-color:var(--accent); background:var(--accent-wash)}
+.tbandcard .packbar{
+  display:block; height:5px; border-radius:99px; margin:9px 0 2px;
+  background:var(--line-soft); overflow:hidden;
+}
+.tbandcard .packbar i{
+  display:block; height:100%; border-radius:99px;
+  background:var(--accent); transition:width .3s ease;
+}
+
+.tsearch{
+  min-width:180px; padding:7px 11px; border-radius:99px;
+  border:1px solid var(--line); background:var(--card-2);
+  color:var(--ink); font:inherit; font-size:13px;
+}
+.tsearch:focus{outline:none; border-color:var(--accent)}
+
+/* 一頁六十筆，每一筆都可能有兩三個來源標籤，字級壓小一點才不會擠 */
+.plist .pill.mini{font-size:9.5px; letter-spacing:.02em}

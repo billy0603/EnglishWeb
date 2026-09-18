@@ -1,0 +1,233 @@
+[
+{"id":"d-remote","n":"遠距工作","en":"Working From Home","lv":"B1","tags":["職場","工作方式"],
+ "q":"Should companies let people work from home permanently?","zh":"公司該讓員工永久遠距上班嗎？",
+ "brief":[
+  {"en":"After 2020, many companies let staff work from home for the first time.","zh":"2020 年之後，很多公司第一次讓員工在家上班。"},
+  {"en":"Some have since ordered everyone back to the office; others closed their offices entirely.","zh":"有些公司後來要求全員回辦公室，也有公司乾脆把辦公室收掉。"},
+  {"en":"The argument is rarely about productivity alone.","zh":"爭論的點很少只是生產力而已。"}],
+ "ask":[
+  {"en":"Would you rather work from home or in an office? Why?","zh":"你比較想在家還是在辦公室工作？為什麼？"},
+  {"en":"What do you lose when your whole team is remote?","zh":"整個團隊都遠距時，會失去什麼？"},
+  {"en":"How can a manager tell whether a remote worker is doing well?","zh":"主管怎麼判斷遠距的人做得好不好？"},
+  {"en":"Should companies pay for your desk, chair and internet at home?","zh":"公司該負擔你家裡的桌椅與網路嗎？"},
+  {"en":"If a company pays less for remote roles, is that fair?","zh":"如果遠距職缺薪水比較低，這樣公平嗎？"}],
+ "pro":[
+  {"en":"People save two hours of commuting and sleep more.","zh":"每天省下兩小時通勤，睡得比較飽。"},
+  {"en":"Companies can hire outside the capital and pay less rent.","zh":"公司可以在首都以外找人，房租也省下來。"},
+  {"en":"Focused work is easier without constant interruptions.","zh":"沒有人一直打斷，需要專注的工作反而做得完。"}],
+ "con":[
+  {"en":"New hires learn far less when nobody is sitting next to them.","zh":"新人身邊沒有人，學到的東西少很多。"},
+  {"en":"Casual conversations produce ideas that meetings never do.","zh":"隨口聊出來的點子，開會開不出來。"},
+  {"en":"Not everyone has a quiet room at home.","zh":"不是每個人家裡都有安靜的房間。"}],
+ "useful":[
+  {"en":"It depends on the kind of work.","zh":"要看是什麼樣的工作。","note":"不想選邊站時最好用的開場，但後面一定要接「哪一種」。"},
+  {"en":"I can see both sides, but on balance I think…","zh":"兩邊我都理解，但整體來說我認為…","note":"先承認對方有理再表態，是英語討論的基本禮貌。"},
+  {"en":"In my experience, ___.","zh":"就我的經驗，…","note":"把意見拉回自己的經驗，比空談有說服力。"},
+  {"en":"That's a fair point, but ___.","zh":"這一點確實有道理，不過…","note":"反駁前先接住對方，語氣才不會變成吵架。"}],
+ "words":[
+  {"w":"commute","zh":"通勤"},{"w":"productivity","zh":"生產力"},{"w":"flexible","zh":"有彈性的"},
+  {"w":"isolation","zh":"孤立感"},{"w":"onboarding","zh":"新人到職訓練"},{"w":"trade-off","zh":"取捨"}]},
+
+{"id":"d-money","n":"該不該和朋友談錢","en":"Talking About Money","lv":"B1","tags":["生活","人際"],
+ "q":"Should friends talk openly about how much they earn?","zh":"朋友之間該公開談收入嗎？",
+ "brief":[
+  {"en":"In many cultures, asking someone's salary is close to rude.","zh":"在很多文化裡，問別人薪水幾乎算失禮。"},
+  {"en":"But when nobody talks, it is easy to be underpaid without knowing it.","zh":"但如果沒有人講，你被低薪了也不會知道。"},
+  {"en":"Younger workers are increasingly willing to share numbers.","zh":"年輕一輩越來越願意把數字講出來。"}],
+ "ask":[
+  {"en":"Do you know what your colleagues earn? Would you want to?","zh":"你知道同事的薪水嗎？你想知道嗎？"},
+  {"en":"Who benefits when salaries are kept secret?","zh":"薪資保密對誰有利？"},
+  {"en":"Is it different between friends and between colleagues?","zh":"朋友之間和同事之間有差別嗎？"},
+  {"en":"How would you react if a friend earned twice as much as you?","zh":"如果朋友的薪水是你的兩倍，你會有什麼反應？"},
+  {"en":"Should job ads be required to show the salary range?","zh":"職缺廣告該強制寫出薪資範圍嗎？"}],
+ "pro":[
+  {"en":"Pay gaps survive because nobody compares numbers.","zh":"薪資差距能存在，就是因為沒有人拿數字出來比。"},
+  {"en":"Knowing the market rate makes negotiating much easier.","zh":"知道行情，談判就容易得多。"},
+  {"en":"Secrecy mainly protects the employer, not you.","zh":"保密主要保護的是雇主，不是你。"}],
+ "con":[
+  {"en":"Comparison makes people miserable even when they are paid fairly.","zh":"就算薪水公道，一比較還是會不開心。"},
+  {"en":"Salary is not the whole package: hours and stress differ.","zh":"薪水不是全部，工時與壓力都不一樣。"},
+  {"en":"It can quietly change a friendship.","zh":"它會悄悄改變一段友誼。"}],
+ "useful":[
+  {"en":"I'd rather not say, if that's okay.","zh":"如果可以的話，我不太想說。","note":"婉拒回答的標準句，語氣客氣但明確。"},
+  {"en":"Roughly speaking, it's in the range of ___.","zh":"大概落在…這個範圍。","note":"不給精確數字但也不完全迴避。"},
+  {"en":"I don't think there's one right answer here.","zh":"我不覺得這件事有標準答案。","note":"承認議題複雜，比硬選一邊誠實。"},
+  {"en":"What makes you ask?","zh":"你怎麼會問這個？","note":"把問題丟回去、爭取思考時間，語氣要輕。"}],
+ "words":[
+  {"w":"salary","zh":"薪水"},{"w":"negotiate","zh":"協商"},{"w":"transparent","zh":"透明的"},
+  {"w":"awkward","zh":"尷尬的"},{"w":"gap","zh":"差距"},{"w":"envy","zh":"羨慕、嫉妒"}]},
+
+{"id":"d-city","n":"城市還是鄉下","en":"City or Countryside","lv":"A2","tags":["生活","居住"],
+ "q":"Is it better to live in a big city or a small town?","zh":"住大城市好還是小城鎮好？",
+ "brief":[
+  {"en":"Rent in Taipei can take half of a young worker's salary.","zh":"台北的房租可能吃掉年輕人一半的薪水。"},
+  {"en":"But most good jobs, hospitals and universities are still there.","zh":"但好工作、大醫院和大學多半還是在那裡。"},
+  {"en":"Remote work has made the choice less obvious than it was.","zh":"遠距工作讓這個選擇不再那麼理所當然。"}],
+ "ask":[
+  {"en":"Where did you grow up, and would you go back?","zh":"你在哪裡長大？會想回去嗎？"},
+  {"en":"What do you miss most when you are away from a big city?","zh":"離開大城市時你最想念什麼？"},
+  {"en":"Is a shorter commute worth a smaller salary?","zh":"通勤短一點值得少賺一點嗎？"},
+  {"en":"What would make a small town attractive to young people?","zh":"什麼會讓年輕人願意留在小城鎮？"},
+  {"en":"Where do you want to live when you are sixty?","zh":"你六十歲時想住哪裡？"}],
+ "pro":[
+  {"en":"Cities give you choice: jobs, food, people, everything.","zh":"城市給你選擇：工作、吃的、認識的人，什麼都有。"},
+  {"en":"Public transport means you don't need a car.","zh":"大眾運輸讓你不必養車。"},
+  {"en":"You can change careers without moving house.","zh":"想換跑道不必搬家。"}],
+ "con":[
+  {"en":"You pay twice as much for half the space.","zh":"付兩倍的錢，住一半的空間。"},
+  {"en":"Everything is close but you still see nobody.","zh":"什麼都很近，但你誰也沒見到。"},
+  {"en":"The noise never really stops.","zh":"噪音其實從來沒停過。"}],
+ "useful":[
+  {"en":"For me, the deciding factor is ___.","zh":"對我來說，決定性的因素是…","note":"把討論收斂到一個點，比列一堆理由有力。"},
+  {"en":"It really comes down to ___.","zh":"說到底就是…","note":"總結雙方之後收尾用。"},
+  {"en":"I used to think ___, but now I ___.","zh":"我以前覺得…現在則…","note":"講出想法的轉變，是最容易讓對話延續的答法。"},
+  {"en":"Where I'm from, ___.","zh":"在我老家，…","note":"引入自己的背景，對方通常會追問。"}],
+ "words":[
+  {"w":"crowded","zh":"擁擠的"},{"w":"affordable","zh":"負擔得起的"},{"w":"convenient","zh":"方便的"},
+  {"w":"pace","zh":"步調"},{"w":"neighbourhood","zh":"社區、街坊"},{"w":"trade-off","zh":"取捨"}]},
+
+{"id":"d-phone","n":"手機該不該進教室","en":"Phones in the Classroom","lv":"B1","tags":["教育","科技"],
+ "q":"Should schools ban smartphones during lessons?","zh":"學校上課時該禁用手機嗎？",
+ "brief":[
+  {"en":"Several countries have banned phones in schools entirely.","zh":"有幾個國家已經全面禁止學校內使用手機。"},
+  {"en":"Supporters point to better attention and less bullying online.","zh":"支持者說注意力變好、網路霸凌變少。"},
+  {"en":"Critics say students need to learn to manage the device, not avoid it.","zh":"反對者說學生要學會管理裝置，不是躲開它。"}],
+ "ask":[
+  {"en":"Did you have a phone at school? How was it handled?","zh":"你上學時有手機嗎？學校怎麼處理？"},
+  {"en":"Is a ban teaching self-control or just postponing the problem?","zh":"禁用是在教自制，還是只是把問題往後推？"},
+  {"en":"What about students who need a phone to contact family?","zh":"那些需要用手機聯絡家人的學生怎麼辦？"},
+  {"en":"Should the same rule apply to teachers?","zh":"同樣的規則該套用在老師身上嗎？"},
+  {"en":"Who should decide — the school, the parents, or the government?","zh":"這該由學校、家長還是政府決定？"}],
+ "pro":[
+  {"en":"Attention recovers within days of a ban.","zh":"禁用之後幾天內注意力就回來了。"},
+  {"en":"Bullying moves offline where adults can see it.","zh":"霸凌被逼回現實，大人才看得到。"},
+  {"en":"Teachers stop competing with a screen.","zh":"老師不必再跟一塊螢幕搶注意力。"}],
+ "con":[
+  {"en":"Students will meet phones the moment they leave; better to teach limits.","zh":"一離開學校就會碰到手機，不如教他們拿捏。"},
+  {"en":"Phones are also dictionaries, calculators and cameras.","zh":"手機同時是字典、計算機與相機。"},
+  {"en":"Enforcement falls on teachers who already have too much to do.","zh":"執行的責任落在本來就很忙的老師身上。"}],
+ "useful":[
+  {"en":"I'm not convinced that ___.","zh":"我不太相信…","note":"表達懷疑但不否定對方人格，比 That's wrong 好太多。"},
+  {"en":"There's a difference between ___ and ___.","zh":"…和…是兩回事。","note":"把混在一起的兩個概念拆開，最常用的辯論招式。"},
+  {"en":"Take ___ as an example.","zh":"以…為例。","note":"抽象講不清楚時，一個例子勝過三句形容。"},
+  {"en":"So what you're saying is ___?","zh":"所以你的意思是…？","note":"確認理解，也給自己時間想下一句。"}],
+ "words":[
+  {"w":"ban","zh":"禁止"},{"w":"distraction","zh":"分心的事物"},{"w":"enforce","zh":"執行、強制"},
+  {"w":"self-control","zh":"自制力"},{"w":"policy","zh":"政策"},{"w":"exception","zh":"例外"}]},
+
+{"id":"d-gift","n":"送禮的規矩","en":"Gifts and Obligation","lv":"A2","tags":["生活","文化"],
+ "q":"Do gifts create an obligation to give something back?","zh":"收了禮就有回禮的義務嗎？",
+ "brief":[
+  {"en":"In Taiwan, returning a gift of similar value is often expected.","zh":"在台灣，回一份差不多價值的禮通常是預期中的事。"},
+  {"en":"In some cultures, an immediate return gift looks like rejection.","zh":"在有些文化裡，馬上回禮反而像是在拒絕。"},
+  {"en":"Weddings and hospital visits have the strictest rules.","zh":"婚禮與探病的規矩最嚴格。"}],
+ "ask":[
+  {"en":"What is the hardest gift situation you have been in?","zh":"你遇過最難處理的送禮場合是什麼？"},
+  {"en":"Is money an acceptable gift where you live?","zh":"在你住的地方，包錢算不算合適的禮物？"},
+  {"en":"How do you refuse a gift politely?","zh":"要怎麼有禮貌地拒絕一份禮物？"},
+  {"en":"Should companies ban gifts from suppliers?","zh":"公司該禁止收廠商的禮嗎？"},
+  {"en":"Is an expensive gift always a kind one?","zh":"貴的禮物就一定是好意嗎？"}],
+ "pro":[
+  {"en":"Returning the gesture keeps the relationship balanced.","zh":"回禮讓關係維持平衡。"},
+  {"en":"Clear customs remove guesswork and awkwardness.","zh":"規矩清楚，就不必猜、也不會尷尬。"},
+  {"en":"It marks who is inside your circle.","zh":"它標示出誰在你的圈子裡。"}],
+ "con":[
+  {"en":"It turns kindness into bookkeeping.","zh":"它把好意變成記帳。"},
+  {"en":"People on low incomes feel the pressure most.","zh":"收入低的人壓力最大。"},
+  {"en":"In business, it shades quickly into bribery.","zh":"在商場上，這很快就靠近行賄。"}],
+ "useful":[
+  {"en":"Where I come from, we usually ___.","zh":"在我的家鄉，我們通常…","note":"文化題最自然的開場，也最容易引出對方的版本。"},
+  {"en":"That would be considered ___ here.","zh":"在這裡那會被認為是…","note":"用 be considered 表達「社會怎麼看」，不是你個人的判斷。"},
+  {"en":"It's more of a ___ than a ___.","zh":"與其說是…不如說是…","note":"修正對方的框架，語氣溫和。"},
+  {"en":"I'd feel uncomfortable ___ing.","zh":"我會覺得…很不自在。","note":"用感受表達界線，比講規則不容易起衝突。"}],
+ "words":[
+  {"w":"obligation","zh":"義務"},{"w":"custom","zh":"習俗"},{"w":"reciprocate","zh":"回報、互惠"},
+  {"w":"generous","zh":"慷慨的"},{"w":"bribery","zh":"行賄"},{"w":"etiquette","zh":"禮節"}]},
+
+{"id":"d-ai","n":"AI 會取代誰","en":"AI and Jobs","lv":"B2","tags":["科技","職場"],
+ "q":"Which jobs will AI actually replace, and which will it not?","zh":"AI 真正會取代哪些工作，又取代不了哪些？",
+ "brief":[
+  {"en":"Every wave of automation was predicted to end work, and never did.","zh":"每一波自動化都被預言會終結工作，但從來沒有。"},
+  {"en":"What changed each time was which tasks paid well.","zh":"每次改變的是「哪些任務值錢」。"},
+  {"en":"This time the tasks under pressure are ones we call white-collar.","zh":"這一次受壓的是我們稱為白領的那些任務。"}],
+ "ask":[
+  {"en":"Which part of your own job could a machine already do?","zh":"你的工作裡有哪一部分機器現在就做得了？"},
+  {"en":"What does your job require that is hard to describe in rules?","zh":"你的工作裡有什麼是很難寫成規則的？"},
+  {"en":"If AI writes the first draft, what is left for the person?","zh":"如果 AI 寫初稿，人還剩下什麼？"},
+  {"en":"Should companies say when a customer is talking to a machine?","zh":"公司該告知客戶正在跟機器對話嗎？"},
+  {"en":"Who should pay to retrain people whose jobs disappear?","zh":"工作消失的人，再訓練該由誰買單？"}],
+ "pro":[
+  {"en":"Boring, repetitive tasks are exactly what machines should take.","zh":"無聊重複的任務本來就該交給機器。"},
+  {"en":"Small firms get capabilities only big ones used to afford.","zh":"小公司拿到了以前只有大公司負擔得起的能力。"},
+  {"en":"Fewer hours on drafts means more hours on judgement.","zh":"少花時間寫初稿，就多出時間做判斷。"}],
+ "con":[
+  {"en":"Entry-level work is how people learn; removing it breaks the ladder.","zh":"新人是靠基層工作學會的，抽掉那一階，梯子就斷了。"},
+  {"en":"Confident wrong answers are harder to catch than obvious errors.","zh":"自信的錯誤比明顯的錯誤更難抓。"},
+  {"en":"The savings and the losses fall on different people.","zh":"省下來的錢和失去的工作，落在不同人身上。"}],
+ "useful":[
+  {"en":"It's worth distinguishing between tasks and jobs.","zh":"值得區分「任務」和「工作」。","note":"這個區分是這個議題最有用的一句話。"},
+  {"en":"The evidence so far suggests ___.","zh":"目前的證據顯示…","note":"引用趨勢而不是斷言，語氣專業。"},
+  {"en":"I'd push back on that slightly.","zh":"這一點我想稍微反駁一下。","note":"英語職場最常見的軟性反對，比 I disagree 好接。"},
+  {"en":"Let's say for the sake of argument that ___.","zh":"我們姑且假設…","note":"暫時接受對方前提再往下推，是很有力的辯論手法。"}],
+ "words":[
+  {"w":"automation","zh":"自動化"},{"w":"displace","zh":"取代、使失業"},{"w":"oversight","zh":"監督"},
+  {"w":"retrain","zh":"再訓練"},{"w":"judgement","zh":"判斷力"},{"w":"accountable","zh":"應負責的"}]},
+
+{"id":"d-diet","n":"少吃肉這件事","en":"Eating Less Meat","lv":"B1","tags":["生活","環境"],
+ "q":"Should people be encouraged to eat less meat?","zh":"該鼓勵大家少吃肉嗎？",
+ "brief":[
+  {"en":"Livestock accounts for a large share of agricultural emissions.","zh":"畜牧佔農業排放很大一部分。"},
+  {"en":"Meat is also cheap protein and, for many families, a treat.","zh":"肉同時是便宜的蛋白質，對很多家庭來說也是一種享受。"},
+  {"en":"Governments rarely dare to touch what people eat.","zh":"政府很少敢碰人民吃什麼。"}],
+ "ask":[
+  {"en":"How often do you eat meat? Has that changed?","zh":"你多常吃肉？有改變過嗎？"},
+  {"en":"Would a higher price change your habits?","zh":"價格變高會改變你的習慣嗎？"},
+  {"en":"Is this a personal choice or a public issue?","zh":"這是個人選擇還是公共議題？"},
+  {"en":"What would make a plant-based meal appealing to you?","zh":"什麼樣的蔬食會讓你想吃？"},
+  {"en":"Should school canteens have a meat-free day?","zh":"學校餐廳該有一天無肉日嗎？"}],
+ "pro":[
+  {"en":"Small shifts across many people add up quickly.","zh":"很多人各改一點，加起來很快。"},
+  {"en":"Diets high in red meat carry known health risks.","zh":"紅肉吃太多的健康風險是有證據的。"},
+  {"en":"Encouragement is not a ban; nobody loses a choice.","zh":"鼓勵不是禁止，沒有人失去選擇。"}],
+ "con":[
+  {"en":"Telling people what to eat rarely works and often backfires.","zh":"叫人怎麼吃很少有效，還常常反效果。"},
+  {"en":"Plant-based substitutes are processed and not always cheaper.","zh":"植物肉是加工品，也不一定比較便宜。"},
+  {"en":"Food is culture, not just calories.","zh":"食物是文化，不只是熱量。"}],
+ "useful":[
+  {"en":"To be honest, I hadn't thought about ___.","zh":"老實說我沒想過…","note":"承認沒想過比硬答一個立場更能推進對話。"},
+  {"en":"I'm somewhere in the middle on this.","zh":"這件事我的立場在中間。","note":"合法地不選邊，但要接著說明中間在哪裡。"},
+  {"en":"Realistically, ___.","zh":"實際上來說，…","note":"把討論從理想拉回可行性。"},
+  {"en":"That's true up to a point.","zh":"這在某個程度上是對的。","note":"部分同意的標準說法。"}],
+ "words":[
+  {"w":"livestock","zh":"家畜"},{"w":"emission","zh":"排放"},{"w":"substitute","zh":"替代品"},
+  {"w":"nutrition","zh":"營養"},{"w":"habit","zh":"習慣"},{"w":"incentive","zh":"誘因"}]},
+
+{"id":"d-fail","n":"失敗值得談嗎","en":"Talking About Failure","lv":"B2","tags":["職場","人際"],
+ "q":"Should people talk openly about their failures at work?","zh":"職場上該公開談自己的失敗嗎？",
+ "brief":[
+  {"en":"Some companies run \"failure reviews\" where mistakes are shared without blame.","zh":"有些公司會辦「失敗檢討」，把錯誤攤開但不究責。"},
+  {"en":"Others quietly move the person and never mention it again.","zh":"有些公司則悄悄把人調走，從此不提。"},
+  {"en":"What gets said out loud shapes what gets repeated.","zh":"被講出來的事，決定了什麼會重演。"}],
+ "ask":[
+  {"en":"When did you last admit a mistake at work? What happened?","zh":"你上次在工作上承認錯誤是什麼時候？後來怎樣？"},
+  {"en":"Does admitting a mistake cost you credibility or earn it?","zh":"承認錯誤是折損信譽還是換到信譽？"},
+  {"en":"How should a manager react the first time someone owns up?","zh":"有人第一次承認犯錯時，主管該怎麼反應？"},
+  {"en":"Is there a failure that should not be shared?","zh":"有沒有哪種失敗不該分享？"},
+  {"en":"What is the difference between an excuse and an explanation?","zh":"藉口和解釋差在哪裡？"}],
+ "pro":[
+  {"en":"The same mistake gets made three times when nobody names it.","zh":"沒有人講出來的錯，會被犯三次。"},
+  {"en":"Juniors relax when seniors admit they get things wrong.","zh":"資深的人承認會出錯，資淺的人才敢放鬆。"},
+  {"en":"Owning it early is cheaper than being found out late.","zh":"早點認比晚點被發現便宜。"}],
+ "con":[
+  {"en":"Not every workplace is safe enough for honesty.","zh":"不是每個職場都安全到可以說實話。"},
+  {"en":"Repeated confession can look like incompetence.","zh":"一直認錯看起來會像做不好。"},
+  {"en":"Some failures involve other people who did not agree to be discussed.","zh":"有些失敗牽涉到沒同意被拿出來講的人。"}],
+ "useful":[
+  {"en":"Looking back, what I'd do differently is ___.","zh":"回頭看，我會改的是…","note":"把失敗講成學到什麼，是面試與檢討的萬用結構。"},
+  {"en":"I take responsibility for ___.","zh":"…這部分我負責。","note":"劃出責任範圍，比籠統道歉清楚。"},
+  {"en":"To be fair to them, ___.","zh":"平心而論，他們…","note":"替不在場的人講一句公道話，會顯得可信。"},
+  {"en":"With hindsight it's obvious, but at the time ___.","zh":"事後看很明顯，但當下…","note":"解釋而不推卸，分寸拿捏的關鍵句。"}],
+ "words":[
+  {"w":"accountability","zh":"當責"},{"w":"blame","zh":"責怪"},{"w":"credibility","zh":"信譽"},
+  {"w":"hindsight","zh":"事後之明"},{"w":"transparent","zh":"透明的"},{"w":"defensive","zh":"防衛的"}]}
+]

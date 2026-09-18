@@ -1,0 +1,37 @@
+[
+{"id":"tw-life","n":"用英文介紹台灣：生活","en":"Explaining Taiwan: Daily Life","lv":"B1","tags":["文化","台灣"],
+ "d":"外國人一定會問、而台灣人一定卡住的那些東西。重點不是單字，是「一句話解釋得清楚」—— 用法提醒寫的就是那一句。",
+ "words":[
+ {"w":"night market","ipa":"/naɪt ˈmɑːrkɪt/","pos":"n.","zh":"夜市","en":"A night market is a street of food stalls and games that opens after dark.","ez":"夜市是一整條天黑後才開的小吃與遊戲攤。","note":"別只說 It's a market at night。加上 food stalls 與 opens after dark，對方才想像得出來。"},
+ {"w":"bubble tea","ipa":"/ˈbʌbl tiː/","pos":"n.","zh":"珍珠奶茶","en":"Bubble tea is milk tea with chewy tapioca pearls at the bottom.","ez":"珍奶是底下有 Q 彈粉圓的奶茶。","note":"珍珠是 tapioca pearls，口感用 chewy；英國常叫 boba tea。"},
+ {"w":"stinky tofu","ipa":"/ˈstɪŋki ˈtoʊfuː/","pos":"n.","zh":"臭豆腐","en":"Stinky tofu is fermented tofu — it smells strong but tastes mild.","ez":"臭豆腐是發酵過的豆腐，聞起來重、吃起來反而溫和。","note":"先說 fermented 再說氣味，對方比較不會被嚇到。"},
+ {"w":"shaved ice","ipa":"/ʃeɪvd aɪs/","pos":"n.","zh":"刨冰","en":"Shaved ice is topped with fruit, beans and condensed milk.","ez":"刨冰上面會加水果、豆類和煉乳。","note":"配料是 toppings；煉乳是 condensed milk。"},
+ {"w":"scooter","ipa":"/ˈskuːtər/","pos":"n.","zh":"機車","en":"Most people commute by scooter rather than by car.","ez":"多數人是騎機車通勤，不是開車。","note":"台灣的機車是 scooter 不是 motorcycle（那是重機）。"},
+ {"w":"convenience store","ipa":"/kənˈviːniəns stɔːr/","pos":"n.","zh":"便利商店","en":"You can pay bills, print documents and pick up parcels at a convenience store.","ez":"便利商店可以繳費、列印文件、取包裹。","note":"外國人最驚訝的就是它能辦多少事，直接舉三件最有效。"},
+ {"w":"breakfast shop","ipa":"/ˈbrekfəst ʃɒp/","pos":"n.","zh":"早餐店","en":"A breakfast shop serves hot sandwiches and soy milk from six in the morning.","ez":"早餐店從早上六點開始賣熱三明治和豆漿。","note":"soy milk（豆漿）與 rice roll（飯糰）是最好舉的兩個例子。"},
+ {"w":"hot spring","ipa":"/hɒt sprɪŋ/","pos":"n.","zh":"溫泉","en":"There are hot springs within an hour of Taipei.","ez":"台北一小時車程內就有溫泉。","note":"泡湯是 soak in a hot spring；大眾池是 public bath。"},
+ {"w":"temple","ipa":"/ˈtempl/","pos":"n.","zh":"宮廟","en":"Temples here are neighbourhood centres, not just places of worship.","ez":"這裡的宮廟是社區中心，不只是拜拜的地方。","note":"加上 neighbourhood centres 這一層，對方才懂為什麼廟前面有人下棋。"},
+ {"w":"incense","ipa":"/ˈɪnsens/","pos":"n.","zh":"香","en":"You hold the incense with both hands and bow three times.","ez":"你雙手拿香，鞠躬三次。","note":"不可數；拜拜的動作用 bow，不用 pray to。"},
+ {"w":"MRT","ipa":"/ˌem ɑːr ˈtiː/","pos":"n.","zh":"捷運","en":"The MRT is clean, punctual, and nobody eats on it.","ez":"捷運乾淨、準時，而且沒有人在上面吃東西。","note":"直接唸字母。禁食這件事外國人一定會問。"},
+ {"w":"typhoon day","ipa":"/taɪˈfuːn deɪ/","pos":"n.","zh":"颱風假","en":"If a typhoon is strong enough, the city announces a day off.","ez":"颱風夠強的話，市政府會宣布放假一天。","note":"announce a day off 比 typhoon holiday 好懂；決定權在市長也是有趣的點。"},
+ {"w":"betel nut","ipa":"/ˈbiːtl nʌt/","pos":"n.","zh":"檳榔","en":"Betel nut is a mild stimulant chewed mostly by drivers and labourers.","ez":"檳榔是一種輕度提神物，主要是駕駛與工人在嚼。","note":"stimulant 這個字一講對方就懂了；別翻成 areca fruit。"},
+ {"w":"public bike","ipa":"/ˈpʌblɪk baɪk/","pos":"n.","zh":"公共自行車","en":"You unlock a public bike with your transit card.","ez":"用悠遊卡就可以借公共自行車。","note":"悠遊卡講 transit card 或 stored-value card 最好懂。"}]},
+
+{"id":"tw-society","n":"用英文介紹台灣：制度與節慶","en":"Explaining Taiwan: Systems and Festivals","lv":"B2","tags":["文化","台灣"],
+ "d":"健保、發票、當兵、中元節 —— 這些是台灣獨有的制度與習俗，翻譯翻不出來，要解釋。",
+ "words":[
+ {"w":"national health insurance","ipa":"/ˈnæʃnəl helθ ɪnˈʃʊrəns/","pos":"n.","zh":"全民健保","en":"National health insurance covers everyone, and a clinic visit costs about five dollars.","ez":"健保涵蓋所有人，看一次診大約五美元。","note":"講制度先講覆蓋率，再給一個具體金額，對方立刻有感。"},
+ {"w":"copayment","ipa":"/ˈkoʊpeɪmənt/","pos":"n.","zh":"部分負擔","en":"You still pay a small copayment at the counter.","ez":"你在櫃檯還是要付一小筆部分負擔。","note":"美國人熟悉這個字，用它解釋掛號費最省事。"},
+ {"w":"household registration","ipa":"/ˈhaʊshoʊld ˌredʒɪˈstreɪʃn/","pos":"n.","zh":"戶籍","en":"Your household registration decides where you vote and go to school.","ez":"戶籍決定你在哪裡投票、唸哪間學校。","note":"沒有對應的西方制度，一定要用「決定了什麼」來解釋。"},
+ {"w":"military service","ipa":"/ˈmɪlətri ˈsɜːrvɪs/","pos":"n.","zh":"兵役","en":"Men do a period of compulsory military service.","ez":"男性要服一段時間的義務役。","note":"compulsory 是關鍵字；長度改過很多次，講 a period of 比較安全。"},
+ {"w":"receipt lottery","ipa":"/rɪˈsiːt ˈlɒtəri/","pos":"n.","zh":"統一發票對獎","en":"Every receipt has a number, and the government runs a lottery every two months.","ez":"每張發票都有號碼，政府每兩個月開獎一次。","note":"這件事外國人聽了都覺得神奇，記得說 to encourage shops to report sales。"},
+ {"w":"year-end bonus","ipa":"/jɪr end ˈboʊnəs/","pos":"n.","zh":"年終獎金","en":"Most companies pay a year-end bonus before Lunar New Year.","ez":"多數公司在農曆年前發年終獎金。","note":"常見是 one to two months' salary，講得出倍數對方才懂份量。"},
+ {"w":"Lunar New Year","ipa":"/ˈluːnər njuː jɪr/","pos":"n.","zh":"農曆新年","en":"Lunar New Year moves every year because it follows the moon.","ez":"農曆新年每年日期不同，因為是照月亮走的。","note":"別說 Chinese New Year 就停住，補一句 follows the moon 解釋日期為什麼會動。"},
+ {"w":"red envelope","ipa":"/red ˈenvəloʊp/","pos":"n.","zh":"紅包","en":"Adults give children a red envelope with cash inside.","ez":"大人給小孩裝了現金的紅包。","note":"金額要吉利數字，這個細節很好聊。"},
+ {"w":"tomb sweeping","ipa":"/tuːm ˈswiːpɪŋ/","pos":"n.","zh":"掃墓","en":"Tomb sweeping means cleaning your ancestors' graves in early April.","ez":"掃墓就是在四月初清理祖先的墳墓。","note":"直譯的 sweep 外國人聽不懂，補一句 cleaning the graves 就通了。"},
+ {"w":"Ghost Month","ipa":"/ɡoʊst mʌnθ/","pos":"n.","zh":"鬼月","en":"During Ghost Month people avoid moving house or swimming.","ez":"鬼月期間大家避免搬家或游泳。","note":"用「避免做什麼」來解釋習俗，比解釋信仰有效。"},
+ {"w":"dragon boat","ipa":"/ˈdræɡən boʊt/","pos":"n.","zh":"龍舟","en":"Teams race dragon boats and everyone eats sticky rice dumplings.","ez":"隊伍划龍舟比賽，大家吃粽子。","note":"粽子講 sticky rice dumplings，別用 zongzi 就結束。"},
+ {"w":"mooncake","ipa":"/ˈmuːnkeɪk/","pos":"n.","zh":"月餅","en":"We eat mooncakes and, oddly, have barbecues in the street.","ez":"我們吃月餅，而且很奇怪地會在街上烤肉。","note":"中秋烤肉是台灣獨有的，講出來很好笑也很好記。"},
+ {"w":"recycling truck","ipa":"/riːˈsaɪklɪŋ trʌk/","pos":"n.","zh":"資源回收車","en":"The recycling truck plays classical music so you know to come down.","ez":"資源回收車放古典樂，讓你知道該下樓了。","note":"垃圾不落地要補一句 you hand it to the truck yourself，這是最讓外國人驚訝的部分。"},
+ {"w":"earthquake drill","ipa":"/ˈɜːrθkweɪk drɪl/","pos":"n.","zh":"地震演習","en":"Schools run earthquake drills, and phones get an alert seconds before.","ez":"學校會做地震演習，手機會在幾秒前收到警報。","note":"national alert 那一聲對外國人是很新奇的經驗。"}]}
+]

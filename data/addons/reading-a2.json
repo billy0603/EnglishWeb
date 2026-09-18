@@ -1,0 +1,138 @@
+[
+{
+  "id":"a2-night-market","lv":"A2","title":"The Night Market at Nine","zh":"晚上九點的夜市","tags":["生活","台灣"],
+  "body":[
+    "Nine o'clock is the best time to go to a night market. Before nine, the food is ready, but the street is quiet. After ten, the best stalls are sold out. So nine is perfect.",
+    "My favourite stall sells oyster omelettes. The owner is a woman named Mrs. Lin. She has cooked there for twenty-two years. She never asks what I want. She sees me, she nods, and she starts cooking.",
+    "The market is loud. A man shouts prices for socks. Music plays from a phone shop. Someone is playing a claw machine, and the machine makes a sad sound because he lost again.",
+    "I always walk the same way. First the drinks, then the omelette, then the fruit at the end. My friend says I am boring. Maybe she is right. But I know exactly how much money I need, and I am never wrong."
+  ],
+  "gloss":[
+    {"w":"stall","zh":"攤位"},
+    {"w":"sold out","zh":"賣完了"},
+    {"w":"oyster","zh":"蚵仔、牡蠣"},
+    {"w":"omelette","zh":"蛋餅、歐姆蛋"},
+    {"w":"nod","zh":"點頭"},
+    {"w":"claw machine","zh":"夾娃娃機"},
+    {"w":"exactly","zh":"確切地、剛好"}
+  ],
+  "quiz":[
+    {"q":"Why is nine o'clock the best time?","opts":["The food is cheaper then","The food is ready but it is not too late","The market opens at nine","Mrs. Lin only works at nine"],"a":1,"why":"文章說九點前街上很安靜、十點後好攤位就賣完了，所以九點剛好。"},
+    {"q":"What does Mrs. Lin do when she sees the writer?","opts":["She asks for the order","She starts cooking without asking","She says hello loudly","She gives a discount"],"a":1,"why":"She never asks what I want... she nods, and she starts cooking. 熟客不用點餐。"},
+    {"q":"What does the friend think about the writer?","opts":["That the writer spends too much","That the writer is boring","That the writer walks too fast","That the writer should try new food"],"a":1,"why":"My friend says I am boring — 因為作者每次都走一樣的路線。"}
+  ]
+},
+{
+  "id":"a2-rice-cooker","lv":"A2","title":"My Grandmother's Rice Cooker","zh":"外婆的電鍋","tags":["家庭","物件"],
+  "body":[
+    "My grandmother has a rice cooker that is older than me. It is white, but now it looks a little yellow. There is a small mark on the side where my uncle dropped it in 1994.",
+    "The cooker only does one thing. You put in rice and water, you push the button down, and the button comes up again when the rice is ready. There is no screen. There is no timer. There is no app.",
+    "Last year my mother bought her a new cooker. It can make soup, cook eggs, and keep food warm for twelve hours. My grandmother said thank you. Then she put the new cooker in the cupboard, and she never took it out.",
+    "I asked her why. She said, \"I know this one. When it is broken, I will use that one.\" The old cooker is thirty-one years old. I think the new one will wait a long time."
+  ],
+  "gloss":[
+    {"w":"rice cooker","zh":"電鍋"},
+    {"w":"mark","zh":"痕跡、印子"},
+    {"w":"drop","zh":"掉落、弄掉"},
+    {"w":"button","zh":"按鈕"},
+    {"w":"cupboard","zh":"櫥櫃"},
+    {"w":"broken","zh":"壞掉的"}
+  ],
+  "quiz":[
+    {"q":"How do we know the cooker is old?","opts":["It is white","It has a mark from 1994 and looks yellow","It cannot cook rice","It has an app"],"a":1,"why":"1994 年的痕跡＋白色變黃，都是舊的證據。"},
+    {"q":"What did the grandmother do with the new cooker?","opts":["She used it every day","She gave it away","She put it in the cupboard","She sold it"],"a":2,"why":"她說了謝謝，然後把新電鍋放進櫥櫃，再也沒拿出來。"},
+    {"q":"What is the grandmother's reason?","opts":["The new one is too expensive","She already understands the old one","The new one is broken","She does not eat rice"],"a":1,"why":"\"I know this one.\" 她習慣舊的、也信任舊的。"}
+  ]
+},
+{
+  "id":"a2-station-cat","lv":"A2","title":"The Cat Who Waits for the 7:40","zh":"等 7 點 40 分那班車的貓","tags":["動物","故事"],
+  "body":[
+    "There is a small train station in the countryside. Only six trains stop there every day. And there is a cat.",
+    "Nobody knows who the cat belongs to. The station workers call her Tama. Every morning she sits on the bench near the door. She waits. At 7:40, the train from the city arrives, and Tama stands up.",
+    "She is not waiting for a person. The workers checked. When the doors open, she walks along the train, she looks at the wheels, and then she goes back to her bench and sleeps.",
+    "One worker said, \"Maybe she is the boss. Maybe she is checking our work.\" Now the workers say good morning to her first, and then to each other. Last winter someone built her a small wooden house. There is a name on the door. It says: STATION MASTER."
+  ],
+  "gloss":[
+    {"w":"countryside","zh":"鄉下、郊區"},
+    {"w":"belong to","zh":"屬於"},
+    {"w":"bench","zh":"長椅"},
+    {"w":"arrive","zh":"抵達"},
+    {"w":"wheel","zh":"輪子"},
+    {"w":"wooden","zh":"木製的"},
+    {"w":"station master","zh":"站長"}
+  ],
+  "quiz":[
+    {"q":"How many trains stop at the station each day?","opts":["Two","Six","Seven","Forty"],"a":1,"why":"Only six trains stop there every day."},
+    {"q":"What does Tama do when the train arrives?","opts":["She meets one person","She walks along the train and looks at the wheels","She gets on the train","She runs away"],"a":1,"why":"工人們確認過她不是在等人；她會沿著車廂走、看輪子。"},
+    {"q":"Why is there a sign that says STATION MASTER?","opts":["The station master lives there","It is a joke about the cat's job","It is the name of the train","The cat's owner is the station master"],"a":1,"why":"工人開玩笑說她像老闆在檢查工作，所以幫她的小屋掛了「站長」。"}
+  ]
+},
+{
+  "id":"a2-yawn","lv":"A2","title":"Why Do We Yawn?","zh":"我們為什麼會打哈欠？","tags":["科普","身體"],
+  "body":[
+    "Everybody yawns. Babies yawn before they are born. Dogs yawn. Fish yawn. But scientists still argue about why.",
+    "For a long time, people said we yawn because we need more air. But this is probably not true. In tests, people breathed air with more oxygen, and they yawned the same number of times.",
+    "Now many scientists have a different idea. When you yawn, you open your mouth wide and you pull in cool air. This cool air may help your brain stay a little cooler. A hot brain works slowly, so yawning may be a way to wake up.",
+    "There is one more strange thing. Yawning is catching. If you see someone yawn, you probably yawn too. You may even yawn now, because you are reading this word: yawn. Sorry."
+  ],
+  "gloss":[
+    {"w":"yawn","zh":"打哈欠"},
+    {"w":"argue","zh":"爭論"},
+    {"w":"oxygen","zh":"氧氣"},
+    {"w":"brain","zh":"大腦"},
+    {"w":"catching","zh":"（俗）會傳染的"},
+    {"w":"probably","zh":"大概、很可能"}
+  ],
+  "quiz":[
+    {"q":"What is the old explanation for yawning?","opts":["We need more air","Our brain is hot","We are bored","We copy other people"],"a":0,"why":"For a long time, people said we yawn because we need more air — 但實驗顯示這個說法大概不對。"},
+    {"q":"What is the newer idea?","opts":["Yawning cleans the mouth","Cool air may cool the brain","Yawning helps us sleep","Yawning is a kind of exercise"],"a":1,"why":"打哈欠時吸入冷空氣，可能幫大腦降溫。"},
+    {"q":"What does \"Yawning is catching\" mean?","opts":["Yawning is dangerous","You yawn when you catch a cold","When you see a yawn, you also yawn","Yawning is hard to stop"],"a":2,"why":"catching 在這裡是「會傳染的」的口語用法。"}
+  ]
+},
+{
+  "id":"a2-roommate-letter","lv":"A2","title":"A Note for My New Roommate","zh":"給新室友的一張紙條","tags":["應用文","生活"],
+  "body":[
+    "Hi! I am at work until seven, so I am writing this note. Welcome!",
+    "A few things about the flat. The hot water takes two minutes, so please wait before you say it is broken. The window in the kitchen does not close well. If it rains, water comes in. There is a towel under the sink for this.",
+    "I usually cook on Sunday and eat the same food all week. The food in the blue boxes is mine. Everything else in the fridge, please take it. Really.",
+    "I get up at six and I am quiet, but I am also not friendly before coffee. Please do not think I am angry with you. I am angry with the morning.",
+    "My number is on the fridge. If you need anything, message me. If the water comes in and I am not home, the towel is the answer."
+  ],
+  "gloss":[
+    {"w":"flat","zh":"公寓（英式）"},
+    {"w":"towel","zh":"毛巾"},
+    {"w":"sink","zh":"水槽"},
+    {"w":"fridge","zh":"冰箱"},
+    {"w":"friendly","zh":"友善的"},
+    {"w":"message","zh":"傳訊息給（動詞）"}
+  ],
+  "quiz":[
+    {"q":"Why does the writer mention two minutes?","opts":["The bus takes two minutes","The hot water is slow","Cooking takes two minutes","The window closes in two minutes"],"a":1,"why":"熱水要等兩分鐘，所以別急著說壞了。"},
+    {"q":"Which food can the new roommate eat?","opts":["Everything in the fridge","Only the blue boxes","Everything except the blue boxes","Nothing"],"a":2,"why":"藍色盒子是作者的，其他都可以拿。"},
+    {"q":"What is the writer like in the morning?","opts":["Loud and happy","Quiet but not friendly","Angry at the roommate","Still asleep"],"a":1,"why":"I am quiet, but I am also not friendly before coffee — 而且特別說明不是在生室友的氣。"}
+  ]
+},
+{
+  "id":"a2-ten-thousand-steps","lv":"A2","title":"The Man Who Sold Us 10,000 Steps","zh":"賣給我們「一萬步」的人","tags":["健康","歷史"],
+  "body":[
+    "Many people try to walk 10,000 steps every day. Your phone counts them. Your watch tells you when you win. But where does this number come from?",
+    "It comes from Japan in 1965. A company made a small machine to count steps, and they needed a name for it. They chose a name that means \"10,000-step meter\". The number was easy to remember, and the Japanese character for 10,000 looks a little like a person walking.",
+    "So it was a good name. It was not science.",
+    "Later, scientists studied real people. One large study followed older women for four years. Women who walked about 4,400 steps a day were much healthier than women who walked 2,700. More steps helped, but after about 7,500 steps, the benefit stopped growing.",
+    "So 10,000 is not a magic number. It is a marketing name from 1965 that we all agreed to believe."
+  ],
+  "gloss":[
+    {"w":"count","zh":"計算、數"},
+    {"w":"character","zh":"文字、字元"},
+    {"w":"study","zh":"研究（名詞）"},
+    {"w":"follow","zh":"追蹤（研究對象）"},
+    {"w":"benefit","zh":"好處、益處"},
+    {"w":"marketing","zh":"行銷"}
+  ],
+  "quiz":[
+    {"q":"Where did the number 10,000 come from?","opts":["A doctor in 1965","The name of a Japanese product","A large health study","The World Health Organization"],"a":1,"why":"是 1965 年日本計步器的商品名稱，不是科學結論。"},
+    {"q":"What did the study of older women find?","opts":["10,000 steps is the right goal","4,400 steps was better than 2,700","Walking does not help","More steps always help more"],"a":1,"why":"走 4,400 步的人比 2,700 步的人健康得多；但超過約 7,500 步後好處就不再增加。"},
+    {"q":"What is the writer's main point?","opts":["Walking is bad for you","10,000 steps is a marketing number, not science","Japanese products are the best","You should walk 7,500 steps"],"a":1,"why":"最後一段直接講：a marketing name from 1965 that we all agreed to believe。"}
+  ]
+}
+]

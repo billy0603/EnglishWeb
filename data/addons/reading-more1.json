@@ -1,0 +1,109 @@
+[
+{"id":"a2-umbrella","lv":"A2","title":"The Umbrella in the Bucket","zh":"傘桶裡的那把傘","tags":["生活","台灣"],
+ "body":[
+  "There is a blue bucket outside the convenience store on my street. It holds about ten umbrellas. None of them belong to anyone. If it rains and you have no umbrella, you take one. When the rain stops, you bring it back.",
+  "The store manager, Mr. Wu, started the bucket six years ago. Customers kept leaving umbrellas behind, and he had nowhere to put them. So he put a bucket by the door and wrote one word on it: BORROW.",
+  "Not every umbrella comes back. Mr. Wu says about half return. That sounds bad, but the bucket is never empty, because people also leave umbrellas they no longer want. Last summer someone left six.",
+  "I have borrowed from the bucket four times. I have returned an umbrella three times. I still owe one. It is behind my door, and every time I see it, I promise myself I will take it back tomorrow."],
+ "gloss":[{"w":"bucket","zh":"桶子"},{"w":"belong to","zh":"屬於"},{"w":"borrow","zh":"借（入）"},{"w":"manager","zh":"店長、經理"},{"w":"owe","zh":"欠"},{"w":"promise","zh":"承諾"}],
+ "quiz":[
+  {"q":"What is in the blue bucket?","opts":["Water for plants","Umbrellas anyone can borrow","Rubbish from the store","Umbrellas for sale"],"a":1,"why":"第一段說桶裡有十把傘，沒有主人，下雨可以拿。"},
+  {"q":"Why did Mr. Wu start the bucket?","opts":["He wanted to sell umbrellas","Customers kept leaving umbrellas behind","The city asked him to","It rains every day on his street"],"a":1,"why":"第二段：Customers kept leaving umbrellas behind, and he had nowhere to put them。"},
+  {"q":"Why is the bucket never empty?","opts":["Everyone returns the umbrellas","People also leave umbrellas they do not want","Mr. Wu buys new ones each week","Only ten people use it"],"a":1,"why":"第三段解釋雖然只有一半歸還，但也有人把不要的傘留下。"},
+  {"q":"How does the writer feel about the umbrella behind the door?","opts":["Proud","A little guilty","Angry with Mr. Wu","Nothing at all"],"a":1,"why":"最後一句每次看到就自我承諾明天要還，表示有點內疚。"}]},
+
+{"id":"a2-twobuses","lv":"A2","title":"Two Buses to the Sea","zh":"兩班公車到海邊","tags":["生活","旅行"],
+ "body":[
+  "Every second Sunday, my mother and I take two buses to the sea. The first bus takes forty minutes. The second one comes only once an hour, so if we miss it, we wait.",
+  "We always sit in the same place: the back row, on the right. My mother says the view is better there. I think she just likes to see who gets on.",
+  "At the beach we do the same three things. We walk to the big rock. We eat the rice balls she made in the morning. Then we sit and say nothing for about twenty minutes.",
+  "Last month the second bus did not come. A man in a small truck saw us waiting and drove us there for free. My mother talked to him the whole way. She now knows his sister's name, his dog's name, and how much he paid for the truck."],
+ "gloss":[{"w":"every second Sunday","zh":"每隔一個星期日"},{"w":"back row","zh":"最後一排"},{"w":"view","zh":"視野、景色"},{"w":"rice ball","zh":"飯糰"},{"w":"truck","zh":"卡車、貨車"},{"w":"for free","zh":"免費"}],
+ "quiz":[
+  {"q":"How often does the second bus come?","opts":["Every forty minutes","Once an hour","Twice a day","Every Sunday"],"a":1,"why":"第一段：The second one comes only once an hour。"},
+  {"q":"Where do they always sit?","opts":["At the front","In the back row on the right","Next to the driver","Anywhere with space"],"a":1,"why":"第二段明確寫 the back row, on the right。"},
+  {"q":"Why does the writer think his mother likes that seat?","opts":["It is cooler there","She can see who gets on","It is closer to the door","The seat is softer"],"a":1,"why":"I think she just likes to see who gets on。"},
+  {"q":"What happened last month?","opts":["They missed the first bus","A man drove them to the beach","The beach was closed","They stopped going to the sea"],"a":1,"why":"最後一段：第二班公車沒來，一位開小貨車的人免費載他們過去。"}]},
+
+{"id":"a2-keys","lv":"A2","title":"My Father's Sixteen Keys","zh":"父親的十六把鑰匙","tags":["家庭","生活"],
+ "body":[
+  "My father carries sixteen keys. I counted them last week while he was asleep on the sofa. He can open our house, my aunt's house, two shops, a factory gate, and a storage room in Keelung.",
+  "He does not need most of them anymore. The factory closed in 2009. One shop is now a hair salon. But he keeps the keys, because, he says, you never know.",
+  "My mother thinks this is silly. She once put four of the old keys in a drawer. My father found them in two days and put them back on the ring.",
+  "Yesterday my aunt locked herself out. My father drove eleven kilometres, opened her door in three seconds, and said nothing about it at dinner. I think he had been waiting years for that moment."],
+ "gloss":[{"w":"carry","zh":"攜帶"},{"w":"count","zh":"數"},{"w":"factory","zh":"工廠"},{"w":"storage room","zh":"儲藏室"},{"w":"lock oneself out","zh":"把自己鎖在門外"},{"w":"key ring","zh":"鑰匙圈"}],
+ "quiz":[
+  {"q":"How many keys does the father carry?","opts":["Six","Eleven","Sixteen","Four"],"a":2,"why":"第一句就說 sixteen keys。"},
+  {"q":"Why does he keep the old keys?","opts":["They are expensive","He says you never know","My mother asked him to","He forgot about them"],"a":1,"why":"第二段：he keeps the keys, because, he says, you never know。"},
+  {"q":"What did the mother do?","opts":["She threw the keys away","She put four old keys in a drawer","She bought him a new key ring","She counted the keys too"],"a":1,"why":"第三段：She once put four of the old keys in a drawer。"},
+  {"q":"Why does the writer say the father 'had been waiting years for that moment'?","opts":["He wanted to visit the aunt","He finally got to use an old key","He likes driving at night","He wanted to talk at dinner"],"a":1,"why":"父親終於用上一把「其實不需要」的鑰匙，證明留著是對的。"}]},
+
+{"id":"a2-stale","lv":"A2","title":"Why Bread Goes Hard","zh":"麵包為什麼會變硬","tags":["科普","食物"],
+ "body":[
+  "Most people think bread goes hard because it dries out. That is only part of the answer. Bread also goes hard because the starch inside it changes shape.",
+  "When bread bakes, the starch takes in water and becomes soft. As the bread cools, the starch slowly pushes that water out again. The bread feels dry, but the water is still there. It has just moved.",
+  "This is why the fridge is a bad place for bread. Cold air makes the starch change faster. Bread in the fridge goes hard in one day. Bread on the table takes two or three.",
+  "There is one easy trick. Heat brings the starch back to its soft shape. Put hard bread in a hot oven for five minutes and it becomes almost fresh again. You can only do this once, so choose your moment."],
+ "gloss":[{"w":"dry out","zh":"變乾"},{"w":"starch","zh":"澱粉"},{"w":"take in","zh":"吸收"},{"w":"cool","zh":"冷卻"},{"w":"fridge","zh":"冰箱"},{"w":"trick","zh":"訣竅"}],
+ "quiz":[
+  {"q":"What is the main reason bread goes hard?","opts":["It loses all its water","The starch changes shape","It takes in too much air","Someone cuts it"],"a":1,"why":"第一段：the starch inside it changes shape，並說乾掉只是部分原因。"},
+  {"q":"Where does the water go?","opts":["Into the air only","It stays in the bread but moves","Into the fridge","It turns into starch"],"a":1,"why":"第二段：the water is still there. It has just moved。"},
+  {"q":"Why should you not keep bread in the fridge?","opts":["It smells bad","Cold air makes the starch change faster","The bread gets wet","It takes up space"],"a":1,"why":"第三段直接說明冷空氣讓澱粉變化更快。"},
+  {"q":"What does the writer mean by 'choose your moment'?","opts":["Heat the bread only when you will eat it","Eat bread in the morning","Buy bread twice a week","Cut the bread first"],"a":0,"why":"因為只能救一次，所以要等到真的要吃的時候再加熱。"}]},
+
+{"id":"b1-cram","lv":"B1","title":"The Cram School on the Fourth Floor","zh":"四樓的補習班","tags":["教育","台灣"],
+ "body":[
+  "The cram school where I taught for two years was on the fourth floor of a building with no lift. Every evening, forty teenagers climbed those stairs after a full day at school. By the time they reached the classroom, most of them had stopped talking.",
+  "My job was to teach English grammar for ninety minutes. The owner gave me a thick book of past exam papers and one instruction: finish the book by June. Nobody asked whether the students could speak.",
+  "In my second month I tried something. For the last ten minutes of each class, we put the book away and I asked one question in English. Anything. What did you eat? Who did you sit with? At first there was silence so complete that I could hear the air conditioner.",
+  "By March, the last ten minutes had become the reason some of them came. Their exam scores did not change much, which the owner noticed. He was not angry. He simply said that if the scores fell, the ten minutes would go first. I understood the arrangement, and I kept the ten minutes.",
+  "The building is now a dental clinic. Two of those students still write to me, both in English, both with grammar mistakes I recognise from the book we never finished."],
+ "gloss":[{"w":"cram school","zh":"補習班"},{"w":"lift","zh":"電梯（英式）"},{"w":"past exam paper","zh":"歷屆考題"},{"w":"instruction","zh":"指示"},{"w":"arrangement","zh":"安排、默契"},{"w":"recognise","zh":"認出"}],
+ "quiz":[
+  {"q":"Why had the students stopped talking by the time they arrived?","opts":["They were told to be quiet","They were tired from school and the stairs","The teacher was strict","They did not know each other"],"a":1,"why":"第一段：上了一整天課再爬四層樓，到教室時大多已不說話。"},
+  {"q":"What was the owner's only instruction?","opts":["Make the students speak English","Finish the exam book by June","Keep the class quiet","Use the last ten minutes for review"],"a":1,"why":"one instruction: finish the book by June。"},
+  {"q":"What did the writer change in the second month?","opts":["He gave harder homework","He spent the last ten minutes on real conversation","He moved the class downstairs","He stopped using English"],"a":1,"why":"第三段描述最後十分鐘收起課本、用英文問問題。"},
+  {"q":"What does the owner's response show?","opts":["He supported the change fully","He tolerated it only while scores held up","He wanted to fire the writer","He did not notice the change"],"a":1,"why":"他說如果成績掉了，十分鐘會第一個被取消——是有條件的容忍。"}]},
+
+{"id":"b1-nightbus","lv":"B1","title":"How a Night Bus Driver Stays Awake","zh":"夜間客運司機怎麼不睡著","tags":["職業","交通"],
+ "body":[
+  "Mr. Kao has driven the midnight bus from Taipei to Kaohsiung for nineteen years. The trip takes about five hours. He carries no coffee, no energy drinks, and no music.",
+  "Instead, he has rules. He never eats a full meal before a shift, because a heavy stomach makes him heavy too. He keeps the cabin two degrees colder than is comfortable. At every rest stop he walks the length of the bus twice, even if nobody gets off.",
+  "The dangerous hour, he says, is not two in the morning. It is a little after four, when the sky begins to change colour and the body decides the night is over. That is when he opens the window for ten seconds, no matter the weather.",
+  "He has learned to read his passengers too. If everyone is asleep, he talks quietly to himself. If one person is awake, he prefers it. Someone awake behind him is, in his words, a second pair of eyes he did not have to hire.",
+  "Next year he will stop driving. The company will replace him with two younger drivers who will split the route. Mr. Kao thinks this is sensible. He also thinks neither of them will walk the bus at the rest stop."],
+ "gloss":[{"w":"shift","zh":"班次、工作時段"},{"w":"cabin","zh":"（車輛的）駕駛區、車廂"},{"w":"rest stop","zh":"休息站"},{"w":"no matter","zh":"不論"},{"w":"split","zh":"分擔"},{"w":"sensible","zh":"合理的"}],
+ "quiz":[
+  {"q":"What does Mr. Kao use to stay awake?","opts":["Coffee and music","A set of personal rules","Energy drinks","Conversation with passengers only"],"a":1,"why":"第一段說他不帶咖啡、飲料與音樂，第二段列出他的規則。"},
+  {"q":"Why does he keep the cabin cold?","opts":["To save fuel","Because comfort makes him sleepy","Passengers asked for it","The heater is broken"],"a":1,"why":"他刻意讓溫度比舒適低兩度，避免舒服而想睡。"},
+  {"q":"Which hour does he find most dangerous?","opts":["Midnight","Two in the morning","A little after four","The last hour before arrival"],"a":2,"why":"第三段：It is a little after four。"},
+  {"q":"Why does he like having one passenger awake?","opts":["He can ask for directions","It feels like a second pair of eyes","He gets paid more","It keeps the bus warm"],"a":1,"why":"a second pair of eyes he did not have to hire。"}]},
+
+{"id":"b1-birds","lv":"B1","title":"The Man Who Counts Birds","zh":"數鳥的人","tags":["自然","志工"],
+ "body":[
+  "Twice a year, on the same two weekends, about nine hundred volunteers in Taiwan go out before sunrise to count birds. Mr. Liang has done it for twenty-two years. His area is a stretch of river bank about two kilometres long.",
+  "The method is simple and strict. You walk the same route at the same speed, you record every bird you see or hear, and you do not go looking for anything. If a rare bird is singing fifty metres off your route, you write nothing.",
+  "This rule frustrates new volunteers, who want to find something exciting. Mr. Liang explains it this way: the survey is not about birds you can find, it is about birds that are there. A count that changes its method every year measures nothing.",
+  "His own data shows two clear changes. Small birds that live in bamboo have dropped by more than half since 2004. Egrets, which follow diggers and tractors, have gone up. Neither change surprised him; both took fifteen years of identical mornings to prove.",
+  "He is now teaching his route to a woman in her thirties. The handover will take three years, because she has to learn not just the birds but the exact speed at which he walks."],
+ "gloss":[{"w":"volunteer","zh":"志工"},{"w":"stretch","zh":"（河岸等）一段"},{"w":"strict","zh":"嚴格的"},{"w":"survey","zh":"調查"},{"w":"egret","zh":"白鷺"},{"w":"handover","zh":"交接"}],
+ "quiz":[
+  {"q":"What must volunteers NOT do?","opts":["Walk the same route","Record birds they hear","Leave the route to find a rare bird","Start before sunrise"],"a":2,"why":"第二段：離路線五十公尺的稀有鳥也不記錄。"},
+  {"q":"Why does Mr. Liang defend this rule?","opts":["It saves time","Changing the method makes the data meaningless","Rare birds are dangerous","Volunteers are not trained"],"a":1,"why":"A count that changes its method every year measures nothing。"},
+  {"q":"What has happened to bamboo birds since 2004?","opts":["They have doubled","They have dropped by over half","They have not changed","They have moved to rivers"],"a":1,"why":"第四段明確說 dropped by more than half。"},
+  {"q":"Why will the handover take three years?","opts":["The new volunteer is busy","She must learn the birds and his exact walking speed","The route is being rebuilt","The survey happens once every three years"],"a":1,"why":"最後一句說明她要學的不只是鳥，還有走路的速度。"}]},
+
+{"id":"b1-battery","lv":"B1","title":"Why Your Phone Battery Lies","zh":"手機電量為什麼騙人","tags":["科技","科普"],
+ "body":[
+  "Your phone does not know how much charge is left in its battery. It cannot. There is no fuel tank to look into. What it has is voltage, temperature, and a history of how this particular battery has behaved.",
+  "From those numbers the phone makes an estimate. When the battery is new, the estimate is good. As the battery ages, its voltage curve flattens, and the same reading can mean forty percent or twenty-five. The phone still has to show one number, so it guesses.",
+  "This is why a phone can sit at one percent for ten minutes and then die instantly, or jump from twenty to five in the cold. The battery has not changed that fast. The estimate has.",
+  "Manufacturers manage this in two ways. They keep a hidden reserve, so zero percent is not really empty, and they reset the estimate when you charge to full. Charging to a hundred occasionally is therefore useful for the software, even though staying at a hundred is bad for the cells.",
+  "The practical advice is unglamorous. Keep the phone out of the sun, avoid deep discharges, and stop reading the number as a fact. It is a forecast, and like all forecasts it is most confident just before it is wrong."],
+ "gloss":[{"w":"charge","zh":"電量、充電"},{"w":"voltage","zh":"電壓"},{"w":"estimate","zh":"估計值"},{"w":"flatten","zh":"變平緩"},{"w":"reserve","zh":"保留量"},{"w":"forecast","zh":"預測"}],
+ "quiz":[
+  {"q":"Why can the phone not know the exact charge?","opts":["The software is badly written","There is no tank to measure, only indirect signs","Users charge it too often","The battery is sealed"],"a":1,"why":"第一段：沒有油箱可看，只能靠電壓、溫度與歷史推估。"},
+  {"q":"What happens as a battery ages?","opts":["Its voltage curve flattens, making estimates harder","It holds more charge","The phone stops guessing","Temperature no longer matters"],"a":0,"why":"第二段說老化後電壓曲線變平，同一個讀數可能對應差很多的電量。"},
+  {"q":"Why is charging to 100 percent occasionally useful?","opts":["It cools the battery","It resets the software's estimate","It adds a hidden reserve","It removes old cells"],"a":1,"why":"第四段：they reset the estimate when you charge to full。"},
+  {"q":"What does the last sentence suggest about the battery percentage?","opts":["It is always accurate","It should be treated as a prediction, not a fact","It is set by the manufacturer","It only matters in the cold"],"a":1,"why":"It is a forecast... most confident just before it is wrong。"}]}
+]

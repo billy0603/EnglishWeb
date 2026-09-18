@@ -1,0 +1,233 @@
+[
+{"id":"d-tourism","n":"觀光客太多了嗎","en":"Too Many Tourists","lv":"B1","tags":["社會","旅行"],
+ "q":"Should popular cities limit the number of tourists?","zh":"熱門城市該限制觀光客人數嗎？",
+ "brief":[
+  {"en":"Some cities now charge an entry fee or cap daily visitors.","zh":"有些城市開始收入城費，或限制每日人數。"},
+  {"en":"Tourism pays for jobs but pushes rents up for residents.","zh":"觀光養活了工作，卻把居民的房租推高。"},
+  {"en":"Residents and shop owners often disagree sharply.","zh":"居民和店家的立場常常完全相反。"}],
+ "ask":[
+  {"en":"Have you visited somewhere that felt overcrowded?","zh":"你去過覺得人太多的地方嗎？"},
+  {"en":"Who should decide — residents or the national government?","zh":"這該由居民還是中央政府決定？"},
+  {"en":"Is a tourist tax fair, or does it just favour the rich?","zh":"觀光稅公平嗎？還是只是對有錢人有利？"},
+  {"en":"What does a place lose when it becomes a destination?","zh":"一個地方變成景點之後失去了什麼？"},
+  {"en":"How should visitors behave differently?","zh":"遊客該怎麼做才不一樣？"}],
+ "pro":[
+  {"en":"Residents should not be priced out of their own city.","zh":"居民不該被房價趕出自己的城市。"},
+  {"en":"Limits protect the very thing people come to see.","zh":"限制保護的正是人們來看的東西。"},
+  {"en":"Fewer visitors paying more can earn the same money.","zh":"人少但客單價高，收入可以一樣。"}],
+ "con":[
+  {"en":"Small businesses depend on volume, not on premium visitors.","zh":"小店靠的是人流，不是高價客。"},
+  {"en":"Caps favour those who can book months ahead.","zh":"限額有利於能提前幾個月訂票的人。"},
+  {"en":"The problem is often infrastructure, not numbers.","zh":"問題常常出在基礎設施，不是人數。"}],
+ "useful":[
+  {"en":"From the residents' point of view, ___.","zh":"從居民的角度看，…","note":"明確標示你在替誰說話，討論會清楚很多。"},
+  {"en":"The root of the problem seems to be ___.","zh":"問題的根源似乎是…","note":"把症狀和成因分開，是拉高討論層次的關鍵句。"},
+  {"en":"Is there a middle ground here?","zh":"這件事有沒有折衷的可能？","note":"把僵住的討論推回去的好問題。"},
+  {"en":"I'd be curious to know ___.","zh":"我會想知道…","note":"表達好奇而不是質疑，對方比較願意多說。"}],
+ "words":[
+  {"w":"overcrowded","zh":"過度擁擠的"},{"w":"resident","zh":"居民"},{"w":"infrastructure","zh":"基礎建設"},
+  {"w":"seasonal","zh":"季節性的"},{"w":"preserve","zh":"保存"},{"w":"revenue","zh":"收入"}]},
+
+{"id":"d-news","n":"新聞該不該收費","en":"Paying for News","lv":"B2","tags":["社會","媒體"],
+ "q":"Should good journalism sit behind a paywall?","zh":"優質新聞該放在付費牆後面嗎？",
+ "brief":[
+  {"en":"Advertising once paid for reporting; now it mostly pays platforms.","zh":"廣告曾經養活新聞業，現在多半養平台。"},
+  {"en":"Paywalls fund investigations but limit who can read them.","zh":"付費牆養得起調查報導，但限制了誰讀得到。"},
+  {"en":"Free news is not free; someone is paying for the angle.","zh":"免費新聞不是沒有代價，總有人在替立場買單。"}],
+ "ask":[
+  {"en":"Do you pay for any news? Why or why not?","zh":"你有付費訂閱新聞嗎？為什麼？"},
+  {"en":"Where do you actually get most of your news?","zh":"你的新聞其實主要從哪裡來？"},
+  {"en":"Should important stories be free even if the rest is not?","zh":"重要報導該免費，其餘收費嗎？"},
+  {"en":"How do you check whether a story is reliable?","zh":"你怎麼判斷一則報導可不可信？"},
+  {"en":"Is public funding for news a good idea?","zh":"用公費支持新聞是好主意嗎？"}],
+ "pro":[
+  {"en":"Investigations take months and someone has to pay the salaries.","zh":"調查報導做好幾個月，薪水總得有人付。"},
+  {"en":"Readers, not advertisers, then decide what is worth doing.","zh":"決定什麼值得做的變成讀者，不是廣告主。"},
+  {"en":"Free-to-read models reward outrage over accuracy.","zh":"免費模式獎勵的是激怒，不是準確。"}],
+ "con":[
+  {"en":"The people most affected by a story are often those who cannot pay.","zh":"最受報導影響的人，常常正是付不起的人。"},
+  {"en":"Misinformation stays free while verified reporting does not.","zh":"假訊息一直免費，查證過的報導反而不是。"},
+  {"en":"Too many separate subscriptions means people buy none.","zh":"訂閱太多家，結果一家都不訂。"}],
+ "useful":[
+  {"en":"There's a tension between ___ and ___.","zh":"…和…之間有張力。","note":"指出兩個都對但互相牴觸的價值，是成熟的討論方式。"},
+  {"en":"In practice, what tends to happen is ___.","zh":"實務上通常會變成…","note":"從應然拉到實然，很有說服力。"},
+  {"en":"I'd distinguish between ___ and ___.","zh":"我會區分…和…","note":"比 There's a difference 更正式，適合書面與會議。"},
+  {"en":"Can you say more about that?","zh":"這一點可以多說一點嗎？","note":"最好用的延續句，也讓自己有時間思考。"}],
+ "words":[
+  {"w":"subscription","zh":"訂閱"},{"w":"advertising","zh":"廣告"},{"w":"verify","zh":"查證"},
+  {"w":"bias","zh":"偏見、立場"},{"w":"investigative","zh":"調查性的"},{"w":"credible","zh":"可信的"}]},
+
+{"id":"d-exam","n":"考試決定一切嗎","en":"Exams and Ability","lv":"B1","tags":["教育","社會"],
+ "q":"Do exams measure what actually matters?","zh":"考試量得出真正重要的東西嗎？",
+ "brief":[
+  {"en":"Taiwan's system is built around a small number of high-stakes exams.","zh":"台灣的制度建立在少數幾場關鍵考試上。"},
+  {"en":"They are transparent and hard to fake, which is not nothing.","zh":"它們透明、難作假，這一點不是小事。"},
+  {"en":"But they measure a narrow slice of what schools claim to teach.","zh":"但它們量的，只是學校宣稱教的東西的一小塊。"}],
+ "ask":[
+  {"en":"What did exams measure well in your case, and what did they miss?","zh":"以你自己為例，考試量對了什麼、漏掉了什麼？"},
+  {"en":"Would portfolios be fairer than exams?","zh":"用作品集會比考試公平嗎？"},
+  {"en":"How would you assess speaking ability at national scale?","zh":"要在全國規模評量口說能力，你會怎麼做？"},
+  {"en":"Does exam pressure teach anything useful?","zh":"考試壓力有教會什麼有用的事嗎？"},
+  {"en":"Who benefits from the current system?","zh":"現行制度對誰有利？"}],
+ "pro":[
+  {"en":"One standard applied to everyone is hard to argue with.","zh":"同一把尺量所有人，很難有話說。"},
+  {"en":"Family connections matter less than in interviews.","zh":"家世的影響比面試小。"},
+  {"en":"Preparation itself teaches persistence.","zh":"準備的過程本身就在教毅力。"}],
+ "con":[
+  {"en":"Schools end up teaching the test, not the subject.","zh":"學校最後教的是考試，不是科目。"},
+  {"en":"Wealthy families simply buy more preparation.","zh":"有錢的家庭就是買得起更多準備。"},
+  {"en":"Speaking, teamwork and judgement are never tested.","zh":"口說、合作與判斷從來沒被考過。"}],
+ "useful":[
+  {"en":"That's true, but it doesn't follow that ___.","zh":"這是對的，但不能因此推出…","note":"接受前提、否定推論，最漂亮的反駁方式。"},
+  {"en":"Compared with the alternatives, ___.","zh":"和其他做法比起來，…","note":"把「不完美」拉回「相對好壞」，避免空談。"},
+  {"en":"My own experience was ___.","zh":"我自己的經驗是…","note":"用經驗支撐論點，不必宣稱普遍成立。"},
+  {"en":"I'd want to see the numbers before ___.","zh":"在…之前我會想先看數據。","note":"要求證據，但不否定對方。"}],
+ "words":[
+  {"w":"assessment","zh":"評量"},{"w":"standardized","zh":"標準化的"},{"w":"cram","zh":"填鴨、惡補"},
+  {"w":"fairness","zh":"公平性"},{"w":"potential","zh":"潛力"},{"w":"criteria","zh":"標準"}]},
+
+{"id":"d-car","n":"城市該不該少一點車","en":"Cars in Cities","lv":"B1","tags":["社會","環境"],
+ "q":"Should city centres be closed to private cars?","zh":"市中心該禁止私家車嗎？",
+ "brief":[
+  {"en":"Several European cities have removed parking and widened pavements.","zh":"歐洲有幾個城市拆掉停車位、把人行道拓寬。"},
+  {"en":"Shops feared collapse; foot traffic mostly rose instead.","zh":"店家原本怕倒，結果人流多半反而增加。"},
+  {"en":"Taiwan's version of the question is really about scooters.","zh":"這個問題的台灣版，其實是機車。"}],
+ "ask":[
+  {"en":"How do you usually get around your city?","zh":"你在城市裡通常怎麼移動？"},
+  {"en":"What would have to change before you gave up your vehicle?","zh":"要改變什麼你才願意不騎車或不開車？"},
+  {"en":"Is this fair to people who deliver goods or care for family?","zh":"這對送貨或要照顧家人的人公平嗎？"},
+  {"en":"What should replace the parking space?","zh":"停車位空出來之後該做什麼？"},
+  {"en":"Would you support it in your own neighbourhood?","zh":"如果是你家附近，你會支持嗎？"}],
+ "pro":[
+  {"en":"Air quality and noise improve within months.","zh":"空氣與噪音幾個月內就改善。"},
+  {"en":"Streets become places to stay, not just to pass through.","zh":"街道從通過的地方變成停留的地方。"},
+  {"en":"Fewer cars make buses faster, which attracts more riders.","zh":"車少了公車就快，公車快了搭的人就多。"}],
+ "con":[
+  {"en":"Public transport has to be good first, not afterwards.","zh":"大眾運輸要先夠好，不是之後才補。"},
+  {"en":"Older people and carers depend on door-to-door travel.","zh":"長輩與照顧者需要門到門的交通。"},
+  {"en":"Deliveries and trades still need access.","zh":"送貨與工班還是需要進得去。"}],
+ "useful":[
+  {"en":"The order matters here: ___ before ___.","zh":"順序很重要：先…再…","note":"很多政策爭議其實是順序之爭，點出來就贏一半。"},
+  {"en":"Who bears the cost of that?","zh":"這個代價由誰承擔？","note":"一句話把抽象政策拉回具體的人。"},
+  {"en":"In theory yes, but in practice ___.","zh":"理論上可以，但實際上…","note":"標準的實務派反駁。"},
+  {"en":"Has anywhere tried this already?","zh":"有地方已經試過了嗎？","note":"把爭論轉成查證，通常能推進討論。"}],
+ "words":[
+  {"w":"pedestrian","zh":"行人"},{"w":"congestion","zh":"壅塞"},{"w":"emission","zh":"排放"},
+  {"w":"accessible","zh":"可及的、無障礙的"},{"w":"pilot","zh":"試辦"},{"w":"backlash","zh":"反彈"}]},
+
+{"id":"d-privacy","n":"監視器與隱私","en":"Cameras and Privacy","lv":"B2","tags":["社會","科技"],
+ "q":"How many public cameras are too many?","zh":"公共監視器多少算太多？",
+ "brief":[
+  {"en":"Cameras help solve crimes and also record everyone who did nothing.","zh":"監視器幫忙破案，也錄下所有什麼都沒做的人。"},
+  {"en":"Face recognition changes the question from recording to identifying.","zh":"人臉辨識把問題從「錄下來」變成「認出你」。"},
+  {"en":"Once installed, systems are almost never removed.","zh":"裝上去之後，系統幾乎不會被拆掉。"}],
+ "ask":[
+  {"en":"Do cameras make you feel safer or watched?","zh":"監視器讓你覺得安全還是被盯著？"},
+  {"en":"Should footage be deleted after a fixed period?","zh":"影像該在固定期限後刪除嗎？"},
+  {"en":"Who should be allowed to request the recordings?","zh":"誰有權調閱那些影像？"},
+  {"en":"Is face recognition different in kind, or just in degree?","zh":"人臉辨識是本質不同，還是只是程度不同？"},
+  {"en":"Would you accept it in your workplace?","zh":"如果裝在你的工作場所，你能接受嗎？"}],
+ "pro":[
+  {"en":"Evidence beats memory in a courtroom.","zh":"在法庭上，證據勝過記憶。"},
+  {"en":"People behave better when they know they are recorded.","zh":"知道被錄，行為就會收斂。"},
+  {"en":"Victims of assault are often believed only because of footage.","zh":"被害人常常是因為有影像才被相信。"}],
+ "con":[
+  {"en":"Surveillance falls unevenly on some neighbourhoods.","zh":"監控落在某些社區身上特別重。"},
+  {"en":"Data collected for one purpose gets used for another.","zh":"為了一個目的蒐集的資料，最後拿去做別的。"},
+  {"en":"There is no way to opt out of a public street.","zh":"走在公共街道上，沒有辦法選擇退出。"}],
+ "useful":[
+  {"en":"It's a question of proportion.","zh":"這是比例原則的問題。","note":"涉及權利與安全的議題，這一句幾乎萬用。"},
+  {"en":"Under what conditions would you accept ___?","zh":"在什麼條件下你會接受…？","note":"把「贊成或反對」變成「什麼條件下」，討論立刻具體。"},
+  {"en":"That assumes ___, which I'm not sure holds.","zh":"這假設了…，我不確定那成立。","note":"點出隱藏前提，是高階的反駁。"},
+  {"en":"Where would you draw the line?","zh":"你會把界線畫在哪裡？","note":"逼對方具體化，也是很好的收尾問題。"}],
+ "words":[
+  {"w":"surveillance","zh":"監視"},{"w":"consent","zh":"同意"},{"w":"retention","zh":"（資料）保存"},
+  {"w":"anonymous","zh":"匿名的"},{"w":"proportionate","zh":"合乎比例的"},{"w":"abuse","zh":"濫用"}]},
+
+{"id":"d-volunteer","n":"該不該強制服務時數","en":"Mandatory Volunteering","lv":"B1","tags":["教育","社會"],
+ "q":"Should students be required to do volunteer work?","zh":"學生該被要求做志工嗎？",
+ "brief":[
+  {"en":"Many schools count service hours towards admission.","zh":"很多學校把服務時數算進升學。"},
+  {"en":"Students then collect hours the way they collect points.","zh":"學生於是像蒐集點數一樣蒐集時數。"},
+  {"en":"Whether that still counts as volunteering is the question.","zh":"問題在於，那還算不算志願服務。"}],
+ "ask":[
+  {"en":"Did you do service hours? What did you actually do?","zh":"你做過服務時數嗎？實際上做了什麼？"},
+  {"en":"Does forced kindness still teach kindness?","zh":"被強迫的善意還教得會善意嗎？"},
+  {"en":"Who benefits more — the student or the organisation?","zh":"獲益比較多的是學生還是機構？"},
+  {"en":"Would paid work teach the same lessons?","zh":"打工能教會同樣的事嗎？"},
+  {"en":"How would you design it better?","zh":"你會怎麼設計得更好？"}],
+ "pro":[
+  {"en":"Most students would never encounter these places otherwise.","zh":"多數學生本來一輩子不會走進那些地方。"},
+  {"en":"A requirement removes the awkwardness of volunteering alone.","zh":"有規定就不必自己一個人尷尬地去。"},
+  {"en":"Organisations get help they genuinely need.","zh":"機構真的得到了需要的人手。"}],
+ "con":[
+  {"en":"Compulsory service teaches compliance, not generosity.","zh":"強制服務教的是配合，不是慷慨。"},
+  {"en":"Supervising untrained teenagers costs staff time.","zh":"帶沒受訓的青少年，本身就消耗人力。"},
+  {"en":"Students from poorer homes have less spare time to give.","zh":"家境較差的學生能給的時間更少。"}],
+ "useful":[
+  {"en":"The intention is good, but the design is ___.","zh":"立意是好的，但設計上…","note":"批評政策而不批評動機，最安全也最有效。"},
+  {"en":"What would success look like here?","zh":"這件事成功的樣子長什麼樣？","note":"逼出評估標準，對話會從情緒轉向具體。"},
+  {"en":"I'd rather see ___ than ___.","zh":"比起…我寧可看到…","note":"提出替代方案，比單純反對有建設性。"},
+  {"en":"In some cases that works; in others ___.","zh":"有些情況行得通，有些情況…","note":"避免一竿子打翻，也顯示你想過細節。"}],
+ "words":[
+  {"w":"compulsory","zh":"強制的"},{"w":"voluntary","zh":"自願的"},{"w":"community","zh":"社區"},
+  {"w":"motivation","zh":"動機"},{"w":"supervise","zh":"監督、帶領"},{"w":"meaningful","zh":"有意義的"}]},
+
+{"id":"d-language","n":"小語種消失了要緊嗎","en":"Languages Disappearing","lv":"B2","tags":["社會","文化"],
+ "q":"Does it matter if a language disappears?","zh":"一種語言消失了要緊嗎？",
+ "brief":[
+  {"en":"A language stops being spoken roughly every two weeks.","zh":"大約每兩週就有一種語言不再有人說。"},
+  {"en":"Taiwan's indigenous languages and Taiwanese are both under pressure.","zh":"台灣的原住民語與台語都面臨壓力。"},
+  {"en":"Reviving a language costs money that could go elsewhere.","zh":"復振一種語言要花的錢，本來可以用在別處。"}],
+ "ask":[
+  {"en":"Which languages are spoken in your family?","zh":"你家裡說哪些語言？"},
+  {"en":"What is lost when the last speaker dies?","zh":"最後一個說話者過世時，失去的是什麼？"},
+  {"en":"Should schools teach a local language instead of a second foreign one?","zh":"學校該教在地語言，還是第二外語？"},
+  {"en":"Can a language survive if it is only taught, never used?","zh":"一種語言只被教、沒被使用，活得下來嗎？"},
+  {"en":"Whose responsibility is it — families or the state?","zh":"這是家庭還是國家的責任？"}],
+ "pro":[
+  {"en":"Each language encodes knowledge that no other one carries.","zh":"每種語言都裝著別的語言沒有的知識。"},
+  {"en":"Losing the language often means losing the community with it.","zh":"語言消失，社群往往跟著消失。"},
+  {"en":"Children who keep a home language do better, not worse.","zh":"保有家庭語言的孩子表現更好，不是更差。"}],
+ "con":[
+  {"en":"Fewer shared languages make communication easier.","zh":"共同語言少一點，溝通比較容易。"},
+  {"en":"Funding is finite and health and housing compete for it.","zh":"預算有限，醫療與住宅也在搶。"},
+  {"en":"Speakers themselves sometimes choose to switch.","zh":"有時候是說話者自己選擇轉換。"}],
+ "useful":[
+  {"en":"It's not either-or.","zh":"這不是二選一。","note":"對方把問題設成對立時，先拆掉那個框架。"},
+  {"en":"There's a cost to doing nothing, too.","zh":"什麼都不做也是有代價的。","note":"提醒「維持現狀」不是中立選項。"},
+  {"en":"My grandparents ___, but my generation ___.","zh":"我祖父母那一輩…，我們這一輩則…","note":"用世代對比講文化變遷，具體又好接。"},
+  {"en":"I'd hesitate to say ___.","zh":"我不太敢說…","note":"保留語氣，適合自己也沒把握的議題。"}],
+ "words":[
+  {"w":"indigenous","zh":"原住民的"},{"w":"heritage","zh":"傳承、遺產"},{"w":"revive","zh":"復振、復甦"},
+  {"w":"fluent","zh":"流利的"},{"w":"identity","zh":"認同"},{"w":"generation","zh":"世代"}]},
+
+{"id":"d-retire","n":"幾歲該退休","en":"Retirement Age","lv":"B2","tags":["社會","職場"],
+ "q":"Should the retirement age go up as people live longer?","zh":"人活得更久，退休年齡就該提高嗎？",
+ "brief":[
+  {"en":"Pension systems were designed when far fewer people reached eighty.","zh":"退休金制度設計的年代，很少人活到八十歲。"},
+  {"en":"Raising the age is the simplest fix and the least popular one.","zh":"提高年齡是最簡單的解法，也是最不受歡迎的。"},
+  {"en":"Not all jobs age the same way.","zh":"不是所有工作都用同一種方式變老。"}],
+ "ask":[
+  {"en":"At what age would you like to stop working?","zh":"你希望幾歲停止工作？"},
+  {"en":"Should a construction worker and an accountant retire at the same age?","zh":"工地工人和會計師該同一個年齡退休嗎？"},
+  {"en":"Who pays if the age stays the same?","zh":"如果年齡不動，誰來買單？"},
+  {"en":"Is part-time work after sixty a good middle path?","zh":"六十歲後兼職是好的折衷嗎？"},
+  {"en":"How should older workers be kept employable?","zh":"該怎麼讓年長工作者維持就業能力？"}],
+ "pro":[
+  {"en":"Longer lives with the same working years cannot add up.","zh":"活得更久、工作年數不變，帳算不平。"},
+  {"en":"Many people want to keep working and are pushed out.","zh":"很多人想繼續工作，卻被推出去。"},
+  {"en":"Experience is lost the day someone walks out.","zh":"人走出去那天，經驗就沒了。"}],
+ "con":[
+  {"en":"Manual workers' bodies do not follow the statistics.","zh":"勞力工作者的身體不會照統計走。"},
+  {"en":"Older workers who lose a job rarely find another.","zh":"年長者一旦失業，很難再找到工作。"},
+  {"en":"It shifts the cost onto exactly the people with the least choice.","zh":"這把代價推給最沒有選擇的人。"}],
+ "useful":[
+  {"en":"We should separate ___ from ___.","zh":"我們應該把…和…分開談。","note":"議題被混在一起時的拆解句。"},
+  {"en":"On average that's true, but averages hide ___.","zh":"平均而言是對的，但平均值掩蓋了…","note":"用統計素養反駁，很有力。"},
+  {"en":"What's the alternative, though?","zh":"不過替代方案是什麼？","note":"對方只反對不提方案時，這一句最有效。"},
+  {"en":"I'd support that if ___.","zh":"如果…我會支持。","note":"有條件的支持，比全盤接受或反對都真實。"}],
+ "words":[
+  {"w":"pension","zh":"退休金"},{"w":"workforce","zh":"勞動力"},{"w":"manual","zh":"勞力的、手工的"},
+  {"w":"sustainable","zh":"可持續的"},{"w":"burden","zh":"負擔"},{"w":"phased","zh":"分階段的"}]}
+]

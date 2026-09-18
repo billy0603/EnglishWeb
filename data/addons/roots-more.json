@@ -1,0 +1,1258 @@
+{
+ "root": [
+  {
+   "a": "graph / gram",
+   "zh": "寫、畫、記錄",
+   "from": "希臘 graphein（寫）",
+   "words": [
+    {
+     "w": "paragraph",
+     "zh": "段落",
+     "split": "para-（旁邊）＋ graph（寫）→ 旁邊寫一段"
+    },
+    {
+     "w": "autograph",
+     "zh": "親筆簽名",
+     "split": "auto-（自己）＋ graph（寫）→ 自己寫的"
+    },
+    {
+     "w": "diagram",
+     "zh": "圖表",
+     "split": "dia-（穿過）＋ gram（畫）→ 畫出來的結構"
+    },
+    {
+     "w": "biography",
+     "zh": "傳記",
+     "split": "bio（生命）＋ graph（寫）→ 寫一個人的一生"
+    }
+   ]
+  },
+  {
+   "a": "log / logue",
+   "zh": "說話、學問",
+   "from": "希臘 logos（話語、道理）",
+   "words": [
+    {
+     "w": "dialogue",
+     "zh": "對話",
+     "split": "dia-（之間）＋ logue（說話）→ 兩人之間的話"
+    },
+    {
+     "w": "apology",
+     "zh": "道歉",
+     "split": "apo-（離開）＋ log（說）→ 說話把自己撇清 → 致歉"
+    },
+    {
+     "w": "logic",
+     "zh": "邏輯",
+     "split": "log（道理）＋ -ic → 講道理的方法"
+    },
+    {
+     "w": "catalogue",
+     "zh": "目錄",
+     "split": "cata-（往下）＋ logue（列舉）→ 一條條列下來"
+    }
+   ]
+  },
+  {
+   "a": "chron",
+   "zh": "時間",
+   "from": "希臘 chronos（時間）",
+   "words": [
+    {
+     "w": "chronic",
+     "zh": "慢性的",
+     "split": "chron（時間）＋ -ic → 拖很長時間的"
+    },
+    {
+     "w": "synchronize",
+     "zh": "使同步",
+     "split": "syn-（一起）＋ chron（時間）＋ -ize → 弄成同一個時間"
+    },
+    {
+     "w": "chronological",
+     "zh": "按時間順序的",
+     "split": "chron（時間）＋ log（順序）＋ -ical"
+    },
+    {
+     "w": "anachronism",
+     "zh": "時代錯置",
+     "split": "ana-（相反）＋ chron（時間）＋ -ism → 擺錯時代的東西"
+    }
+   ]
+  },
+  {
+   "a": "bio",
+   "zh": "生命",
+   "from": "希臘 bios（生命）",
+   "words": [
+    {
+     "w": "biology",
+     "zh": "生物學",
+     "split": "bio（生命）＋ -logy（學問）"
+    },
+    {
+     "w": "antibiotic",
+     "zh": "抗生素",
+     "split": "anti-（對抗）＋ bio（生命）＋ -tic → 對抗微生物"
+    },
+    {
+     "w": "symbiosis",
+     "zh": "共生",
+     "split": "sym-（一起）＋ bio（生活）＋ -sis → 一起活"
+    },
+    {
+     "w": "biodegradable",
+     "zh": "可生物分解的",
+     "split": "bio（生物）＋ degrade（分解）＋ -able"
+    }
+   ]
+  },
+  {
+   "a": "geo",
+   "zh": "土地、地球",
+   "from": "希臘 gē（大地）",
+   "words": [
+    {
+     "w": "geography",
+     "zh": "地理",
+     "split": "geo（大地）＋ graph（寫、描述）"
+    },
+    {
+     "w": "geology",
+     "zh": "地質學",
+     "split": "geo（大地）＋ -logy（學問）"
+    },
+    {
+     "w": "geometry",
+     "zh": "幾何",
+     "split": "geo（土地）＋ metr（測量）→ 量土地的學問"
+    },
+    {
+     "w": "geothermal",
+     "zh": "地熱的",
+     "split": "geo（地）＋ therm（熱）＋ -al"
+    }
+   ]
+  },
+  {
+   "a": "meter / metr",
+   "zh": "測量",
+   "from": "希臘 metron（尺度）",
+   "words": [
+    {
+     "w": "thermometer",
+     "zh": "溫度計",
+     "split": "therm（熱）＋ meter（測量）"
+    },
+    {
+     "w": "symmetry",
+     "zh": "對稱",
+     "split": "sym-（一起、相同）＋ metr（尺度）→ 兩邊尺度一樣"
+    },
+    {
+     "w": "diameter",
+     "zh": "直徑",
+     "split": "dia-（穿過）＋ meter（量）→ 量穿過去的長度"
+    },
+    {
+     "w": "parameter",
+     "zh": "參數",
+     "split": "para-（旁邊）＋ meter（量）→ 旁邊用來衡量的數"
+    }
+   ]
+  },
+  {
+   "a": "gen",
+   "zh": "產生、種類",
+   "from": "拉丁 genus（種類）／希臘 genos",
+   "words": [
+    {
+     "w": "generate",
+     "zh": "產生",
+     "split": "gen（產生）＋ -ate → 使產生"
+    },
+    {
+     "w": "genuine",
+     "zh": "真正的",
+     "split": "gen（出生、本源）＋ -uine → 天生就是那樣的"
+    },
+    {
+     "w": "congenital",
+     "zh": "先天的",
+     "split": "con-（一起）＋ gen（出生）＋ -ital → 出生時就帶著"
+    },
+    {
+     "w": "homogeneous",
+     "zh": "同質的",
+     "split": "homo-（相同）＋ gen（種類）＋ -ous → 同一種"
+    }
+   ]
+  },
+  {
+   "a": "man / manu",
+   "zh": "手",
+   "from": "拉丁 manus（手）",
+   "words": [
+    {
+     "w": "manual",
+     "zh": "手冊；手動的",
+     "split": "manu（手）＋ -al → 用手操作的、手邊拿的"
+    },
+    {
+     "w": "manufacture",
+     "zh": "製造",
+     "split": "manu（手）＋ fact（做）→ 動手做出來"
+    },
+    {
+     "w": "manipulate",
+     "zh": "操縱",
+     "split": "mani（手）＋ pul（填塞）＋ -ate → 用手擺弄"
+    },
+    {
+     "w": "manifest",
+     "zh": "顯示、清單",
+     "split": "mani（手）＋ fest（打擊、抓住）→ 用手抓得到 → 明白顯現"
+    }
+   ]
+  },
+  {
+   "a": "ped / pod",
+   "zh": "腳",
+   "from": "拉丁 pes / 希臘 pous（腳）",
+   "words": [
+    {
+     "w": "pedestrian",
+     "zh": "行人",
+     "split": "ped（腳）＋ -estrian → 用腳走的人"
+    },
+    {
+     "w": "expedite",
+     "zh": "加快處理",
+     "split": "ex-（出來）＋ ped（腳）→ 把絆住腳的東西挪開"
+    },
+    {
+     "w": "impede",
+     "zh": "妨礙",
+     "split": "im-（進去）＋ ped（腳）→ 絆住腳"
+    },
+    {
+     "w": "tripod",
+     "zh": "三腳架",
+     "split": "tri-（三）＋ pod（腳）"
+    }
+   ]
+  },
+  {
+   "a": "ann / enn",
+   "zh": "年",
+   "from": "拉丁 annus（年）",
+   "words": [
+    {
+     "w": "annual",
+     "zh": "年度的",
+     "split": "ann（年）＋ -ual → 一年一次的"
+    },
+    {
+     "w": "anniversary",
+     "zh": "週年",
+     "split": "ann（年）＋ vers（轉）＋ -ary → 轉滿一年"
+    },
+    {
+     "w": "biennial",
+     "zh": "兩年一次的",
+     "split": "bi-（二）＋ enn（年）＋ -ial"
+    },
+    {
+     "w": "perennial",
+     "zh": "長年的、多年生的",
+     "split": "per-（貫穿）＋ enn（年）＋ -ial → 一年到頭"
+    }
+   ]
+  },
+  {
+   "a": "corp / corpor",
+   "zh": "身體、團體",
+   "from": "拉丁 corpus（身體）",
+   "words": [
+    {
+     "w": "corporation",
+     "zh": "公司、法人",
+     "split": "corpor（身體）＋ -ation → 結成一個「法人之身」"
+    },
+    {
+     "w": "incorporate",
+     "zh": "納入；設立公司",
+     "split": "in-（進入）＋ corpor（身體）＋ -ate → 併進同一個身體"
+    },
+    {
+     "w": "corpse",
+     "zh": "屍體",
+     "split": "corp（身體）→ 只剩身體"
+    },
+    {
+     "w": "corporal",
+     "zh": "肉體的",
+     "split": "corpor（身體）＋ -al"
+    }
+   ]
+  },
+  {
+   "a": "terr",
+   "zh": "土地",
+   "from": "拉丁 terra（土地）",
+   "words": [
+    {
+     "w": "territory",
+     "zh": "領土、地盤",
+     "split": "terr（土地）＋ -itory → 所轄的地"
+    },
+    {
+     "w": "terrain",
+     "zh": "地形",
+     "split": "terr（土地）＋ -ain → 地面的樣子"
+    },
+    {
+     "w": "terrestrial",
+     "zh": "陸地的",
+     "split": "terr（土地）＋ -estrial → 屬於陸地的"
+    },
+    {
+     "w": "subterranean",
+     "zh": "地下的",
+     "split": "sub-（在下）＋ terr（土地）＋ -anean"
+    }
+   ]
+  },
+  {
+   "a": "aqua / hydro",
+   "zh": "水",
+   "from": "拉丁 aqua ／希臘 hydōr（水）",
+   "words": [
+    {
+     "w": "aquarium",
+     "zh": "水族箱",
+     "split": "aqua（水）＋ -arium（場所）"
+    },
+    {
+     "w": "aquatic",
+     "zh": "水生的",
+     "split": "aqua（水）＋ -tic"
+    },
+    {
+     "w": "hydrate",
+     "zh": "補充水分",
+     "split": "hydr（水）＋ -ate → 讓它含水"
+    },
+    {
+     "w": "dehydrate",
+     "zh": "脫水",
+     "split": "de-（去除）＋ hydr（水）＋ -ate"
+    }
+   ]
+  },
+  {
+   "a": "lum / luc / lustr",
+   "zh": "光",
+   "from": "拉丁 lux / lumen（光）",
+   "words": [
+    {
+     "w": "illuminate",
+     "zh": "照亮、闡明",
+     "split": "il-（進入）＋ lumin（光）＋ -ate → 把光打進去"
+    },
+    {
+     "w": "lucid",
+     "zh": "清晰的、頭腦清楚的",
+     "split": "luc（光）＋ -id → 亮的、透的"
+    },
+    {
+     "w": "translucent",
+     "zh": "半透明的",
+     "split": "trans-（穿過）＋ luc（光）＋ -ent → 光穿得過"
+    },
+    {
+     "w": "illustrate",
+     "zh": "說明、舉例",
+     "split": "il-（進入）＋ lustr（照亮）＋ -ate → 照亮讓人看懂"
+    }
+   ]
+  },
+  {
+   "a": "flu / flux",
+   "zh": "流動",
+   "from": "拉丁 fluere（流）",
+   "words": [
+    {
+     "w": "fluent",
+     "zh": "流利的",
+     "split": "flu（流）＋ -ent → 話像水一樣流出來"
+    },
+    {
+     "w": "influence",
+     "zh": "影響",
+     "split": "in-（進入）＋ flu（流）＋ -ence → 流進來的力量"
+    },
+    {
+     "w": "fluctuate",
+     "zh": "波動",
+     "split": "fluct（流動）＋ -uate → 像水一樣起伏"
+    },
+    {
+     "w": "influx",
+     "zh": "湧入",
+     "split": "in-（進入）＋ flux（流）→ 大量流進來"
+    }
+   ]
+  },
+  {
+   "a": "rupt",
+   "zh": "破裂",
+   "from": "拉丁 rumpere（打破）",
+   "words": [
+    {
+     "w": "interrupt",
+     "zh": "打斷",
+     "split": "inter-（之間）＋ rupt（破）→ 從中間打斷"
+    },
+    {
+     "w": "disrupt",
+     "zh": "擾亂",
+     "split": "dis-（分開）＋ rupt（破）→ 把秩序打散"
+    },
+    {
+     "w": "bankrupt",
+     "zh": "破產的",
+     "split": "bank（錢莊的長凳）＋ rupt（破）→ 長凳被打斷"
+    },
+    {
+     "w": "erupt",
+     "zh": "爆發",
+     "split": "e-（往外）＋ rupt（破）→ 破出來"
+    }
+   ]
+  },
+  {
+   "a": "junct / join",
+   "zh": "連接",
+   "from": "拉丁 jungere（連結）",
+   "words": [
+    {
+     "w": "junction",
+     "zh": "交會處、路口",
+     "split": "junct（連接）＋ -ion → 接在一起的地方"
+    },
+    {
+     "w": "conjunction",
+     "zh": "連接詞；同時發生",
+     "split": "con-（一起）＋ junct（連接）＋ -ion"
+    },
+    {
+     "w": "adjoining",
+     "zh": "相鄰的",
+     "split": "ad-（靠向）＋ join（連接）＋ -ing → 貼著的"
+    },
+    {
+     "w": "injunction",
+     "zh": "禁制令",
+     "split": "in-（在上）＋ junct（加諸）＋ -ion → 加在你身上的命令"
+    }
+   ]
+  },
+  {
+   "a": "sect / seg",
+   "zh": "切開",
+   "from": "拉丁 secare（切）",
+   "words": [
+    {
+     "w": "section",
+     "zh": "部分、區段",
+     "split": "sect（切）＋ -ion → 切出來的一塊"
+    },
+    {
+     "w": "intersect",
+     "zh": "交叉",
+     "split": "inter-（之間）＋ sect（切）→ 互相切過"
+    },
+    {
+     "w": "segment",
+     "zh": "區隔、片段",
+     "split": "seg（切）＋ -ment → 切開的一段"
+    },
+    {
+     "w": "dissect",
+     "zh": "解剖、細細分析",
+     "split": "dis-（分開）＋ sect（切）→ 切開來看"
+    }
+   ]
+  },
+  {
+   "a": "clud / clus",
+   "zh": "關閉",
+   "from": "拉丁 claudere（關）",
+   "words": [
+    {
+     "w": "include",
+     "zh": "包含",
+     "split": "in-（裡面）＋ clud（關）→ 關進裡面"
+    },
+    {
+     "w": "exclude",
+     "zh": "排除",
+     "split": "ex-（外面）＋ clud（關）→ 關在外面"
+    },
+    {
+     "w": "conclude",
+     "zh": "結束、下結論",
+     "split": "con-（完全）＋ clud（關）→ 完全關上"
+    },
+    {
+     "w": "exclusive",
+     "zh": "獨家的、排他的",
+     "split": "ex-（外）＋ clus（關）＋ -ive → 把別人關在外面"
+    }
+   ]
+  },
+  {
+   "a": "tend / tens",
+   "zh": "伸展、拉緊",
+   "from": "拉丁 tendere（伸）",
+   "words": [
+    {
+     "w": "extend",
+     "zh": "延長、擴展",
+     "split": "ex-（往外）＋ tend（伸）→ 往外伸"
+    },
+    {
+     "w": "intense",
+     "zh": "強烈的",
+     "split": "in-（往內）＋ tens（拉緊）→ 繃到極點"
+    },
+    {
+     "w": "tendency",
+     "zh": "傾向",
+     "split": "tend（伸向）＋ -ency → 往某個方向伸"
+    },
+    {
+     "w": "attend",
+     "zh": "出席；照料",
+     "split": "at-（朝向）＋ tend（伸）→ 把注意力伸過去"
+    }
+   ]
+  },
+  {
+   "a": "spir",
+   "zh": "呼吸",
+   "from": "拉丁 spirare（呼吸）",
+   "words": [
+    {
+     "w": "inspire",
+     "zh": "激勵、啟發",
+     "split": "in-（進入）＋ spir（呼吸）→ 把氣吹進去"
+    },
+    {
+     "w": "expire",
+     "zh": "到期；斷氣",
+     "split": "ex-（出去）＋ spir（呼吸）→ 最後一口氣呼出去"
+    },
+    {
+     "w": "conspire",
+     "zh": "密謀",
+     "split": "con-（一起）＋ spir（呼吸）→ 湊近到能聞到彼此的氣"
+    },
+    {
+     "w": "aspire",
+     "zh": "渴望",
+     "split": "a-（朝向）＋ spir（呼吸）→ 朝著一個方向喘"
+    }
+   ]
+  },
+  {
+   "a": "sens / sent",
+   "zh": "感覺",
+   "from": "拉丁 sentire（感覺）",
+   "words": [
+    {
+     "w": "sensitive",
+     "zh": "敏感的",
+     "split": "sens（感覺）＋ -itive → 容易感覺到的"
+    },
+    {
+     "w": "consent",
+     "zh": "同意",
+     "split": "con-（一起）＋ sent（感覺）→ 感覺一致"
+    },
+    {
+     "w": "resent",
+     "zh": "憤恨",
+     "split": "re-（反覆）＋ sent（感覺）→ 一再想起那種感覺"
+    },
+    {
+     "w": "sentiment",
+     "zh": "情緒、看法",
+     "split": "sent（感覺）＋ -iment → 感覺出來的東西"
+    }
+   ]
+  },
+  {
+   "a": "voc / vok",
+   "zh": "叫、聲音",
+   "from": "拉丁 vocare（叫）",
+   "words": [
+    {
+     "w": "vocal",
+     "zh": "發聲的；直言的",
+     "split": "voc（聲音）＋ -al"
+    },
+    {
+     "w": "advocate",
+     "zh": "提倡、擁護者",
+     "split": "ad-（朝向）＋ voc（叫）＋ -ate → 為某方發聲"
+    },
+    {
+     "w": "provoke",
+     "zh": "激怒、引發",
+     "split": "pro-（往前）＋ vok（叫）→ 把反應叫出來"
+    },
+    {
+     "w": "vocation",
+     "zh": "職業、志業",
+     "split": "voc（叫）＋ -ation → 被召喚去做的事"
+    }
+   ]
+  },
+  {
+   "a": "nom / nym",
+   "zh": "名字",
+   "from": "拉丁 nomen ／希臘 onoma（名字）",
+   "words": [
+    {
+     "w": "nominate",
+     "zh": "提名",
+     "split": "nom（名字）＋ -inate → 把名字提出來"
+    },
+    {
+     "w": "nominal",
+     "zh": "名義上的",
+     "split": "nom（名字）＋ -inal → 只有名字、沒有實質"
+    },
+    {
+     "w": "anonymous",
+     "zh": "匿名的",
+     "split": "an-（沒有）＋ onym（名字）＋ -ous"
+    },
+    {
+     "w": "synonym",
+     "zh": "同義詞",
+     "split": "syn-（相同）＋ onym（名字）→ 同一個東西的另一個名字"
+    }
+   ]
+  },
+  {
+   "a": "fid",
+   "zh": "信任",
+   "from": "拉丁 fides（信）",
+   "words": [
+    {
+     "w": "confident",
+     "zh": "有信心的",
+     "split": "con-（完全）＋ fid（信）＋ -ent → 完全相信"
+    },
+    {
+     "w": "confidential",
+     "zh": "機密的",
+     "split": "con-（一起）＋ fid（信任）＋ -ential → 只給信得過的人"
+    },
+    {
+     "w": "fidelity",
+     "zh": "忠實、保真度",
+     "split": "fid（信）＋ -elity → 忠於原本的樣子"
+    },
+    {
+     "w": "defy",
+     "zh": "違抗",
+     "split": "de-（去除）＋ fy（信）→ 不再守信、對著幹"
+    }
+   ]
+  },
+  {
+   "a": "jur / jus",
+   "zh": "法律、公正",
+   "from": "拉丁 jus（法、權利）",
+   "words": [
+    {
+     "w": "justify",
+     "zh": "證明…正當",
+     "split": "jus（公正）＋ -ify → 說成是正當的"
+    },
+    {
+     "w": "jury",
+     "zh": "陪審團",
+     "split": "jur（宣誓、法）＋ -y → 宣過誓的一群人"
+    },
+    {
+     "w": "jurisdiction",
+     "zh": "管轄權",
+     "split": "juris（法）＋ dict（說）＋ -ion → 有權在此說法"
+    },
+    {
+     "w": "perjury",
+     "zh": "偽證",
+     "split": "per-（違背）＋ jur（誓）＋ -y → 違背誓言"
+    }
+   ]
+  }
+ ],
+ "prefix": [
+  {
+   "a": "de-",
+   "zh": "往下、去除、相反",
+   "words": [
+    {
+     "w": "devalue",
+     "zh": "貶值"
+    },
+    {
+     "w": "deregulate",
+     "zh": "解除管制"
+    },
+    {
+     "w": "decline",
+     "zh": "下降；婉拒"
+    },
+    {
+     "w": "deactivate",
+     "zh": "停用"
+    }
+   ]
+  },
+  {
+   "a": "non-",
+   "zh": "非、不屬於",
+   "words": [
+    {
+     "w": "nonprofit",
+     "zh": "非營利的"
+    },
+    {
+     "w": "nonrefundable",
+     "zh": "不可退款的"
+    },
+    {
+     "w": "nonverbal",
+     "zh": "非語言的"
+    }
+   ]
+  },
+  {
+   "a": "il- / ir-",
+   "zh": "不（接 l、r 開頭的字）",
+   "words": [
+    {
+     "w": "illegal",
+     "zh": "違法的"
+    },
+    {
+     "w": "illegible",
+     "zh": "字跡難辨的"
+    },
+    {
+     "w": "irrelevant",
+     "zh": "不相干的"
+    },
+    {
+     "w": "irregular",
+     "zh": "不規則的"
+    }
+   ]
+  },
+  {
+   "a": "en- / em-",
+   "zh": "使成為、放進",
+   "words": [
+    {
+     "w": "enable",
+     "zh": "使能夠"
+    },
+    {
+     "w": "enforce",
+     "zh": "執行、強制"
+    },
+    {
+     "w": "empower",
+     "zh": "賦予權力"
+    },
+    {
+     "w": "embed",
+     "zh": "嵌入"
+    }
+   ]
+  },
+  {
+   "a": "fore-",
+   "zh": "事前、在前面",
+   "words": [
+    {
+     "w": "forecast",
+     "zh": "預測"
+    },
+    {
+     "w": "foresee",
+     "zh": "預見"
+    },
+    {
+     "w": "foreword",
+     "zh": "序言"
+    }
+   ]
+  },
+  {
+   "a": "out-",
+   "zh": "超過、向外",
+   "words": [
+    {
+     "w": "outperform",
+     "zh": "表現優於"
+    },
+    {
+     "w": "outsource",
+     "zh": "外包"
+    },
+    {
+     "w": "outbreak",
+     "zh": "爆發"
+    },
+    {
+     "w": "outdated",
+     "zh": "過時的"
+    }
+   ]
+  },
+  {
+   "a": "uni- / mono-",
+   "zh": "一、單一",
+   "words": [
+    {
+     "w": "uniform",
+     "zh": "制服；一致的"
+    },
+    {
+     "w": "unilateral",
+     "zh": "單方面的"
+    },
+    {
+     "w": "monopoly",
+     "zh": "壟斷"
+    },
+    {
+     "w": "monotonous",
+     "zh": "單調的"
+    }
+   ]
+  },
+  {
+   "a": "bi- / du-",
+   "zh": "二、兩個",
+   "words": [
+    {
+     "w": "bilingual",
+     "zh": "雙語的"
+    },
+    {
+     "w": "bimonthly",
+     "zh": "雙月的"
+    },
+    {
+     "w": "duplicate",
+     "zh": "複製、副本"
+    },
+    {
+     "w": "dual",
+     "zh": "雙重的"
+    }
+   ]
+  },
+  {
+   "a": "semi- / hemi-",
+   "zh": "一半",
+   "words": [
+    {
+     "w": "semiannual",
+     "zh": "半年一次的"
+    },
+    {
+     "w": "semiconductor",
+     "zh": "半導體"
+    },
+    {
+     "w": "hemisphere",
+     "zh": "半球"
+    }
+   ]
+  },
+  {
+   "a": "micro- / macro-",
+   "zh": "微小／巨大",
+   "words": [
+    {
+     "w": "microscope",
+     "zh": "顯微鏡"
+    },
+    {
+     "w": "microchip",
+     "zh": "微晶片"
+    },
+    {
+     "w": "macroeconomics",
+     "zh": "總體經濟學"
+    },
+    {
+     "w": "macroscopic",
+     "zh": "巨觀的"
+    }
+   ]
+  },
+  {
+   "a": "circum- / peri-",
+   "zh": "環繞、周圍",
+   "words": [
+    {
+     "w": "circumstance",
+     "zh": "情況、周遭條件"
+    },
+    {
+     "w": "circumference",
+     "zh": "圓周"
+    },
+    {
+     "w": "perimeter",
+     "zh": "周長"
+    },
+    {
+     "w": "periscope",
+     "zh": "潛望鏡"
+    }
+   ]
+  },
+  {
+   "a": "tele-",
+   "zh": "遠距",
+   "words": [
+    {
+     "w": "telecommute",
+     "zh": "遠距上班"
+    },
+    {
+     "w": "telescope",
+     "zh": "望遠鏡"
+    },
+    {
+     "w": "telegraph",
+     "zh": "電報"
+    }
+   ]
+  },
+  {
+   "a": "syn- / sym-",
+   "zh": "一起、相同",
+   "words": [
+    {
+     "w": "synthesis",
+     "zh": "綜合、合成"
+    },
+    {
+     "w": "synchronize",
+     "zh": "使同步"
+    },
+    {
+     "w": "sympathy",
+     "zh": "同情"
+    },
+    {
+     "w": "symposium",
+     "zh": "研討會"
+    }
+   ]
+  },
+  {
+   "a": "counter- / contra-",
+   "zh": "相反、對抗",
+   "words": [
+    {
+     "w": "counterpart",
+     "zh": "對應的人或物"
+    },
+    {
+     "w": "counteract",
+     "zh": "抵消"
+    },
+    {
+     "w": "contradict",
+     "zh": "反駁、抵觸"
+    },
+    {
+     "w": "contrary",
+     "zh": "相反的"
+    }
+   ]
+  }
+ ],
+ "suffix": [
+  {
+   "a": "-ance / -ence",
+   "zh": "狀態或行為",
+   "pos": "名詞",
+   "words": [
+    {
+     "w": "compliance",
+     "zh": "遵循、法規遵循"
+    },
+    {
+     "w": "maintenance",
+     "zh": "維護"
+    },
+    {
+     "w": "preference",
+     "zh": "偏好"
+    },
+    {
+     "w": "persistence",
+     "zh": "堅持"
+    }
+   ]
+  },
+  {
+   "a": "-ness",
+   "zh": "性質（多半接形容詞）",
+   "pos": "名詞",
+   "words": [
+    {
+     "w": "awareness",
+     "zh": "意識、認知"
+    },
+    {
+     "w": "willingness",
+     "zh": "意願"
+    },
+    {
+     "w": "effectiveness",
+     "zh": "成效"
+    }
+   ]
+  },
+  {
+   "a": "-ist",
+   "zh": "做…的人、信奉…的人",
+   "pos": "名詞",
+   "words": [
+    {
+     "w": "specialist",
+     "zh": "專家"
+    },
+    {
+     "w": "receptionist",
+     "zh": "接待人員"
+    },
+    {
+     "w": "economist",
+     "zh": "經濟學家"
+    }
+   ]
+  },
+  {
+   "a": "-ism",
+   "zh": "主義、做法、狀態",
+   "pos": "名詞",
+   "words": [
+    {
+     "w": "professionalism",
+     "zh": "專業素養"
+    },
+    {
+     "w": "mechanism",
+     "zh": "機制"
+    },
+    {
+     "w": "criticism",
+     "zh": "批評"
+    }
+   ]
+  },
+  {
+   "a": "-ate",
+   "zh": "使…、做…",
+   "pos": "動詞",
+   "words": [
+    {
+     "w": "delegate",
+     "zh": "授權、指派"
+    },
+    {
+     "w": "facilitate",
+     "zh": "促成、主持"
+    },
+    {
+     "w": "validate",
+     "zh": "驗證"
+    },
+    {
+     "w": "negotiate",
+     "zh": "協商"
+    }
+   ]
+  },
+  {
+   "a": "-en",
+   "zh": "使變得…",
+   "pos": "動詞",
+   "words": [
+    {
+     "w": "strengthen",
+     "zh": "加強"
+    },
+    {
+     "w": "shorten",
+     "zh": "縮短"
+    },
+    {
+     "w": "broaden",
+     "zh": "拓寬"
+    },
+    {
+     "w": "tighten",
+     "zh": "收緊"
+    }
+   ]
+  },
+  {
+   "a": "-al / -ial",
+   "zh": "與…有關的",
+   "pos": "形容詞",
+   "words": [
+    {
+     "w": "financial",
+     "zh": "財務的"
+    },
+    {
+     "w": "seasonal",
+     "zh": "季節性的"
+    },
+    {
+     "w": "managerial",
+     "zh": "管理的"
+    }
+   ]
+  },
+  {
+   "a": "-ic / -ical",
+   "zh": "…的、具…性質的",
+   "pos": "形容詞",
+   "words": [
+    {
+     "w": "strategic",
+     "zh": "策略的"
+    },
+    {
+     "w": "systematic",
+     "zh": "有系統的"
+    },
+    {
+     "w": "logistical",
+     "zh": "後勤的"
+    }
+   ]
+  },
+  {
+   "a": "-ary / -ory",
+   "zh": "與…有關的；場所",
+   "pos": "形容詞／名詞",
+   "words": [
+    {
+     "w": "temporary",
+     "zh": "暫時的"
+    },
+    {
+     "w": "complimentary",
+     "zh": "免費贈送的"
+    },
+    {
+     "w": "advisory",
+     "zh": "諮詢的"
+    },
+    {
+     "w": "laboratory",
+     "zh": "實驗室"
+    }
+   ]
+  },
+  {
+   "a": "-ee",
+   "zh": "被…的人",
+   "pos": "名詞",
+   "words": [
+    {
+     "w": "employee",
+     "zh": "員工"
+    },
+    {
+     "w": "attendee",
+     "zh": "出席者"
+    },
+    {
+     "w": "interviewee",
+     "zh": "受訪者"
+    },
+    {
+     "w": "trainee",
+     "zh": "受訓者"
+    }
+   ]
+  },
+  {
+   "a": "-wise / -ward",
+   "zh": "在…方面／朝…方向",
+   "pos": "副詞",
+   "words": [
+    {
+     "w": "otherwise",
+     "zh": "否則、以其他方式"
+    },
+    {
+     "w": "likewise",
+     "zh": "同樣地"
+    },
+    {
+     "w": "forward",
+     "zh": "向前；轉寄"
+    },
+    {
+     "w": "backward",
+     "zh": "向後的"
+    }
+   ]
+  },
+  {
+   "a": "-proof / -worthy",
+   "zh": "防…的／值得…的",
+   "pos": "形容詞",
+   "words": [
+    {
+     "w": "waterproof",
+     "zh": "防水的"
+    },
+    {
+     "w": "foolproof",
+     "zh": "萬無一失的"
+    },
+    {
+     "w": "trustworthy",
+     "zh": "值得信賴的"
+    },
+    {
+     "w": "noteworthy",
+     "zh": "值得注意的"
+    }
+   ]
+  }
+ ]
+}

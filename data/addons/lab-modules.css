@@ -1,0 +1,169 @@
+/* ── 附加模組 v3 的樣式（沿用既有 token）─────────────────── */
+
+/* 分頁列之間的分隔線（沿用既有 .chips / .chip-btn，不覆寫它們）*/
+.chdiv{width:1px; height:22px; background:var(--line); display:inline-block; margin:0 5px; flex:none}
+
+/* ── 片語列表 ───────────────────────────────────────────── */
+.plist{margin-top:14px; display:flex; flex-direction:column; gap:0}
+.prow{
+  display:grid; grid-template-columns:minmax(0,1fr) auto; gap:14px; align-items:start;
+  padding:13px 15px; background:var(--card); border:1px solid var(--line-soft); border-bottom:none;
+}
+.prow:first-child{border-radius:var(--r-lg) var(--r-lg) 0 0}
+.prow:last-child{border-bottom:1px solid var(--line-soft); border-radius:0 0 var(--r-lg) var(--r-lg)}
+.prow:hover{background:var(--card-2)}
+.prow b{font-family:var(--f-display); font-size:17px; font-weight:600}
+.prow .pzh{font-size:13.5px; color:var(--ink-soft); margin-top:1px}
+.prow .pex{margin-top:7px; padding-left:11px; border-left:2px solid var(--line)}
+.prow .pex .en{font-size:14px}
+.prow .pex .zh{display:block; font-size:12.5px; color:var(--ink-faint); margin-top:1px}
+.prow .pnote{
+  margin-top:7px; font-size:12.5px; color:var(--gold);
+  background:var(--gold-wash); border-radius:var(--r); padding:5px 9px; display:inline-block;
+}
+.pside{display:flex; flex-direction:column; align-items:flex-end; gap:7px; flex:none}
+
+/* ── 對話 ───────────────────────────────────────────────── */
+.dlg{margin-top:16px; display:flex; flex-direction:column; gap:12px}
+.dturn{display:grid; grid-template-columns:78px minmax(0,1fr); gap:12px; align-items:start}
+.dturn .who{
+  font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-faint);
+  padding-top:4px; text-align:right; overflow:hidden; text-overflow:ellipsis;
+}
+.dturn .dtext{
+  border:1px solid var(--line-soft); border-radius:var(--r-lg); padding:10px 13px; background:var(--paper);
+}
+.dturn.rb .dtext{background:var(--accent-wash); border-color:var(--accent-wash)}
+.dturn .dtext .en{font-size:15px; line-height:1.6}
+.dturn .dtext .zh{font-size:12.5px; color:var(--ink-soft); margin-top:3px}
+@media (max-width:620px){
+  .dturn{grid-template-columns:minmax(0,1fr)}
+  .dturn .who{text-align:left; padding-top:0}
+}
+.patlist{display:flex; flex-direction:column; gap:0; margin-top:10px}
+.patlist .pat{padding:10px 0; border-bottom:1px solid var(--line-soft)}
+.patlist .pat:last-child{border-bottom:none}
+.patlist .pat .en{font-family:var(--f-mono); font-size:13px; color:var(--ink)}
+.patlist .pat .zh{font-size:12.5px; color:var(--ink-soft); margin-top:2px}
+.patlist .pat .note{font-size:11.5px; color:var(--ink-faint); margin-top:2px}
+
+/* ── 寫作：段落骨架 ─────────────────────────────────────── */
+.skel{display:flex; flex-direction:column; gap:0; border:1px solid var(--line-soft); border-radius:var(--r-lg); overflow:hidden}
+.skel .srow{display:grid; grid-template-columns:96px minmax(0,1fr); gap:12px; padding:11px 13px; border-bottom:1px solid var(--line-soft)}
+.skel .srow:last-child{border-bottom:none}
+.skel .srow:nth-child(odd){background:var(--paper)}
+.skel .step{font-size:11px; color:var(--accent); letter-spacing:.02em; padding-top:3px}
+.skel .srow .en{font-size:14.5px}
+.skel .srow .zh{font-size:12.5px; color:var(--ink-soft); margin-top:2px}
+.sample{border-left:3px solid var(--accent); padding:2px 0 2px 13px}
+.sample .en{font-size:15px; line-height:1.75}
+.sample .zh{font-size:13px; color:var(--ink-soft); line-height:1.75; margin-top:8px}
+
+/* ── 寫作：病句對照 ─────────────────────────────────────── */
+.fixlist{margin-top:14px; display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:12px}
+.fixrow{background:var(--card); border:1px solid var(--line); border-radius:var(--r-lg); padding:13px 15px}
+.fixrow .bad, .fixrow .good{display:flex; gap:8px; align-items:baseline; font-size:14.5px; line-height:1.5}
+.fixrow .bad{color:var(--signal); text-decoration:line-through solid var(--signal-wash)}
+.fixrow .good{color:var(--ink); margin-top:6px}
+.fixrow .tag{
+  font-size:9.5px; letter-spacing:.08em; padding:1px 5px; border-radius:3px; flex:none;
+  background:var(--signal-wash); color:var(--signal);
+}
+.fixrow .good .tag{background:var(--accent-wash); color:var(--accent)}
+.fixrow .zhline{font-size:12.5px; color:var(--ink-soft); margin-top:8px}
+.fixrow .whyline{
+  font-size:12.5px; color:var(--ink-faint); margin-top:6px;
+  padding-top:6px; border-top:1px solid var(--line-soft);
+}
+
+/* 點字找錯 */
+.tokline{display:flex; flex-wrap:wrap; gap:7px; margin-top:16px}
+.tokbtn{
+  font-family:var(--f-body); font-size:15.5px; color:var(--ink);
+  background:var(--paper); border:1px solid var(--line); border-radius:var(--r);
+  padding:6px 10px; cursor:pointer; transition:border-color .12s, background .12s;
+}
+.tokbtn:hover:not(:disabled){border-color:var(--accent); color:var(--accent)}
+.tokbtn.sm{font-size:13px; padding:3px 8px}
+.tokbtn.right{border-color:var(--accent); background:var(--accent-wash); color:var(--accent)}
+.tokbtn.wrong{border-color:var(--signal); background:var(--signal-wash); color:var(--signal)}
+.tokbtn:disabled{cursor:default}
+
+/* ── 發音：音標表 ───────────────────────────────────────── */
+.ipagrid{display:grid; grid-template-columns:repeat(auto-fill,minmax(228px,1fr)); gap:12px}
+.ipacard{background:var(--card); border:1px solid var(--line); border-radius:var(--r-lg); padding:13px 14px}
+.ipacard b{font-size:19px; color:var(--accent)}
+.ipacard .zh{font-size:12.5px; color:var(--ink-soft); margin-top:4px}
+.ipacard .exwords{display:flex; flex-wrap:wrap; gap:6px; margin-top:9px}
+.ipacard .tip{font-size:11.5px; color:var(--ink-faint); margin-top:9px; line-height:1.55}
+
+/* 最小對比 */
+.pairgrid{display:grid; grid-template-columns:repeat(auto-fill,minmax(258px,1fr)); gap:12px; margin-top:14px}
+.paircard{
+  background:var(--card); border:1px solid var(--line); border-radius:var(--r-lg); padding:13px 14px;
+  display:grid; grid-template-columns:1fr auto 1fr; gap:8px; align-items:center;
+}
+.paircard .side{display:flex; flex-direction:column; align-items:center; gap:2px; text-align:center}
+.paircard .side b{font-family:var(--f-display); font-size:17px}
+.paircard .side .mono{font-size:10.5px; color:var(--ink-faint)}
+.paircard .vs{font-size:10.5px; color:var(--ink-faint)}
+.paircard .meta{grid-column:1 / -1; border-top:1px solid var(--line-soft); padding-top:8px; display:flex; flex-direction:column; gap:5px}
+.paircard .meta .tip{font-size:11.5px; color:var(--ink-faint); line-height:1.5}
+
+/* 連音規則 */
+.flowlist{display:flex; flex-direction:column; gap:0; margin-top:12px}
+.flowlist .frow{padding:10px 0; border-bottom:1px solid var(--line-soft)}
+.flowlist .frow:last-child{border-bottom:none}
+.flowlist .frow .en{font-size:14.5px}
+.flowlist .frow .say{font-size:12.5px; color:var(--accent); margin-top:2px}
+.flowlist .frow .zh{font-size:12px; color:var(--ink-faint); margin-top:2px}
+
+/* 重音節奏 */
+.stressgrid{display:grid; grid-template-columns:repeat(auto-fill,minmax(208px,1fr)); gap:12px}
+.stresscard{background:var(--card); border:1px solid var(--line); border-radius:var(--r-lg); padding:12px 14px}
+.stresscard b{font-family:var(--f-display); font-size:16px}
+.stresscard .ipa{font-size:11px; color:var(--ink-faint); margin-top:2px}
+.stresscard .pat{display:flex; align-items:center; gap:5px; margin-top:8px}
+.stresscard .pat span{color:var(--line)}
+.stresscard .pat .big{font-size:15px; color:var(--accent)}
+.stresscard .pat .small{font-size:9px; color:var(--ink-faint)}
+.stresscard .pat .mono{font-size:10px; margin-left:4px}
+.stresscard .zh{font-size:12.5px; color:var(--ink-soft); margin-top:6px}
+
+/* ── 考卷 ───────────────────────────────────────────────── */
+.timer{
+  font-size:19px; font-weight:600; font-variant-numeric:tabular-nums;
+  background:var(--card-2); border:1px solid var(--line); border-radius:var(--r);
+  padding:5px 11px; color:var(--ink);
+}
+.timer.low{background:var(--signal-wash); border-color:var(--signal); color:var(--signal)}
+.passage{
+  background:var(--paper); border:1px solid var(--line-soft); border-radius:var(--r-lg);
+  padding:14px 16px; margin:14px 0 4px; line-height:1.8; font-size:15px;
+}
+.passage p{margin:0 0 10px}
+.passage p:last-child{margin-bottom:0}
+.examq{padding:14px 0; border-bottom:1px solid var(--line-soft)}
+.examq:last-child{border-bottom:none; padding-bottom:0}
+.examq .q{font-size:15px; line-height:1.6}
+.examq .opts{margin-top:10px}
+.opt.picked{border-color:var(--accent); background:var(--accent-wash); color:var(--accent)}
+.rev{border-left:3px solid var(--line); padding:10px 0 10px 13px; margin-top:12px}
+.rev.ok{border-left-color:var(--accent)}
+.rev.bad{border-left-color:var(--signal)}
+.rev .q{font-size:14.5px; line-height:1.55}
+.rev .ans{font-size:11.5px; color:var(--ink-faint); margin-top:4px}
+.rev.bad .ans{color:var(--signal)}
+.rev .why2{font-size:12.5px; color:var(--ink-soft); margin-top:5px}
+
+/* ── 總覽頁的新模組卡 ───────────────────────────────────── */
+.modgrid{display:grid; grid-template-columns:repeat(auto-fill,minmax(212px,1fr)); gap:12px}
+.modcard{
+  text-align:left; background:var(--card); border:1px solid var(--line); border-radius:var(--r-lg);
+  padding:14px 15px; display:flex; flex-direction:column; gap:5px; cursor:pointer;
+  font:inherit; color:var(--ink); transition:border-color .14s, transform .14s;
+}
+.modcard:hover{border-color:var(--accent); transform:translateY(-2px)}
+.modcard .en{font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint)}
+.modcard b{font-family:var(--f-display); font-size:16px; font-weight:600}
+.modcard .d{font-size:12px; color:var(--ink-soft); line-height:1.5}
