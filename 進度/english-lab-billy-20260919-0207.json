@@ -1,0 +1,377 @@
+{
+ "app": "english-lab",
+ "fmt": 1,
+ "at": "2026-09-18T18:07:49.764Z",
+ "user": "billy",
+ "state": {
+  "level": "L2",
+  "view": "users",
+  "theme": "light",
+  "cefr": "all",
+  "coreOnly": false,
+  "onlyNew": false,
+  "q": "",
+  "voice": "Google US English",
+  "rate": 1,
+  "autoSpeak": false,
+  "xp": 1543,
+  "streakDays": 1,
+  "lastDay": "2026-09-18",
+  "bestStreak": 2,
+  "known": {
+   "L2:describe": 1,
+   "L2:although": 1,
+   "L2:consider": 1,
+   "L2:suggest": 1,
+   "L2:patient": 1,
+   "L2:therefore": 1,
+   "L2:experience": 1,
+   "L2:achieve": 1,
+   "L2:purpose": 1,
+   "L2:compare": 1,
+   "L2:avoid": 1,
+   "L2:encourage": 1,
+   "L2:admit": 1,
+   "L2:replace": 1,
+   "L2:improve": 1,
+   "L2:attitude": 1,
+   "L2:depend": 1,
+   "L2:budget": 1,
+   "L2:handle": 1,
+   "L2:traffic": 1,
+   "L2:familiar": 1,
+   "L2:complain": 1,
+   "L2:schedule": 1,
+   "L2:confident": 1,
+   "L2:reduce": 1
+  },
+  "seenWords": {
+   "L1:borrow": 1,
+   "L1:because": 1,
+   "L2:describe": 1,
+   "L3:inevitable": 1,
+   "L3:implication": 1,
+   "L1:between": 1,
+   "L2:although": 1,
+   "L2:consider": 1,
+   "L2:suggest": 1,
+   "L2:society": 1,
+   "L2:patient": 1,
+   "L2:therefore": 1,
+   "L2:experience": 1,
+   "L2:achieve": 1,
+   "L2:opportunity": 1,
+   "L2:purpose": 1,
+   "L2:compare": 1,
+   "L2:avoid": 1,
+   "L2:encourage": 1,
+   "L2:admit": 1,
+   "L2:replace": 1,
+   "L2:improve": 1,
+   "L2:attitude": 1,
+   "L2:depend": 1,
+   "L2:budget": 1,
+   "L2:handle": 1,
+   "L2:traffic": 1,
+   "L2:familiar": 1,
+   "L2:complain": 1,
+   "L2:schedule": 1,
+   "L2:confident": 1,
+   "L2:anxious": 1,
+   "L2:homeland": 1,
+   "L2:creep": 1,
+   "L2:tumor": 1,
+   "L2:robinson": 1,
+   "L2:mexico": 1,
+   "L2:reduce": 1,
+   "L2:approach": 1
+  },
+  "best": {
+   "match:L1": {
+    "score": 84,
+    "perfect": false
+   },
+   "packq:L2": {
+    "score": 90,
+    "perfect": false
+   },
+   "rush:L2": {
+    "score": 260,
+    "perfect": false
+   },
+   "pic:L1": {
+    "score": 100,
+    "perfect": true
+   },
+   "pic:L2": {
+    "score": 100,
+    "perfect": true
+   },
+   "minpair:L2": {
+    "score": 44,
+    "perfect": false
+   }
+  },
+  "skill": {
+   "grammar": {
+    "c": 119,
+    "t": 162
+   },
+   "vocab": {
+    "c": 66,
+    "t": 83
+   },
+   "listening": {
+    "c": 4,
+    "t": 10
+   },
+   "reading": {
+    "c": 0,
+    "t": 0
+   }
+  },
+  "playedGames": {
+   "quiz:L2": 1,
+   "match:L1": 1,
+   "root:L1": 1,
+   "dictate:L2": 1,
+   "packq:L2": 1,
+   "rush:L2": 1,
+   "match:L3": 1,
+   "pic:L1": 1,
+   "pic:L2": 1,
+   "match:L2": 1,
+   "minpair:L2": 1
+  },
+  "cardIndex": {
+   "L1": 1,
+   "L2": 28,
+   "L3": 0
+  },
+  "openLesson": null,
+  "topic": "all",
+  "srs": {
+   "L2:pending": {
+    "box": 1,
+    "due": "2026-08-30",
+    "c": 1,
+    "w": 0
+   },
+   "L2:attach": {
+    "box": 1,
+    "due": "2026-08-30",
+    "c": 1,
+    "w": 0
+   },
+   "L2:forward": {
+    "box": 1,
+    "due": "2026-08-30",
+    "c": 1,
+    "w": 0
+   },
+   "L2:recipient": {
+    "box": 1,
+    "due": "2026-08-30",
+    "c": 1,
+    "w": 0
+   },
+   "L2:attachment": {
+    "box": 1,
+    "due": "2026-08-30",
+    "c": 1,
+    "w": 0
+   },
+   "L2:deadline": {
+    "box": 1,
+    "due": "2026-08-30",
+    "c": 1,
+    "w": 0
+   },
+   "L2:acknowledge": {
+    "box": 0,
+    "due": "2026-08-29",
+    "c": 0,
+    "w": 1
+   },
+   "L2:clarify": {
+    "box": 1,
+    "due": "2026-08-30",
+    "c": 1,
+    "w": 0
+   },
+   "L2:confirm": {
+    "box": 1,
+    "due": "2026-08-30",
+    "c": 1,
+    "w": 0
+   },
+   "L2:escalate": {
+    "box": 1,
+    "due": "2026-08-30",
+    "c": 1,
+    "w": 0
+   },
+   "L1:man": {
+    "box": 1,
+    "due": "2026-09-19",
+    "c": 1,
+    "w": 0
+   },
+   "L1:world": {
+    "box": 1,
+    "due": "2026-09-19",
+    "c": 1,
+    "w": 0
+   },
+   "L1:lock": {
+    "box": 1,
+    "due": "2026-09-19",
+    "c": 1,
+    "w": 0
+   },
+   "L1:television": {
+    "box": 1,
+    "due": "2026-09-19",
+    "c": 1,
+    "w": 0
+   },
+   "L1:pay": {
+    "box": 1,
+    "due": "2026-09-19",
+    "c": 1,
+    "w": 0
+   },
+   "L1:drug": {
+    "box": 1,
+    "due": "2026-09-19",
+    "c": 1,
+    "w": 0
+   },
+   "L1:wood": {
+    "box": 1,
+    "due": "2026-09-19",
+    "c": 1,
+    "w": 0
+   },
+   "L1:win": {
+    "box": 1,
+    "due": "2026-09-19",
+    "c": 1,
+    "w": 0
+   },
+   "L1:station": {
+    "box": 1,
+    "due": "2026-09-19",
+    "c": 1,
+    "w": 0
+   },
+   "L1:coat": {
+    "box": 1,
+    "due": "2026-09-19",
+    "c": 1,
+    "w": 0
+   },
+   "L2:dice": {
+    "box": 1,
+    "due": "2026-09-19",
+    "c": 1,
+    "w": 0
+   },
+   "L2:document": {
+    "box": 1,
+    "due": "2026-09-19",
+    "c": 1,
+    "w": 0
+   },
+   "L2:scooter": {
+    "box": 1,
+    "due": "2026-09-19",
+    "c": 1,
+    "w": 0
+   },
+   "L2:trademark": {
+    "box": 1,
+    "due": "2026-09-19",
+    "c": 1,
+    "w": 0
+   },
+   "L2:terrified": {
+    "box": 1,
+    "due": "2026-09-19",
+    "c": 1,
+    "w": 0
+   },
+   "L2:tornado": {
+    "box": 1,
+    "due": "2026-09-19",
+    "c": 1,
+    "w": 0
+   },
+   "L2:copyright": {
+    "box": 1,
+    "due": "2026-09-19",
+    "c": 1,
+    "w": 0
+   },
+   "L2:bomb": {
+    "box": 1,
+    "due": "2026-09-19",
+    "c": 1,
+    "w": 0
+   },
+   "L2:foot": {
+    "box": 1,
+    "due": "2026-09-19",
+    "c": 1,
+    "w": 0
+   },
+   "L2:currency": {
+    "box": 1,
+    "due": "2026-09-19",
+    "c": 1,
+    "w": 0
+   }
+  },
+  "wrongs": {
+   "L2:acknowledge": {
+    "n": 1,
+    "last": "2026-08-29",
+    "tag": "主題速測"
+   }
+  },
+  "read": {},
+  "feed": {},
+  "v": 2,
+  "ph": {
+   "tab": "verb",
+   "lv": "all",
+   "q": ""
+  },
+  "exam": {},
+  "dlg": {},
+  "wtab": "skel",
+  "ptab": "ipa",
+  "rtab": "root",
+  "ptag": "all",
+  "newsSrc": [
+   "cnn-top"
+  ],
+  "newsPer": 2,
+  "newsAuto": 1,
+  "newsRead": {
+   "https://www.bbc.co.uk/news/articles/cx2z415w2gpo": "2026-08-29"
+  },
+  "poolOnly": false,
+  "tband": "0",
+  "tpage": 0,
+  "toeicOnly": true,
+  "tnew": false,
+  "tq": "",
+  "newsDay": "2026-08-29",
+  "picOnly": false,
+  "webpic": false,
+  "dtag": "all",
+  "dopen": null,
+  "speakLang": "en-US"
+ }
+}

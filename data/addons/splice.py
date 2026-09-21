@@ -73,7 +73,10 @@ css15   = rd(os.path.join(HERE, "lab-discuss.css"))
 speak   = rd(os.path.join(HERE, "lab-speak.js"))
 css17   = rd(os.path.join(HERE, "lab-speak.css"))
 users   = rd(os.path.join(HERE, "lab-users.js"))
+portable = rd(os.path.join(HERE, "lab-portable.js"))
 css18   = rd(os.path.join(HERE, "lab-users.css"))
+keys    = rd(os.path.join(HERE, "lab-keys.js"))
+css20   = rd(os.path.join(HERE, "lab-keys.css"))
 
 # ── 3. v3 的資料層 ────────────────────────────────────────
 phrases = {
@@ -156,7 +159,7 @@ assert src.count("</style>") == 1
 src = src.replace("</style>", "\n" + css + "\n" + css3 + "\n" + css4
                   + "\n" + css5 + "\n" + css6 + "\n" + css8 + "\n" + css9
                   + "\n" + css10 + "\n" + css12 + "\n" + css15 + "\n" + css17
-                  + "\n" + css18 + "\n</style>")
+                  + "\n" + css18 + "\n" + css20 + "\n</style>")
 
 # ── 6. 導覽列 ─────────────────────────────────────────────
 def navbtn(view, label, path):
@@ -441,14 +444,22 @@ block = ("/* ══════════════════════�
          + "/* ════════════════════════════════════════════════════════\n"
            "   以下為附加模組 v18（本機多使用者：一人一份學習紀錄）\n"
            "   ════════════════════════════════════════════════════════ */\n"
-         + users + "\n\n")
+         + users + "\n\n"
+         + "/* ════════════════════════════════════════════════════════\n"
+           "   以下為附加模組 v19（隨身進度檔：資料夾搬到哪，進度就跟到哪）\n"
+           "   ════════════════════════════════════════════════════════ */\n"
+         + portable + "\n\n"
+         + "/* ════════════════════════════════════════════════════════\n"
+           "   以下為附加模組 v20（單字卡的鍵盤操作：每一顆鈕都有一個鍵）\n"
+           "   ════════════════════════════════════════════════════════ */\n"
+         + keys + "\n\n")
 src = src.replace(marker, block + marker)
 
 assert src.count("\nload();\n") == 1
 assert src.count("\nmigrate();\n") == 0
 # uBoot() 要在 load() 之前：它決定 KEY 指到哪一個使用者。
 # uReady() 要在所有 migrate 之後：它畫側邊欄的「目前是誰」，必要時蓋上選人畫面。
-src = src.replace("\nload();\n", "\nuBoot();\nload();\nmigrate();\nmigrate3();\nmigrate5();\nmigrate6();\nmigrate7();\nmigrate9();\nmigrate10();\nmigrate12();\nmigrate15();\nmigrate17();\nuReady();\n")
+src = src.replace("\nload();\n", "\nuBoot();\nload();\nmigrate();\nmigrate3();\nmigrate5();\nmigrate6();\nmigrate7();\nmigrate9();\nmigrate10();\nmigrate12();\nmigrate15();\nmigrate17();\nmigrate19();\nmigrate20();\nuReady();\n")
 
 with io.open(DST, "w", encoding="utf-8", newline="\n") as f:
     f.write(src)

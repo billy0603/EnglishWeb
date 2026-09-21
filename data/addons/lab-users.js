@@ -174,6 +174,8 @@ function uMigrateAll(){
   if(typeof migrate12 === "function") migrate12();
   if(typeof migrate15 === "function") migrate15();
   if(typeof migrate17 === "function") migrate17();
+  if(typeof migrate19 === "function") migrate19();
+  if(typeof migrate20 === "function") migrate20();
 }
 
 /* ── 進到某個人 ─────────────────────────────────────────── */

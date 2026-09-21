@@ -1,7 +1,13 @@
-/* ── v12：線上圖片（預設關閉） ───────────────────────────── */
+/* ── v12：線上圖片 ───────────────────────────────────────── */
+
+/* 單字卡本來寫死 290px 高，而 .face 是 flex column —— 圖片直接塞進去
+   會被壓成六十幾 px，底下那條出處與按鈕整條被裁掉。所以有圖的時候
+   整張卡加高（兩面都要，翻面才對得起來），圖本身 flex:none 不准被壓。 */
+.flip.webpicon, .flip.webpicon .flipin{min-height:434px}
 
 /* 圖片放在音標下面、翻面提示上面。高度固定，換卡時卡片不會忽高忽低。 */
 .webpic{
+  flex:none;
   margin:12px 0 4px; width:100%; max-width:260px;
   border-radius:var(--r); overflow:hidden;
   border:1px solid var(--line-soft); background:var(--card-2);
@@ -16,14 +22,33 @@
   color:var(--ink-faint); line-height:1.4;
 }
 .webpicbar a{color:var(--ink-soft); text-decoration:underline}
+/* 「換一張」與「✕」共用一顆鈕的樣式：換一張要放得下三個字，
+   所以寬度改成由內容決定，不再寫死 18px。 */
 .webpicx{
   flex:none; border:1px solid var(--line); background:transparent; color:var(--ink-faint);
-  border-radius:5px; width:18px; height:18px; line-height:1; cursor:pointer;
-  font-size:10px; padding:0;
+  border-radius:5px; min-width:18px; height:18px; line-height:1; cursor:pointer;
+  font-size:10px; padding:0 5px; font-family:inherit;
 }
 .webpicx:hover{border-color:var(--signal); color:var(--signal)}
 .webpicwait{
   height:150px; display:grid; place-items:center;
   font-family:var(--f-mono); font-size:11px; color:var(--ink-faint);
 }
-@media (max-width:560px){ .webpic img, .webpicwait{height:120px} }
+@media (max-width:560px){
+  .webpic img, .webpicwait{height:120px}
+  .flip.webpicon, .flip.webpicon .flipin{min-height:404px}
+}
+
+/* ── 清單縮圖 ─────────────────────────────────────────────
+   和 emoji 圖示（.wpic）占一樣的位置與寬度，所以同一份清單裡
+   有 emoji 的字和有照片的字對得整整齊齊，每列高度也不會跳。
+   占位元素先不畫框線，圖真的載進來（.on）才顯示 —— 沒有圖的字
+   不該留下一排空格子。 */
+.wthumb{
+  display:inline-block; flex:none; width:1.15em; height:1.15em;
+  border-radius:3px; overflow:hidden; vertical-align:-.18em;
+}
+.wthumb.on{background:var(--card-2); box-shadow:0 0 0 1px var(--line-soft)}
+.wthumb img{display:block; width:100%; height:100%; object-fit:cover}
+/* 多益與單字包的列比單字清單寬鬆，縮圖可以大一點才看得出是什麼 */
+.prow .wthumb{width:34px; height:34px; border-radius:5px; vertical-align:-10px; margin-right:2px}

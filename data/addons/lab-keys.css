@@ -1,0 +1,33 @@
+/* ── v20：單字卡的鍵盤操作 ───────────────────────────────── */
+
+/* 鍵帽。提示行與鈕上的標記共用同一個長相，看到的是同一件事。 */
+kbd{
+  display:inline-block; min-width:1.35em; text-align:center;
+  padding:1px 5px; margin-right:4px;
+  border:1px solid var(--line); border-bottom-width:2px; border-radius:5px;
+  background:var(--card-2); color:var(--ink-soft);
+  font-family:var(--f-mono); font-size:10.5px; line-height:1.6;
+}
+
+/* 鈕上的鍵：用 ::after 畫，setCard() 改 textContent 也洗不掉它 */
+.haskey::after{
+  content:attr(data-key);
+  display:inline-block; min-width:1.2em; text-align:center;
+  padding:0 4px; border:1px solid currentColor; border-radius:4px;
+  font-family:var(--f-mono); font-size:9.5px; line-height:1.5;
+  opacity:.5;
+}
+.haskey:hover::after{opacity:.85}
+
+.kbdhint{
+  margin:10px 0 0; font-size:12px; line-height:2;
+  color:var(--ink-faint); cursor:pointer; user-select:none;
+}
+.kbdhint:hover{color:var(--ink-soft)}
+.kbdhint:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:6px}
+
+/* 手機上沒有鍵盤，這行只是噪音 */
+@media (hover:none) and (pointer:coarse){
+  .kbdhint{display:none}
+  .haskey::after{display:none}
+}

@@ -3,7 +3,8 @@
                    看圖記憶湊得出四個不撞圖的選項
      v11 情境會話：新增 36 場的結構、id 不重複、生字與句型
                    真的出現在對話裡（不然那張卡是憑空冒出來的）
-     v12 線上圖片：預設關閉、快取和進度分開存、接點還在
+     v12 線上圖片：三段式抓圖的接點都在、評分擋得掉已知的壞圖、
+                   清單縮圖不會自己連外、快取和進度分開存
 
    讀的是 addons 與基底檔，不依賴建置產物。 */
 const fs = require("fs");
@@ -200,26 +201,162 @@ if(sp.indexOf("dialogues-work.json") < 0) fail("splice.py 沒有載入 v11 的�
 
 /* ══ v12：線上圖片 ═════════════════════════════════════ */
 const wp = fs.readFileSync(path.join(HERE, "lab-webpic.js"), "utf8");
-[["批次抓取", "async function wpRun("], ["卡片繪製", "function wpPaint("],
- ["預取鄰近字", "function wpNeighbors("], ["出處連結", "function wpCredit("],
- ["失敗冷卻", "wpCooldown"], ["消歧義過濾", "disambiguation"],
- ["migrate12", "function migrate12("]].forEach(([n, k]) => {
+[["A 段：維基百科批次", "async function wpStageA("],
+ ["B/C 段：Wikidata 閘門與 Commons 搜尋", "async function wpStageBC("],
+ ["排程", "async function wpRun("], ["候選評分", "function wpScore("],
+ ["上位詞關鍵字", "function wpCtx("], ["類別閘門", "function wpCatOk("],
+ ["卡片繪製", "function wpPaint("], ["換下一張候選", "function wpSkip("],
+ ["清單縮圖", "function wpThumbs("], ["預取鄰近字", "function wpNeighbors("],
+ ["出處連結", "function wpCredit("], ["失敗冷卻", "wpCooldown"],
+ ["消歧義過濾", "disambiguation"], ["migrate12", "function migrate12("]].forEach(([n, k]) => {
   if(wp.indexOf(k) < 0) fail("lab-webpic.js 少了「" + n + "」");
 });
-/* 預設一定要是關閉的：這是唯一會連外的單字功能 */
-if(!/S\.webpic === undefined\) S\.webpic = false/.test(wp))
-  fail("lab-webpic.js 沒有把 S.webpic 預設成 false");
-/* 每一條連外的路都要被開關擋住 */
+/* v12.1：預設改成開啟，所以「講一次這會連外」變成硬性要求 ——
+   預設值與那句說明是一組的，少了任何一半都不該過。 */
+if(!/S\.webpic === undefined\) S\.webpic = true/.test(wp))
+  fail("lab-webpic.js 沒有把 S.webpic 預設成 true");
+if(wp.indexOf("S.webpicSeen") < 0)
+  fail("改預設值卻沒有一次性旗標：舊使用者存著的 false 不會被翻過來");
+if(wp.indexOf("function wpNotice(") < 0 || wp.indexOf("維基媒體會知道你查了哪個字") < 0)
+  fail("預設開啟卻沒有第一次的連外說明");
+/* 每一條連外的路都要被開關擋住。三段抓取共用同一個 wpJson，
+   所以整個檔案裡還是只該有一個 fetch。 */
 const fetchLines = wp.split("\n").filter(l => l.indexOf("fetch(") >= 0);
 if(fetchLines.length !== 1) fail("lab-webpic.js 裡有 " + fetchLines.length + " 個 fetch，應該只有一個");
 if(wp.indexOf("if(wpBusy || !S.webpic") < 0) fail("wpRun 沒有檢查 S.webpic 就可能連外");
 if(!/function wpQueue[^]{0,60}if\(!S\.webpic\) return;/.test(wp))
   fail("wpQueue 沒有檢查 S.webpic");
+if(!/function wpThumbs[^]{0,80}if\(!S\.webpic/.test(wp))
+  fail("wpThumbs 沒有檢查 S.webpic");
+/* 清單一頁 120 列，要是縮圖也會觸發抓取，捲一下就是上百次請求。
+   清單只准用「已經查到的」結果。 */
+const thumbFn = wp.slice(wp.indexOf("function wpThumbs("), wp.indexOf("function wpWatchLists("));
+if(thumbFn.indexOf("wpQueue") >= 0) fail("wpThumbs 會觸發抓取：清單只該用查過的結果");
+if(thumbFn.indexOf("if(!wpCur(word)) return;") < 0) fail("wpThumbs 沒有擋掉還沒查到圖的字");
+if(wp.indexOf("IntersectionObserver") < 0) fail("清單縮圖沒有做捲到才載入");
 /* 圖片快取要和進度分開存，否則備份檔會被塞爆 */
-if(wp.indexOf('const WPKEY = "eng-lab-pic-v1"') < 0) fail("圖片快取沒有用自己的 localStorage 鍵");
+if(wp.indexOf('const WPKEY  = "eng-lab-pic-v2"') < 0) fail("圖片快取沒有用自己的 localStorage 鍵");
 if(wp.indexOf("S.pics") >= 0 || wp.indexOf("S.wpic") >= 0) fail("圖片快取不該存進 S（會進備份檔）");
 /* 有 emoji 的字不該連外 */
-if(wp.indexOf("!picOf(w)") < 0) fail("wpEligible 沒有排除已經有 emoji 的字");
+if(!/wpEligible = w => \{[^]{0,80}picOf\(w\)/.test(wp)) fail("wpEligible 沒有排除已經有 emoji 的字");
+/* 非名詞一律不找圖：honest 會配到一枚叫 Honest John 的飛彈、
+   negotiate 配到一款叫 Negotiate 的字體，而且分數都很高，評分分不出來。 */
+if(wp.indexOf("const wpNounish = pos =>") < 0) fail("沒有 wpNounish：非名詞的閑門不見了");
+if(!/wpEligible = w => \{[^]{0,240}wpNounish\(/.test(wp))
+  fail("wpEligible 沒有用 wpNounish 擋掉非名詞");
+const wpNounish = new Function(
+  wp.slice(wp.indexOf("const wpNounish = pos =>"), wp.indexOf("const wpEligible = w =>"))
+  + "; return wpNounish;")();
+[["n.", 1], ["v. / n.", 1], ["n. / v.", 1], ["", 1], [undefined, 1],
+ ["adj.", 0], ["v.", 0], ["adv.", 0], ["prep.", 0], ["conj.", 0]].forEach(([pos, want]) => {
+  if(!!wpNounish(pos) !== !!want)
+    fail("詞性閑門：「" + pos + "」應該" + (want ? "過" : "擋"));
+});
+
+/* ── 評分是這個模組唯一的判斷力，所以拿實際踩過的例子當回歸測試：
+      把 WPJUNK / wpForms / wpScore 這一段切出來直接跑。 */
+const wpScore = new Function(
+  wp.slice(wp.indexOf("const WPJUNK = new Set("), wp.indexOf("const wpMime = t =>"))
+  + "; return wpScore;")();
+const WMIN = 20;
+/* [檔名, 字, 期望, 為什麼] —— 期望 1 = 該收，0 = 該擋 */
+[["File:Stapler.jpg",                  "stapler",  1, "檔名就是那個字，最理想的情況"],
+ ["File:McGill Stapler.jpg",           "stapler",  1, "前面掛一個品牌還是收"],
+ ["File:Lautrec in bed 1893.jpg",      "blanket",  0, "羅特列克那張油畫（v12 第一版的首圖）"],
+ ["File:Blanket, Texas.jpg",           "blanket",  0, "德州一個叫 Blanket 的小鎮"],
+ ["File:Commons-logo.svg",             "blanket",  0, "維基自己的介面圖示"],
+ ["File:Question book-new.svg",        "invoice",  0, "維基的模板圖示"],
+ ["File:Pressure cooker.jpg",          "cooker",   1, "加一個修飾語的具體物件"],
+ ["File:Hostel Dormitory.jpg",         "hostel",   1, ""],
+ ["File:ReceiptSwiss.jpg",             "receipt",  1, "檔名連在一起也要認得出來"],
+ ["File:Ladder (2259246071).jpg",      "ladder",   1, "Commons 的流水號不該扣到不及格"],
+ ["File:US-BEP-Receipt for currency (23 July 1915).jpg", "receipt", 0, "年份＋館藏編號＝老文件"],
+ ["File:WW2-Holocaust-Europe.png",     "steel",    0, "完全沒提到那個字"],
+ ["File:Monet dejeunersurlherbe.jpg",  "blanket",  0, "莫內那張畫"],
+ ["File:Rap allstars (2).jpg",         "rap",      1, ""],
+ ["File:Signature Paul von Hindenburg.jpg", "signature", 1, "人名在前，但那確實是一個簽名"]
+].forEach(([f, w, want, why]) => {
+  const mime = /\.jpe?g$/i.test(f) ? "image/jpeg"
+    : /\.png$/i.test(f) ? "image/png" : /\.svg$/i.test(f) ? "image/svg+xml" : "";
+  const got = wpScore(f, w, [], mime, 0);
+  if(want ? got < WMIN : got >= WMIN)
+    fail("評分：" + f.replace(/^File:/, "") + " 對 " + w + " 得 " + got
+      + "，應該" + (want ? "收（≥" + WMIN + "）" : "擋（<" + WMIN + "）")
+      + (why ? " —— " + why : ""));
+});
+/* 類別閘門：Blankets 對得回 blanket；Honesty 那一區是一種植物，不能過 */
+const wpCatOk = new Function(
+  wp.slice(wp.indexOf("const wpForms = w =>"), wp.indexOf("/* 單字庫的英文釋義"))
+  + wp.slice(wp.indexOf("function wpCatOk("), wp.indexOf("async function wpStageBC("))
+  + "; return wpCatOk;")();
+[["Blankets", "blanket", 1], ["Staplers", "stapler", 1], ["Invoices", "invoice", 1],
+ ["Drawers (furniture)", "drawer", 1], ["The Holocaust", "holocaust", 1],
+ ["Honesty", "honest", 0], ["Buildings in Brisbane, Queensland", "building", 0],
+ ["Films directed by Steven Spielberg", "film", 0]].forEach(([c, w, want]) => {
+  if(!!wpCatOk(c, w) !== !!want)
+    fail("類別閘門：「" + c + "」對 " + w + " 應該" + (want ? "過" : "擋"));
+});
+
+/* ── 「畫得出來嗎」的閘門：抽象名詞照樣會抓回分數很高但沒用的圖，
+      所以這一關擋的是概念，不是檔名。實測踩過的字全部列進來當回歸測試。 */
+var REALD = {
+  blanket:"n. bedding that keeps a person warm in bed",
+  stapler:"n. a machine that inserts staples into sheets of paper in order to fasten them",
+  drawer:"n. a boxlike container in a piece of furniture; made so as to slide in and out",
+  bedroom:"n. a room used primarily for sleeping",
+  ladder:"n. steps consisting of two parallel members connected by rungs; for climbing up",
+  invoice:"v. send an bill to",
+  paycheck:"n. a check issued in payment of wages or salary",
+  pine:"n. a coniferous tree",
+  start:"n. the beginning of anything",
+  name:"n. a language unit by which a person or thing is known",
+  plan:"n. a series of steps to be carried out or goals to be accomplished",
+  son:"n. a male human offspring",
+  news:"n. information about recent and important events",
+  future:"n. the time yet to come",
+  message:"n. a communication (usually brief) that is written or spoken or signaled",
+  habit:"n. an established custom",
+  homework:"n. preparatory school work done outside school (especially at home)",
+  efficiency:"n. the ratio of the output to the input of any system",
+  awareness:"n. having knowledge of",
+  nothing:""
+};
+/* 這幾個字的英文釋義照單字庫原文抄下來 —— 閘門判的就是這一段文字 */
+const wpReal = new Function("REALD",
+  wp.slice(wp.indexOf("const WPREAL = new Set("), wp.indexOf("/* 有 emoji 就不必連外"))
+    .replace("const e = wpEntry(word);", "const e = {d:(REALD[word] || \"\")};")
+  + "; return wpReal;")(REALD);
+[["blanket", 1], ["stapler", 1], ["drawer", 1], ["bedroom", 1], ["ladder", 1],
+ ["invoice", 1], ["paycheck", 1], ["pine", 1],
+ ["rope", 1], ["street", 1],                    /* 字本身就是實體類別 */
+ ["start", 0], ["name", 0], ["plan", 0], ["son", 0], ["news", 0], ["future", 0],
+ ["message", 0], ["habit", 0], ["homework", 0], ["efficiency", 0], ["awareness", 0],
+ ["nothing", 0]].forEach(([w, want]) => {
+  if(!!wpReal(w) !== !!want)
+    fail("畫得出來嗎：" + w + " 應該" + (want ? "過" : "擋"));
+});
+
+/* 閘門在真實單字庫上放行多少 —— 這個數字就是線上圖片的天花板 */
+const realIdx = {};
+for(const l of ["L1", "L2", "L3"]) for(const it of VOCAB[l]) if(!realIdx[it.w]) realIdx[it.w] = it;
+const wpRealLive = new Function("realIdx",
+  wp.slice(wp.indexOf("const WPREAL = new Set("), wp.indexOf("/* 有 emoji 就不必連外"))
+    .replace("const e = wpEntry(word);", "const e = realIdx[word];")
+  + "; return wpReal;")(realIdx);
+{
+  const lent = WP.derived || {};
+  let noun = 0, pass = 0, gap = 0;
+  for(const w in realIdx){
+    const e = realIdx[w];
+    if(!/\bn\./.test(e.pos || "")) continue;
+    noun++;
+    if(!wpRealLive(w)) continue;
+    pass++;
+    if(!pics[w] && !pics[lent[w]]) gap++;     /* 沒有 emoji，正是線上圖片要補的洞 */
+  }
+  console.log("\n線上圖片閘門: 名詞 " + noun + " 個，判定畫得出來 " + pass
+    + "（" + Math.round(pass / noun * 100) + "%）· 其中沒有 emoji 的 " + gap + " 個是要去網路上找的");
+}
 
 const spw = sp.indexOf("lab-webpic.js") >= 0 && sp.indexOf("migrate12();") >= 0;
 if(!spw) fail("splice.py 沒有接上 lab-webpic");
@@ -231,7 +368,7 @@ if(fs.existsSync(out)){
   ["const WORDPICS = ", "function playPic(", 'id="picOnly"', "migrate10();",
    "Checking In with Overweight Baggage", "Going Through Immigration",
    "function picBlock(", "圖示借自同源字",
-   "function wpRun(", "migrate12();", "eng-lab-pic-v1"].forEach(k => {
+   "async function wpStageA(", "migrate12();", "eng-lab-pic-v2"].forEach(k => {
     if(html.indexOf(k) < 0) fail("english-lab.html 裡找不到 " + k + "（重跑 splice.py）");
   });
 } else {

@@ -837,10 +837,16 @@ code{font-family:var(--f-mono); font-size:.9em; background:var(--card-2); paddin
 }
 .cardpicfrom b{color:var(--ink-soft); font-weight:500}
 
-/* ── v12：線上圖片（預設關閉） ───────────────────────────── */
+/* ── v12：線上圖片 ───────────────────────────────────────── */
+
+/* 單字卡本來寫死 290px 高，而 .face 是 flex column —— 圖片直接塞進去
+   會被壓成六十幾 px，底下那條出處與按鈕整條被裁掉。所以有圖的時候
+   整張卡加高（兩面都要，翻面才對得起來），圖本身 flex:none 不准被壓。 */
+.flip.webpicon, .flip.webpicon .flipin{min-height:434px}
 
 /* 圖片放在音標下面、翻面提示上面。高度固定，換卡時卡片不會忽高忽低。 */
 .webpic{
+  flex:none;
   margin:12px 0 4px; width:100%; max-width:260px;
   border-radius:var(--r); overflow:hidden;
   border:1px solid var(--line-soft); background:var(--card-2);
@@ -855,17 +861,36 @@ code{font-family:var(--f-mono); font-size:.9em; background:var(--card-2); paddin
   color:var(--ink-faint); line-height:1.4;
 }
 .webpicbar a{color:var(--ink-soft); text-decoration:underline}
+/* 「換一張」與「✕」共用一顆鈕的樣式：換一張要放得下三個字，
+   所以寬度改成由內容決定，不再寫死 18px。 */
 .webpicx{
   flex:none; border:1px solid var(--line); background:transparent; color:var(--ink-faint);
-  border-radius:5px; width:18px; height:18px; line-height:1; cursor:pointer;
-  font-size:10px; padding:0;
+  border-radius:5px; min-width:18px; height:18px; line-height:1; cursor:pointer;
+  font-size:10px; padding:0 5px; font-family:inherit;
 }
 .webpicx:hover{border-color:var(--signal); color:var(--signal)}
 .webpicwait{
   height:150px; display:grid; place-items:center;
   font-family:var(--f-mono); font-size:11px; color:var(--ink-faint);
 }
-@media (max-width:560px){ .webpic img, .webpicwait{height:120px} }
+@media (max-width:560px){
+  .webpic img, .webpicwait{height:120px}
+  .flip.webpicon, .flip.webpicon .flipin{min-height:404px}
+}
+
+/* ── 清單縮圖 ─────────────────────────────────────────────
+   和 emoji 圖示（.wpic）占一樣的位置與寬度，所以同一份清單裡
+   有 emoji 的字和有照片的字對得整整齊齊，每列高度也不會跳。
+   占位元素先不畫框線，圖真的載進來（.on）才顯示 —— 沒有圖的字
+   不該留下一排空格子。 */
+.wthumb{
+  display:inline-block; flex:none; width:1.15em; height:1.15em;
+  border-radius:3px; overflow:hidden; vertical-align:-.18em;
+}
+.wthumb.on{background:var(--card-2); box-shadow:0 0 0 1px var(--line-soft)}
+.wthumb img{display:block; width:100%; height:100%; object-fit:cover}
+/* 多益與單字包的列比單字清單寬鬆，縮圖可以大一點才看得出是什麼 */
+.prow .wthumb{width:34px; height:34px; border-radius:5px; vertical-align:-10px; margin-right:2px}
 
 /* ── v15：討論題目 ───────────────────────────────────────── */
 
@@ -1006,6 +1031,40 @@ html:not([data-theme="light"]) .uav{background:hsl(var(--uh,160) 30% 26%); color
 @media (max-width:760px){
   .ubar{grid-template-columns:70px minmax(0,1fr) 66px}
   .ugrid{grid-template-columns:minmax(0,1fr)}
+}
+
+/* ── v20：單字卡的鍵盤操作 ───────────────────────────────── */
+
+/* 鍵帽。提示行與鈕上的標記共用同一個長相，看到的是同一件事。 */
+kbd{
+  display:inline-block; min-width:1.35em; text-align:center;
+  padding:1px 5px; margin-right:4px;
+  border:1px solid var(--line); border-bottom-width:2px; border-radius:5px;
+  background:var(--card-2); color:var(--ink-soft);
+  font-family:var(--f-mono); font-size:10.5px; line-height:1.6;
+}
+
+/* 鈕上的鍵：用 ::after 畫，setCard() 改 textContent 也洗不掉它 */
+.haskey::after{
+  content:attr(data-key);
+  display:inline-block; min-width:1.2em; text-align:center;
+  padding:0 4px; border:1px solid currentColor; border-radius:4px;
+  font-family:var(--f-mono); font-size:9.5px; line-height:1.5;
+  opacity:.5;
+}
+.haskey:hover::after{opacity:.85}
+
+.kbdhint{
+  margin:10px 0 0; font-size:12px; line-height:2;
+  color:var(--ink-faint); cursor:pointer; user-select:none;
+}
+.kbdhint:hover{color:var(--ink-soft)}
+.kbdhint:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:6px}
+
+/* 手機上沒有鍵盤，這行只是噪音 */
+@media (hover:none) and (pointer:coarse){
+  .kbdhint{display:none}
+  .haskey::after{display:none}
 }
 
 </style>
@@ -33216,108 +33275,328 @@ GAMEFN.pic = playPic;
    以下為附加模組 v12（線上圖片模式，預設關閉）
    ════════════════════════════════════════════════════════ */
 /* ══════════════════════════════════════════════════════════
-   附加模組 v12：線上圖片模式（預設關閉）
+   附加模組 v12：線上圖片（找「最相關」的那一張）
 
    內建的 emoji 只蓋得到 1,473 個字，因為可用的 emoji 一共只有
    1,397 個。要再往上只剩兩條路：打包真實圖片（單檔會從 6.8 MB
    變成幾十 MB，離線隨身版就毀了），或是連外抓。
 
-   這裡做的是後者，而且**預設關閉**，跟「每日新聞」同一種取捨：
-   打開就代表維基媒體會知道你查了哪個字、從哪個 IP 查。
-   進度頁最下面有開關，不按就完全不會連外。
+   這裡做的是後者。v12 第一版直接拿「英文維基那篇文章的首圖」，
+   毛病很明顯：blanket 拿到的是羅特列克的油畫、stapler 拿到的是
+   一張叫 2017 Zszywacz biurowy 的圖（那張其實是對的，但無從判斷），
+   而 program / corner / text 這種常用字的維基頁是消歧義頁，
+   一律空白 —— 取樣五十個多益名詞，首圖這條路只成立十一個。
 
-   抓的是英文維基的 pageimages（每篇文章的首圖）：
-     - 一次可以問 50 個字，所以翻卡片時是整批預取，不是一張一張連
-     - 消歧義頁（bank、crane、stamp）由 pageprops.disambiguation 認出來，跳過
-     - 查過的結果存在 eng-lab-pic-v1，包含「查過但沒有圖」，同一個字只問一次
-     - 存的是網址不是圖檔本身，所以佔用很小；圖片本身走瀏覽器快取
+   所以改成三段式，每一段都比上一段貴，只有前一段交不出東西才往下走：
 
-   只在**單字卡正面**顯示，而且只給沒有 emoji 的字。清單不放圖：
-   一頁 120 列就是 120 次圖片下載，那是幾 MB。
-   看圖記憶也不用線上圖片 —— 那一關要能離線玩。
+     A. 維基百科批次（一次 25 個字）
+        不只拿首圖，拿**整篇文章用到的每一張圖**，再逐一評分。
+        Stapler 那篇有 McGill Stapler.jpg、Black Stapler 2024.jpg，
+        評分後選出來的比首圖可靠得多。
+     B. Wikidata 批次（一次 50 個 qid）
+        取 P373 —— 那個概念在 Commons 的分類名。blanket→Blankets、
+        invoice→Invoices、forklift→Forklifts。這一步是**閘門**：
+        類別名必須對得回這個字，對不回就代表這個概念在 Commons 上
+        沒有自己的一區，也就不必再往下搜。
+     C. Commons 類別內搜尋（一個字一次請求，只在你正在看那張卡片時）
+        gsrsearch=incategory:"Blankets" blanket，搜出來再評分。
+        這一段把 blanket、invoice、paycheck、curtain 這些補回來。
+
+   評分（wcScore）是整個模組的核心，判準就一句話：
+   **檔名看得出這張圖在拍這個字嗎**。檔名沒提到這個字扣 30 分，
+   提到而且在開頭加 50；「Blanket, Texas」這種地名格式扣 26；
+   年份扣 18（老文件與畫作）；logo / map / portrait / painting 這類
+   字扣 15；多餘的專有名詞每個扣 10（Treasury Casino Brisbane 的
+   Casino 與 Brisbane 就是從這裡扣的）。
+
+   評分終究會有選錯的時候，所以卡片上留了兩顆鈕：
+   **「換一張」**走到下一個候選（每個字留三張），**✕** 永久隱藏。
+   這比「一張定生死」誠實 —— 排序是機器排的，最後一關給人。
+
+   連外的代價沒有變，所以開關還在進度頁最下面；不同的是
+   **v12.1 起預設開啟**，第一次會跳一次說明告訴你可以關掉。
    ══════════════════════════════════════════════════════════ */
 
-const WPKEY = "eng-lab-pic-v1";
-const WPAPI = "https://en.wikipedia.org/w/api.php";
+const WPKEY  = "eng-lab-pic-v2";
+const WPAPI  = "https://en.wikipedia.org/w/api.php";
+const WDAPI  = "https://www.wikidata.org/w/api.php";
+const WCAPI  = "https://commons.wikimedia.org/w/api.php";
 /* 維基媒體要求帶一個說得出來歷的 User-Agent。瀏覽器不讓改 User-Agent，
    但他們接受 Api-User-Agent 這個自訂標頭。 */
-const WPUA = "english-lab/1.0 (personal offline vocabulary trainer)";
-const WPMAX = 50;          // 一次問幾個字（MediaWiki 的上限就是 50）
+const WPUA   = "english-lab/2.0 (personal offline vocabulary trainer)";
+const WPMAX  = 25;    // A 段一次問幾個字（prop=images 一次只回 500 張，25 個字才不會被截斷）
+const WPQMAX = 50;    // B 段一次問幾個 qid（wbgetentities 的上限）
+const WPMIN  = 20;    // 候選圖的分數門檻，低於這個就當作沒有圖
+const WPTOP  = 3;     // 每個字留幾張備選（卡片上可以「換一張」）
+const WPWAIT = 1500;  // C 段兩次請求之間至少隔多久（Commons 的搜尋 API 限流很緊）
 
-/* word -> 網址字串 ／ 0 查過沒有圖 ／ -1 使用者說這張不對 */
+/* ══ 快取 ═════════════════════════════════════════════════
+   word ->  {c:[網址…], i:目前第幾張}   有圖
+            {q:"Q5852", cat:"Blankets"}  A 段沒交出東西，記下往下走要用的線索
+            0                            三段都試過了，沒有合適的圖
+            -1                           使用者說這張不對
+   存的是網址不是圖檔，圖檔本身走瀏覽器快取。 */
 let WPIC = {};
 function wpLoad(){
   try{ WPIC = JSON.parse(localStorage.getItem(WPKEY) || "{}"); }catch(e){ WPIC = {}; }
 }
+/* 候選網址不短，存滿一千個字大約半 MB。寫不進去的時候不是直接放棄，
+   而是先砍備選（每個字只留一張），再不行才整個倒掉 —— 「查過沒有圖」
+   那些記錄最省空間也最值得留，砍到最後才會動到它們。 */
 function wpSave(){
+  try{ localStorage.setItem(WPKEY, JSON.stringify(WPIC)); return; }catch(e){}
+  for(const k in WPIC){
+    const v = WPIC[k];
+    if(v && v.c && v.c.length > 1) WPIC[k] = {c:[v.c[v.i] || v.c[0]], i:0};
+  }
+  try{ localStorage.setItem(WPKEY, JSON.stringify(WPIC)); return; }catch(e){}
+  for(const k in WPIC) if(WPIC[k] && WPIC[k].c) WPIC[k] = 0;
   try{ localStorage.setItem(WPKEY, JSON.stringify(WPIC)); }catch(e){}
 }
 wpLoad();
 
+/* v12.1：預設從關閉改成開啟。改預設值不能只動「沒設過的人」——
+   舊使用者的 S.webpic 已經是 false 了，所以另外記一個一次性的旗標，
+   翻過一次就不再翻，之後關掉就是關掉。 */
 function migrate12(){
-  if(S.webpic === undefined) S.webpic = false;
+  if(S.webpic === undefined) S.webpic = true;
+  if(!S.webpicSeen){ S.webpic = true; S.webpicSeen = 1; S.webpicNew = 1; }
   save();
 }
 
 const wpCount = () => {
-  let hit = 0, miss = 0, hid = 0;
-  for(const v of Object.values(WPIC)){ if(v === -1) hid++; else if(v) hit++; else miss++; }
-  return {hit, miss, hid, all:hit + miss + hid};
+  let hit = 0, miss = 0, hid = 0, pend = 0;
+  for(const v of Object.values(WPIC)){
+    if(v === -1) hid++;
+    else if(v === 0) miss++;
+    else if(v && v.c) hit++;
+    else pend++;
+  }
+  return {hit, miss, hid, pend, all:hit + miss + hid + pend};
 };
-/* 有 emoji 就不必連外；線上圖片是拿來補洞的，不是拿來取代的 */
-const wpEligible = w => S.webpic && !picOf(w) && /^[a-z][a-z-]{2,19}$/.test(String(w.w || w));
-const wpUrlOf = w => { const v = WPIC[String((w && w.w) || w).toLowerCase()]; return (v && v !== -1) ? v : ""; };
 
-/* ── 批次抓 ─────────────────────────────────────────────── */
+/* ══ 這個字值得去找圖嗎 ═══════════════════════════════════ */
+/* 單字庫查得到詞性與英文釋義，兩樣都用得上：釋義拿來當搜尋與評分的
+   關鍵字，詞性拿來擋掉非名詞。擋非名詞不是潔癖 —— 實測 honest 會
+   配到一枚叫 Honest John 的飛彈、negotiate 配到一款叫 Negotiate 的
+   字體、deadline 配到一座叫 Deadline Falls 的瀑布，而且分數都很高，
+   光靠評分分不出來。 */
+let WPV = null;
+function wpEntry(w){
+  if(!WPV){
+    WPV = {};
+    try{
+      for(const l in VOCAB) for(const it of VOCAB[l]) if(!WPV[it.w]) WPV[it.w] = it;
+    }catch(e){ WPV = {}; }
+  }
+  return WPV[String((w && w.w) || w || "").toLowerCase()] || null;
+}
+/* 「n.」與「v. / n.」都算名詞；單字庫查不到詞性的字放過去（寧可多找一次）。 */
+const wpNounish = pos => !pos || /\bn\./.test(pos);
+
+/* ── 「這個字畫得出來嗎」─────────────────────────────────
+   名詞這一關還不夠。實測抽象名詞照樣會抓回**分數很高但完全沒用**的圖：
+   start 拿到「新加坡唐人街的起點」、son 拿到「我兒子的名字寫在培養皿上」、
+   news 拿到某份報紙的報頭、message 拿到維基的一個介面圖示。
+   評分看的是檔名像不像那個字，這些檔名都像 —— 分不出來的是概念本身。
+
+   判準改成看**英文釋義有沒有點到一個實體類別**。單字庫的釋義是 WordNet
+   體例的，所以 blanket 寫 bedding、stapler 寫 machine、drawer 寫
+   container / furniture、bedroom 寫 room；而 start 寫 beginning、
+   news 寫 information、future 寫 time、habit 寫 custom —— 兩邊分得很開。
+
+   下面這張表就是「實體類別」的全部內容，照類別分段，要增刪直接改這裡。
+   收錄的判準：**這個詞指得出一個拍得到的東西**。所以收 room 不收 school
+   （school 的釋義滿地都是，連 homework 都會沾到）、收 house 不收 home、
+   收 rung 不收 step（step 會把 plan 的「a series of steps」放進來）。
+
+   代價是誠實的：`ladder` 靠 rung 過關，`donkey` 因為單字庫給的釋義是
+   「民主黨的象徵」而過不了，`warranty`「a written assurance」也過不了。
+   寧可少幾個字沒圖，也不要在卡片上放一張會記錯的圖 —— 和 emoji 表
+   一開始就定下的取捨同一條。 */
+const WPREAL = new Set((
+    /* 器物 */ "machine machinery device tool tools instrument implement utensil appliance "
+  + "equipment apparatus engine motor weapon gun rifle knife blade needle pin nail screw "
+  + "rope wire cable chain lever pump valve pipe tube wheel handle switch lamp lantern "
+  + "rung frame rack pole post beam plank rod hook peg "
+  + /* 容器 */ "container box carton bag sack basket bottle jar can barrel vessel bucket "
+  + "cup mug glass plate bowl tray pot pan dish kettle crate drum tank "
+  + /* 交通 */ "vehicle car truck lorry bus boat ship aircraft airplane plane "
+  + "train carriage bicycle bike motorcycle cart wagon trailer tractor "
+  + /* 家具 */ "furniture seat chair bench stool table desk bed bedding cabinet cupboard "
+  + "shelf drawer wardrobe carpet rug curtain blind mirror clock cushion pillow mattress "
+  + /* 衣物 */ "garment clothing clothes cloth fabric textile shoe boot hat cap coat jacket "
+  + "dress shirt skirt trousers sock glove scarf belt button zipper thread yarn "
+  + /* 場所 */ "building house hotel inn hostel shop store market room hall corridor "
+  + "structure bridge tower wall fence roof floor window door gate stair staircase "
+  + "road street path lane railway platform factory workshop warehouse restaurant cafe "
+  + "office kitchen bathroom garden yard farm field forest mountain river lake beach island "
+  + /* 生物 */ "animal mammal bird fish insect reptile amphibian creature plant tree shrub bush "
+  + "flower blossom grass herb fungus mushroom seed leaf root breed species "
+  + /* 食物 */ "food fruit vegetable meat bread cake biscuit pastry meal beverage "
+  + "drink liquid soup sauce cheese milk candy sweet spice grain rice noodle "
+  + /* 材料 */ "substance material metal steel iron wood timber stone rock brick plastic "
+  + "paper powder mineral fibre fiber clay cement sand oil "
+  + /* 身體 */ "organ bone muscle limb tissue joint gland tooth "
+  + /* 文書 */ "document certificate bill invoice receipt cheque check form card ticket label "
+  + "badge stamp coin note notebook book magazine newspaper map poster sign banner"
+  ).split(" ").filter(Boolean));
+const wpIsReal = t => WPREAL.has(t) || WPREAL.has(t.replace(/s$/, ""));
+function wpReal(word){
+  if(wpIsReal(word)) return true;                 /* 字本身就是實體類別（rope、street） */
+  const e = wpEntry(word);
+  if(!e || !e.d) return false;                    /* 查不到釋義就不猜，只有 86 個字走到這裡 */
+  return (e.d.toLowerCase().match(/[a-z]{3,}/g) || []).some(wpIsReal);
+}
+
+/* 有 emoji 就不必連外；線上圖片是拿來補洞的，不是拿來取代的 */
+const wpEligible = w => {
+  if(!S.webpic || picOf(w)) return false;
+  const k = String((w && w.w) || w || "").toLowerCase();
+  if(!/^[a-z][a-z-]{2,19}$/.test(k)) return false;
+  const e = wpEntry(k);
+  return wpNounish(e && e.pos) && wpReal(k);
+};
+const wpCur = w => { const v = WPIC[String((w && w.w) || w).toLowerCase()];
+  return (v && v.c && v.c.length) ? (v.c[v.i] || v.c[0]) : ""; };
+/* 還有下一張候選嗎 —— 走到最後一張就只留 ✕，否則「換一張」按下去
+   其實是把圖清掉，那顆鈕就在騙人。 */
+const wpMore = w => { const v = WPIC[String((w && w.w) || w).toLowerCase()];
+  return !!(v && v.c && v.i < v.c.length - 1); };
+
+/* ══ 候選圖評分 ═══════════════════════════════════════════ */
+const WPSTOP = new Set(("a an the of to in on at for with by from into over under and or "
+ + "that which who whom whose this these those is are was were be been being am do does did "
+ + "has have had not no nor as it its his her their our your my one two some any all each "
+ + "such other another more most less least very much many few both either neither "
+ + "used using use usually especially typically often something someone person people "
+ + "act state quality manner way thing things kind sort type form part piece amount "
+ + "make makes making made cause causes causing give gives given take takes "
+ + "esp etc eg ie").split(" "));
+
+/* 檔名裡出現這些字，圖片幾乎都不是「這個字的樣子」而是別的東西：
+   徽章、地圖、畫作、紀念碑、掃描的老文件、維基自己的介面圖示。 */
+const WPJUNK = new Set(("logo icon map maps flag flags coat arms seal crest emblem banner "
+ + "postcard poster plaque monument memorial statue grave tomb cemetery church cathedral "
+ + "portrait painting drawing engraving etching lithograph sketch cartoon caricature "
+ + "banknote coin medal cover album screenshot chart graph ambox disambig "
+ + "wikipedia wikimedia commons wiki wiktionary wikiquote nara dpla geograph "
+ + "manuscript letterhead facsimile casino stadium arena palace castle "
+ + "mascot cheer parade festival protest demo").split(" "));
+
+const wpForms = w => [w, w + "s", w + "es", w.replace(/y$/, "ies"), w.replace(/s$/, "")];
+
+/* 單字庫的英文釋義是 WordNet 體例的，所以**第一個實詞就是上位詞**：
+   blanket 是 "bedding that keeps…"、stapler 是 "a machine that inserts…"、
+   forklift 是 "industrial vehicle…"。那個詞正是搜尋時最該補上去的關鍵字
+   —— 實測 blanket 單獨搜會拿到德州一個叫 Blanket 的小鎮，
+   補上 bedding 就變成真的毯子。
+
+   回傳 {q, s}：q 給搜尋用（只能補一個，補多了反而會歪掉 ——
+   "invoice payment goods" 搜出來全是美國國會的文件），s 給評分用。 */
+function wpCtx(word){
+  const e = wpEntry(word);
+  const bad = new Set(wpForms(word));
+  const seen = new Set(), all = [];
+  for(const t of String((e && e.d) || "").toLowerCase().match(/[a-z]{3,}/g) || []){
+    if(WPSTOP.has(t) || bad.has(t) || seen.has(t)) continue;
+    seen.add(t);
+    all.push(t);
+  }
+  return {q:all[0] || "", s:all.slice().sort((a, b) => b.length - a.length).slice(0, 4)};
+}
+
+/* 檔名 -> 分數。原始檔名要保留大小寫，大寫字是判斷專有名詞的線索。 */
+function wpScore(title, word, ctx, mime, lead){
+  const raw = String(title).replace(/^File:/i, "").replace(/\.[a-z0-9]+$/i, "");
+  /* 駝峰與字母數字相連都要先拆開：不拆的話 ReceiptSwiss.jpg 會變成一個
+     誰也對不上的 receiptswiss（明明是張收據卻被判「檔名沒提到這個字」），
+     而 PostcardMondayMorningInNewYorkCity1907.jpg 的 1907 前面沒有
+     單字邊界，年份那一條扣分根本不會觸發，一張 1907 年的明信片就及格了。 */
+  const sep = raw.replace(/([a-z])([A-Z])/g, "$1 $2").replace(/([A-Za-z])(\d)/g, "$1 $2");
+  const toks = sep.toLowerCase().match(/[a-z]+/g) || [];
+  if(!toks.length) return -99;
+  const forms = new Set(wpForms(word));
+  let s = 0;
+
+  const at = toks.findIndex(t => forms.has(t));
+  if(at < 0) s -= 30;                     /* 檔名根本沒提到這個字 */
+  else { s += 40; if(at === 0) s += 10; else if(at <= 2) s += 4; }
+
+  let hit = 0;
+  for(const c of ctx) if(toks.indexOf(c) >= 0 && hit < 2){ s += 7; hit++; }
+
+  /* 這兩條要扣得比「檔名有這個字」的 50 分還痛，否則
+     Blanket, Texas（德州的小鎮）與 Receipt … 1915（老收據）都會及格。 */
+  if(/,\s+[A-Z]/.test(raw)) s -= 34;                      /* 「Blanket, Texas」是地名 */
+  if(/\b(1[5-9]\d\d|20[0-2]\d)\b/.test(sep)) s -= 26;     /* 年份：老文件、老畫作 */
+  if(/\b[A-Z]{3,}[-\s]?\d{3,}\b/.test(raw)) s -= 20;      /* 館藏編號：NARA - 514322 */
+
+  for(const t of toks) if(WPJUNK.has(t) && !forms.has(t)) s -= 15;
+
+  /* 多餘的專有名詞：人名、品牌、地名都從這裡扣 */
+  const caps = (sep.match(/(?:^|[\s_\-(])([A-Z][a-z]{2,})/g) || [])
+    .map(x => x.replace(/^[\s_\-(]/, "").toLowerCase())
+    .filter(t => !forms.has(t) && ctx.indexOf(t) < 0);
+  s -= Math.min(30, caps.length * 10);
+
+  s -= Math.min(8, Math.max(0, toks.length - 3));         /* 檔名越短越可能是主體特寫 */
+
+  /* 照片比圖解更像「那個東西的樣子」；svg 多半是圖示或地圖。
+     png 不加滿分，因為 Ladder line.png 那種線路圖也是 png。 */
+  if(lead) s += 6;                                        /* 首圖是編輯挑過的，同分時讓它贏 */
+  if(mime === "image/jpeg") s += 8;
+  else if(mime === "image/png") s += 2;
+  else if(mime === "image/svg+xml") s -= 10;
+
+  return s;
+}
+const wpMime = t => /\.jpe?g$/i.test(t) ? "image/jpeg"
+  : /\.png$/i.test(t) ? "image/png"
+  : /\.svg$/i.test(t) ? "image/svg+xml" : "";
+
+/* ══ 連外 ═════════════════════════════════════════════════ */
 let wpBusy = false;
-let wpCooldown = 0;        // 抓失敗之後先安靜一下，離線時才不會一直重試
-const wpWaiting = [];      // 還沒問過的字，先排隊
-const wpDone = [];         // 一批回來之後要通知誰重畫
+let wpCooldown = 0;          // 抓失敗之後先安靜一下，離線時才不會一直重試
+let wpNext = 0;              // C 段的下一次最早可以在什麼時候發
+const wpWaiting = [];        // A 段還沒問過的字
+const wpDeep = [];           // A 段交白卷、等著走 B/C 段的字
+const wpDone = [];           // 一批回來之後要通知誰重畫
+
+async function wpJson(url){
+  const r = await fetch(url, {headers:{"Api-User-Agent":WPUA}});
+  if(!r.ok) throw new Error("HTTP " + r.status);
+  return r.json();
+}
+const wpChunk = (a, n) => { const o = []; for(let i = 0; i < a.length; i += n) o.push(a.slice(i, i + n)); return o; };
+const wpJoin = a => a.map(encodeURIComponent).join("%7C");
 
 function wpQueue(words, cb){
   if(!S.webpic) return;
   let added = 0;
   for(const w of words){
     const k = String(w).toLowerCase();
-    if(WPIC[k] !== undefined || wpWaiting.indexOf(k) >= 0) continue;
-    wpWaiting.push(k);
-    added++;
+    const v = WPIC[k];
+    if(v === undefined){
+      if(wpWaiting.indexOf(k) < 0){ wpWaiting.push(k); added++; }
+    } else if(v && !v.c && wpDeep.indexOf(k) < 0){
+      wpDeep.push(k); added++;                 /* A 段問過了，排進深挖 */
+    }
   }
   if(cb && wpDone.indexOf(cb) < 0) wpDone.push(cb);
   if(added || !wpBusy) wpRun();
 }
+function wpTell(){
+  const cbs = wpDone.splice(0);
+  cbs.forEach(f => { try{ f(); }catch(e){} });
+}
 
 async function wpRun(){
   if(wpBusy || !S.webpic || Date.now() < wpCooldown) return;
-  const batch = wpWaiting.splice(0, WPMAX);
-  if(!batch.length) return;
   wpBusy = true;
   try{
-    const url = WPAPI + "?action=query&format=json&formatversion=2&origin=*&redirects=1"
-      + "&prop=pageimages%7Cpageprops&piprop=thumbnail&pithumbsize=400"
-      + "&ppprop=disambiguation&titles=" + batch.map(encodeURIComponent).join("%7C");
-    const r = await fetch(url, {headers:{"Api-User-Agent":WPUA}});
-    if(!r.ok) throw new Error("HTTP " + r.status);
-    const j = await r.json();
-    /* 回來的是「正規化 / 重導向之後」的標題，要自己接回原本問的字 */
-    const back = new Map(batch.map(w => [w, w]));
-    ((j.query && j.query.normalized) || []).forEach(n => back.set(n.to.toLowerCase(), n.from.toLowerCase()));
-    ((j.query && j.query.redirects) || []).forEach(n => {
-      const from = back.get(n.from.toLowerCase()) || n.from.toLowerCase();
-      back.set(n.to.toLowerCase(), from);
-    });
-    const got = new Set();
-    ((j.query && j.query.pages) || []).forEach(p => {
-      const key = back.get(String(p.title || "").toLowerCase());
-      if(!key) return;
-      got.add(key);
-      const dis = p.pageprops && ("disambiguation" in p.pageprops);
-      const src = p.thumbnail && p.thumbnail.source;
-      if(WPIC[key] === -1) return;                 // 使用者已經說這張不對
-      WPIC[key] = (src && !dis && !p.missing) ? src : 0;
-    });
-    batch.forEach(w => { if(!got.has(w) && WPIC[w] === undefined) WPIC[w] = 0; });
-    wpSave();
+    if(wpWaiting.length) await wpStageA(wpWaiting.splice(0, WPMAX));
+    else if(wpDeep.length) await wpStageBC();
   }catch(e){
     /* 沒網路、被擋、被限流都走這裡：不寫壞快取，安靜三十秒再說。
        沒有這個冷卻，離線時每翻一張卡就會再打一次。 */
@@ -33325,12 +33604,173 @@ async function wpRun(){
     console.info("線上圖片：這一批沒抓到（" + e.message + "），三十秒後再試");
   }
   wpBusy = false;
-  const cbs = wpDone.splice(0);
-  cbs.forEach(f => { try{ f(); }catch(e){} });
-  if(wpWaiting.length) setTimeout(wpRun, 250);     // 別一次打太多請求
+  wpTell();
+  if(wpWaiting.length || wpDeep.length) setTimeout(wpRun, 300);   // 別一次打太多請求
 }
 
-/* ── 單字卡正面 ─────────────────────────────────────────
+/* ── A 段：維基百科批次，拿整篇文章的圖再評分 ────────────── */
+async function wpStageA(batch){
+  /* 回來的是「正規化 / 重導向之後」的標題，要自己接回原本問的字 */
+  const back = new Map(batch.map(w => [w, w]));
+  const info = {};
+  let cont = "", round = 0;
+  const base = WPAPI + "?action=query&format=json&formatversion=2&origin=*&redirects=1"
+    + "&prop=images%7Cpageimages%7Cpageprops&imlimit=max"
+    + "&piprop=thumbnail&pithumbsize=480&ppprop=disambiguation%7Cwikibase_item"
+    + "&titles=" + wpJoin(batch);
+  while(round++ < 4){
+    const j = await wpJson(base + cont);
+    const q = j.query || {};
+    (q.normalized || []).forEach(n => back.set(n.to.toLowerCase(), n.from.toLowerCase()));
+    (q.redirects || []).forEach(n =>
+      back.set(n.to.toLowerCase(), back.get(n.from.toLowerCase()) || n.from.toLowerCase()));
+    (q.pages || []).forEach(p => {
+      const k = back.get(String(p.title || "").toLowerCase());
+      if(!k) return;
+      const e = info[k] || (info[k] = {imgs:[], lead:"", leadFile:"", dis:0, qid:"", missing:!!p.missing});
+      (p.images || []).forEach(i => e.imgs.push(i.title));
+      if(p.thumbnail && p.thumbnail.source){ e.lead = p.thumbnail.source; e.leadFile = p.pageimage || ""; }
+      const pp = p.pageprops || {};
+      if("disambiguation" in pp) e.dis = 1;
+      if(pp.wikibase_item) e.qid = pp.wikibase_item;
+    });
+    /* imlimit=max 一次只回 500 張圖，二十五個字有可能被截斷 */
+    if(!j.continue || !j.continue.imcontinue) break;
+    cont = "&imcontinue=" + encodeURIComponent(j.continue.imcontinue);
+  }
+
+  /* 評分，挑出每個字的前幾名檔名 */
+  const want = {};                 // 檔名 -> 1（等一下一次換成縮圖網址）
+  const rank = {};                 // 字 -> [檔名…]
+  for(const w of batch){
+    const e = info[w];
+    if(!e || e.missing){ WPIC[w] = 0; continue; }
+    /* 消歧義頁沒有代表性的圖（bank、crane、stamp），但它多半有 qid，
+       B/C 段還有機會，所以留著線索而不是直接判 0 */
+    const ctx = wpCtx(w).s;
+    const cand = e.dis ? [] : e.imgs
+      .filter(t => /\.(jpe?g|png|gif|webp)$/i.test(t))
+      .map(t => ({t, s:wpScore(t, w, ctx, wpMime(t), e.leadFile && t === "File:" + e.leadFile)}))
+      .sort((a, b) => b.s - a.s)
+      .filter(c => c.s >= WPMIN)
+      .slice(0, WPTOP);
+    if(WPIC[w] === -1) continue;                        // 使用者已經說這個字的圖不對
+    if(cand.length){
+      rank[w] = cand.map(c => c.t);
+      cand.forEach(c => { want[c.t] = 1; });
+    } else if(e.qid){
+      /* 只記下線索，**不主動**排進深挖 —— C 段是一個字一次請求，
+         一批二十五個字全丟進去就是二十五次 Commons 搜尋，必被限流。
+         真正要深挖的只有你正在看的那一個字（wpPaint 會排）。 */
+      WPIC[w] = {q:e.qid};
+    } else {
+      WPIC[w] = 0;
+    }
+  }
+
+  /* 檔名 -> 480px 縮圖網址，一次 50 個 */
+  const files = Object.keys(want);
+  const url = {};
+  for(const b of wpChunk(files, 50)){
+    const j = await wpJson(WPAPI + "?action=query&format=json&formatversion=2&origin=*"
+      + "&prop=imageinfo&iiprop=url&iiurlwidth=480&titles=" + wpJoin(b));
+    ((j.query || {}).pages || []).forEach(p => {
+      const ii = (p.imageinfo || [{}])[0] || {};
+      if(ii.thumburl) url[p.title] = ii.thumburl;
+    });
+  }
+  for(const w in rank){
+    const list = rank[w].map(t => url[t]).filter(Boolean);
+    if(list.length) WPIC[w] = {c:list, i:0};
+    else if(WPIC[w] === undefined) WPIC[w] = 0;
+  }
+  batch.forEach(w => { if(WPIC[w] === undefined) WPIC[w] = 0; });
+  wpSave();
+}
+
+/* ── B 段：Wikidata 批次拿 P373（Commons 分類名） ─────────
+   這一步是閘門。類別名必須對得回這個字（Blankets→blanket），
+   對不回就代表這個概念在 Commons 上沒有自己的一區 ——
+   honest 的 qid 指到 Honesty，Commons 那一區是一種叫 honesty
+   的植物，硬搜只會搜到花。 */
+function wpCatOk(cat, word){
+  const t = String(cat).toLowerCase().match(/[a-z]+/g) || [];
+  const f = new Set(wpForms(word));
+  return t.length <= 3 && t.some(x => f.has(x));
+}
+async function wpStageBC(){
+  const need = wpDeep.filter(w => { const v = WPIC[w]; return v && v.q && v.cat === undefined; });
+  if(need.length){
+    /* Wikidata 一次問五十個 id 跟問一個一樣貴，所以順手把 A 段留下線索、
+       但還沒查過類別的字一起帶上 —— 之後翻到那些卡片就少一次往返。 */
+    const spare = Object.keys(WPIC).filter(w =>
+      need.indexOf(w) < 0 && WPIC[w] && WPIC[w].q && WPIC[w].cat === undefined);
+    const ids = [...new Set(need.concat(spare).map(w => WPIC[w].q))].slice(0, WPQMAX);
+    const j = await wpJson(WDAPI + "?action=wbgetentities&format=json&formatversion=2&origin=*"
+      + "&props=claims&ids=" + wpJoin(ids));
+    const byQ = {};
+    for(const q in (j.entities || {})){
+      try{ byQ[q] = j.entities[q].claims.P373[0].mainsnak.datavalue.value; }catch(e){}
+    }
+    for(const w of need.concat(spare)){
+      const v = WPIC[w];
+      if(ids.indexOf(v.q) < 0) continue;
+      const cat = byQ[v.q];
+      if(cat && wpCatOk(cat, w)) v.cat = cat;
+      else { WPIC[w] = 0; const at = wpDeep.indexOf(w); if(at >= 0) wpDeep.splice(at, 1); }
+    }
+    wpSave();
+    return;
+  }
+
+  /* ── C 段：Commons 類別內搜尋。一個字一次請求，而且 Commons 的
+     搜尋 API 限流很緊（實測兩秒一次還是會被擋），所以一次只做一個，
+     兩次之間隔 WPWAIT，而且只有你正在看的那張卡片會排進來。 */
+  const w = wpDeep.find(x => { const v = WPIC[x]; return v && v.cat; });
+  if(!w){ wpDeep.length = 0; return; }
+  const wait = wpNext - Date.now();
+  if(wait > 0) await new Promise(r => setTimeout(r, wait));
+  wpNext = Date.now() + WPWAIT;
+
+  const v = WPIC[w], cx = wpCtx(w);
+  async function search(srch, min){
+    const j = await wpJson(WCAPI + "?action=query&format=json&formatversion=2&origin=*"
+      + "&generator=search&gsrnamespace=6&gsrlimit=16&gsrsearch=" + encodeURIComponent(srch)
+      + "&prop=imageinfo&iiprop=url%7Cmime&iiurlwidth=480");
+    return (((j.query || {}).pages) || []).map(p => {
+      const ii = (p.imageinfo || [{}])[0] || {};
+      return {u:ii.thumburl, s:wpScore(p.title, w, cx.s, ii.mime)};
+    }).filter(c => c.u && c.s >= min).sort((a, b) => b.s - a.s).slice(0, WPTOP);
+  }
+  /* 在類別裡搜的時候**不要**再補上位詞：類別本身已經把主題框住了，
+     多一個關鍵字只會把結果過濾成空的 —— incategory:"Baths" bath 找得到
+     十四張，加上 vessel 就變成零張。上位詞留給下面那個不限類別的補救。 */
+  let cand = await search('incategory:"' + v.cat + '" ' + w + " filetype:bitmap", WPMIN);
+  if(!cand.length && cx.q){
+    /* 類別是空的或裡面沒有像樣的圖（Commons 的 Oils 就是這樣），
+       退一步不限類別、改用上位詞收斂。少了類別這個錨，雜訊明顯變多
+       —— bath 會拿到安大略一個叫 Bath 的小鎮 —— 所以這一關的門檻
+       要拉高，只收檔名明顯就在講這個字的那種。 */
+    await new Promise(r => setTimeout(r, WPWAIT));
+    wpNext = Date.now() + WPWAIT;
+    cand = await search(w + " " + cx.q + " filetype:bitmap", WPMIN + 14);
+  }
+
+  const at = wpDeep.indexOf(w);
+  if(at >= 0) wpDeep.splice(at, 1);
+  if(WPIC[w] !== -1) WPIC[w] = cand.length ? {c:cand.map(c => c.u), i:0} : 0;
+  wpSave();
+}
+
+/* ══ 出處 ═════════════════════════════════════════════════
+   縮圖網址長這樣：…/commons/thumb/2/23/File_name.jpg/480px-File_name.jpg
+   取得檔名就能指回 Commons 的檔案頁，授權寫在那裡。 */
+function wpCredit(url){
+  const m = String(url).match(/\/thumb\/[0-9a-f]\/[0-9a-f]{2}\/([^/]+)/);
+  return m ? "https://commons.wikimedia.org/wiki/File:" + m[1] : "";
+}
+
+/* ══ 單字卡正面 ═══════════════════════════════════════════
    卡片是 setCard() 直接改 innerHTML 的，那是 VIEWS.vocab 裡的
    閉包，接不到。用 MutationObserver 看著卡片，換一張畫一次。 */
 function wpCurrentWord(){
@@ -33338,11 +33778,33 @@ function wpCurrentWord(){
   const ws = filteredWords();
   return ws[S.cardIndex[S.level]] || null;
 }
-function wpCredit(url){
-  /* 縮圖網址長這樣：…/commons/thumb/2/23/File_name.jpg/400px-File_name.jpg
-     取得檔名就能指回 Commons 的檔案頁，授權寫在那裡。 */
-  const m = String(url).match(/\/thumb\/[0-9a-f]\/[0-9a-f]{2}\/([^/]+)/);
-  return m ? "https://commons.wikimedia.org/wiki/File:" + m[1] : "";
+function wpBox(w, key){
+  const url = wpCur(w);
+  const box = document.createElement("div");
+  box.className = "webpic";
+  box.setAttribute("data-wp", key);
+  if(url){
+    const credit = wpCredit(url);
+    box.innerHTML = `<img src="${esc(url)}" alt="" loading="lazy">
+      <div class="webpicbar">
+        <span>圖片來自維基媒體${credit ? `　<a href="${esc(credit)}" target="_blank" rel="noreferrer noopener">授權與出處</a>` : ""}</span>
+        <span class="row" style="gap:4px;flex:none">
+          ${wpMore(w) ? `<button class="webpicx" data-wpnext="${esc(w.w)}" title="換下一張候選圖">換一張</button>` : ""}
+          <button class="webpicx" data-wpbad="${esc(w.w)}" title="這張圖不對，永久隱藏">✕</button>
+        </span>
+      </div>`;
+    box.querySelector("img").onerror = () => wpSkip(w.w, box);
+  } else {
+    box.innerHTML = `<div class="webpicwait">找圖中…</div>`;
+  }
+  return box;
+}
+/* 卡片高度是寫死的 290px（兩面都 position:absolute，翻面才對得起來），
+   而 .face 是 flex column —— 圖片塞進去會被壓成六十幾 px，出處那一條
+   直接被裁掉。所以有圖的時候整張卡加高，圖本身不准被壓縮。 */
+function wpTall(on){
+  const flip = document.getElementById("flip");
+  if(flip) flip.classList.toggle("webpicon", !!on);
 }
 function wpPaint(){
   if(!S.webpic) return;
@@ -33352,25 +33814,21 @@ function wpPaint(){
   const key = w.w.toLowerCase();
   if(front.querySelector('[data-wp="' + key + '"]')) return;   // 已經畫過這個字
   front.querySelectorAll("[data-wp]").forEach(n => n.remove());
-  if(!wpEligible(w)) return;
+  if(!wpEligible(w)){ wpTall(0); return; }
 
-  const url = wpUrlOf(w);
-  const box = document.createElement("div");
-  box.className = "webpic";
-  box.setAttribute("data-wp", key);
-  if(url){
-    const credit = wpCredit(url);
-    box.innerHTML = `<img src="${esc(url)}" alt="" loading="lazy">
-      <div class="webpicbar">
-        <span>圖片來自維基媒體${credit ? `　<a href="${esc(credit)}" target="_blank" rel="noreferrer noopener">授權與出處</a>` : ""}</span>
-        <button class="webpicx" data-wpbad="${esc(w.w)}" title="這張圖不對，換掉">✕</button>
-      </div>`;
-    box.querySelector("img").onerror = () => box.remove();
-  } else if(WPIC[key] === undefined){
-    box.innerHTML = `<div class="webpicwait">找圖中…</div>`;
-    wpQueue(wpNeighbors(w), () => { const c = document.querySelector('[data-wp="' + key + '"]'); if(c) c.remove(); wpPaint(); });
-  } else {
-    return;      // 查過了，維基上沒有適合的圖 —— 不留下任何痕跡
+  const v = WPIC[key];
+  if(v === 0 || v === -1){ wpTall(0); return; }   // 試過了，或你說過不對 —— 不留下任何痕跡
+  const box = wpBox(w, key);
+  wpTall(1);
+  if(!wpCur(w)){
+    /* 這個字連 A 段都還沒問過：順手把後面二十四個字一起問掉（一次請求），
+       翻下一張就不必再等。已經問過的字只補它自己 —— 否則每翻一張
+       沒圖的卡片就再抓二十五個新字，會一路把整份清單抓完。 */
+    wpQueue(WPIC[key] === undefined ? wpNeighbors(w) : [w.w], () => {
+      const c = document.querySelector('[data-wp="' + key + '"]');
+      if(c) c.remove();
+      wpPaint();
+    });
   }
   const ipa = front.querySelector(".ipa");
   const anchor = front.querySelector(".bigword");
@@ -33378,17 +33836,28 @@ function wpPaint(){
   else if(anchor && anchor.parentElement) anchor.parentElement.after(box);
   else front.appendChild(box);
 }
-/* 順手把附近的字一起問掉：一次請求五十個，翻下一張就不必再等 */
+/* 順手把附近的字一起問掉：A 段一次二十五個，翻下一張就不必再等 */
 function wpNeighbors(w){
   const out = [];
   try{
     const ws = filteredWords();
     const at = S.cardIndex[S.level];
     for(let i = at; i < ws.length && out.length < WPMAX; i++)
-      if(wpEligible(ws[i])) out.push(ws[i].w);
+      if(wpEligible(ws[i]) && WPIC[ws[i].w.toLowerCase()] === undefined) out.push(ws[i].w);
   }catch(e){}
-  if(!out.length) out.push(w.w);
+  if(out.indexOf(w.w) < 0) out.unshift(w.w);
   return out;
+}
+/* 「換一張」與圖片載入失敗都走這裡：走到下一個候選，走完就當作沒有圖 */
+function wpSkip(word, box){
+  const k = String(word).toLowerCase();
+  const v = WPIC[k];
+  if(v && v.c && v.i < v.c.length - 1) v.i++;
+  else WPIC[k] = 0;
+  wpSave();
+  if(box) box.remove();
+  wpPaint();
+  wpThumbs(true);
 }
 
 let wpObs = null;
@@ -33400,24 +33869,107 @@ function wpWatch(){
   wpObs.observe(flip, {childList:true, subtree:true});
   wpPaint();
 }
+
+/* ══ 清單縮圖 ═════════════════════════════════════════════
+   單字清單一頁 120 列，全部載入就是 120 次圖片下載、好幾 MB，
+   所以用 IntersectionObserver：捲到看得見的那幾列才下載，
+   而且只用 A 段已經查到的結果 —— 清單不觸發任何新的連外請求，
+   要不然捲一下就是上百次。 */
+let wpIO = null;
+function wpIOInit(){
+  if(wpIO || !window.IntersectionObserver) return;
+  wpIO = new IntersectionObserver(es => {
+    es.forEach(en => {
+      if(!en.isIntersecting) return;
+      const n = en.target, url = wpCur(n.dataset.wpt);
+      wpIO.unobserve(n);
+      if(!url) return;
+      const img = document.createElement("img");
+      img.src = url; img.alt = ""; img.loading = "lazy";
+      img.onerror = () => n.remove();
+      n.appendChild(img);
+      n.classList.add("on");
+    });
+  }, {rootMargin:"200px"});
+}
+/* 清單列 -> 掛一個縮圖占位。force 時連已經掛過的也重畫（換圖之後用）。 */
+function wpThumbs(force){
+  if(!S.webpic || !main) return;
+  wpIOInit();
+  if(!wpIO) return;
+  const rows = main.querySelectorAll(".wrow, .prow .pmain > .row");
+  rows.forEach(row => {
+    const b = row.querySelector(":scope > b") || row.querySelector("b");
+    if(!b) return;
+    const word = (b.textContent || "").trim();
+    const old = row.querySelector(".wthumb");
+    if(old && !force) return;
+    if(old) old.remove();
+    if(!wpEligible(word)) return;
+    if(!wpCur(word)) return;                 /* 清單不主動連外，只用查過的 */
+    const ph = document.createElement("span");
+    ph.className = "wthumb";
+    ph.dataset.wpt = word.toLowerCase();
+    b.insertAdjacentElement("beforebegin", ph);
+    wpIO.observe(ph);
+  });
+}
+/* 清單是各頁自己 innerHTML 重畫的（單字頁換頁、多益篩選、單字包切換），
+   接不到那些閉包，所以看著 main 重掛。插進去的節點自己帶 class，
+   下一輪掃到就跳過，不會無限觸發。 */
+let wpListObs = null;
+let wpListTimer = 0;
+function wpWatchLists(){
+  if(!main) return;
+  if(wpListObs) wpListObs.disconnect();
+  wpListObs = new MutationObserver(() => {
+    clearTimeout(wpListTimer);
+    wpListTimer = setTimeout(() => wpThumbs(), 60);
+  });
+  wpListObs.observe(main, {childList:true, subtree:true});
+  wpThumbs();
+}
+
+/* ══ 接到各頁 ═════════════════════════════════════════════ */
 const _vocab12 = VIEWS.vocab;
 VIEWS.vocab = () => {
   _vocab12();
-  if(S.webpic) wpWatch();
+  if(S.webpic){ wpWatch(); wpWatchLists(); }
 };
-/* 「這張不對」：記下來，之後不再顯示，也不再問 */
+["toeic", "packs", "pack"].forEach(v => {
+  if(typeof VIEWS[v] !== "function") return;
+  const prev = VIEWS[v];
+  VIEWS[v] = () => { prev(); if(S.webpic) wpWatchLists(); };
+});
+
 document.addEventListener("click", e => {
-  const b = e.target.closest && e.target.closest("[data-wpbad]");
-  if(!b) return;
+  const t = e.target.closest && e.target.closest("[data-wpbad], [data-wpnext]");
+  if(!t) return;
   e.preventDefault();
-  WPIC[b.dataset.wpbad.toLowerCase()] = -1;
+  const box = t.closest(".webpic");
+  if(t.dataset.wpnext !== undefined){
+    wpSkip(t.dataset.wpnext, box);
+    return;
+  }
+  WPIC[t.dataset.wpbad.toLowerCase()] = -1;
   wpSave();
-  const box = b.closest(".webpic");
   if(box) box.remove();
+  wpThumbs(true);
   toast("已隱藏這張圖，之後不會再抓");
 });
 
-/* ── 進度頁：開關 ───────────────────────────────────────── */
+/* ══ 第一次的說明 ═════════════════════════════════════════
+   預設改成開啟，就有責任講一次「這會連外」，而且要講在
+   使用者第一次可能連外之前，不是藏在設定頁裡。 */
+function wpNotice(){
+  if(!S.webpicNew) return;
+  S.webpicNew = 0; save();
+  toast("已開啟線上圖片：沒有 emoji 的字會去維基百科找圖，"
+    + "所以維基媒體會知道你查了哪個字。進度頁最下面可以關掉。");
+}
+setTimeout(wpNotice, 1200);
+
+/* ══ 進度頁：開關 ═════════════════════════════════════════ */
 const _progress12 = VIEWS.progress;
 VIEWS.progress = () => {
   _progress12();
@@ -33429,23 +33981,24 @@ VIEWS.progress = () => {
       <p class="sub" style="margin:0">
         內建的 emoji 只蓋得到 <b>${PICN.toLocaleString()}</b> 個字（另有
         ${PICND.toLocaleString()} 個向同源字借用），因為可用的 emoji 一共只有一千四百個。
-        打開這個開關之後，<b>沒有 emoji 的字</b>會去英文維基百科抓那篇文章的首圖，
-        顯示在單字卡上，抓過的網址存在本機，同一個字只問一次。</p>
+        開著這個開關的時候，<b>沒有 emoji 的具體名詞</b>會去維基百科與 Wikimedia Commons
+        找圖，顯示在單字卡與清單上。每個字留三張候選，卡片上可以按「換一張」或
+        <b>✕</b> 永久隱藏；查過的網址存在本機，同一個字只問一次。</p>
       <p class="sub" style="margin:10px 0 0">
         代價講清楚：<b>維基媒體會知道你查了哪個字、從哪個 IP 查</b>。
-        這和「每日新聞」是同一種取捨，所以預設關閉 —— 不按這顆按鈕就完全不會連外。
-        圖片版權屬各自的作者，卡片上有指回出處的連結。</p>
+        這和「每日新聞」是同一種取捨 —— 關掉之後就完全不會連外，
+        已經抓到的網址也不會再用。圖片版權屬各自的作者，卡片上有指回出處的連結。</p>
       <div class="row" style="margin-top:14px;align-items:center;gap:12px;flex-wrap:wrap">
         <button class="btn ${S.webpic ? "line" : ""}" id="wpOn">${S.webpic ? "關閉線上圖片" : "啟用線上圖片"}</button>
         <span class="faint mono" style="font-size:11.5px">
-          已查 ${c.all.toLocaleString()} 個字 · 有圖 ${c.hit.toLocaleString()} · 維基沒圖 ${c.miss.toLocaleString()}${c.hid ? " · 你隱藏了 " + c.hid : ""}</span>
+          已查 ${c.all.toLocaleString()} 個字 · 有圖 ${c.hit.toLocaleString()} · 找不到 ${c.miss.toLocaleString()}${c.pend ? " · 待深挖 " + c.pend : ""}${c.hid ? " · 你隱藏了 " + c.hid : ""}</span>
         ${c.all ? `<button class="btn line sm" id="wpClear">清除圖片快取</button>` : ""}
       </div>
     </section>`;
   main.appendChild(box);
   box.querySelector("#wpOn").onclick = () => {
     S.webpic = !S.webpic; save();
-    toast(S.webpic ? "已啟用：單字卡會去維基抓圖" : "已關閉，不再連外");
+    toast(S.webpic ? "已啟用：單字卡與清單會去維基找圖" : "已關閉，不再連外");
     go("progress");
   };
   const cl = box.querySelector("#wpClear");
@@ -34121,6 +34674,8 @@ function uMigrateAll(){
   if(typeof migrate12 === "function") migrate12();
   if(typeof migrate15 === "function") migrate15();
   if(typeof migrate17 === "function") migrate17();
+  if(typeof migrate19 === "function") migrate19();
+  if(typeof migrate20 === "function") migrate20();
 }
 
 /* ── 進到某個人 ─────────────────────────────────────────── */
@@ -34759,6 +35314,517 @@ function uPaintAllPanel(panel, got, fname){
 }
 
 
+/* ════════════════════════════════════════════════════════
+   以下為附加模組 v19（隨身進度檔：資料夾搬到哪，進度就跟到哪）
+   ════════════════════════════════════════════════════════ */
+/* ══════════════════════════════════════════════════════════
+   附加模組 v19：隨身進度檔
+
+   v4 的備份／還原解決了「換電腦進度不見」，但代價是兩邊都要動手：
+   在 A 匯出、把檔案帶走、在 B 按「從檔案還原」再選檔。這個模組要拿掉
+   後面那一半 —— **把整個資料夾複製到另一台，打開就已經是你的進度**。
+
+   ── 為什麼是 .js 而不是 .json ────────────────────────────
+   自動讀取的難處全在 file:// 上。單檔版是雙擊開的，而 Chrome 對
+   file:// 頁面去 fetch 另一個 file:// 檔案是直接擋掉的（來源是 opaque，
+   過不了 CORS）。實測：
+
+       <script src="進度/xxx.js">   →  載得到
+       fetch("進度/xxx.js")         →  TypeError，擋下
+
+   子資源載入不受那條限制，所以隨身檔寫成一支**只有一行賦值**的 .js：
+
+       window.ENGLAB_PROGRESS = { ...和匯出的 JSON 一模一樣... };
+
+   開機時注入一個 <script> 去載它，載到就合併。這樣 file:// 的單檔版和
+   http 的多頁版都成立，而且新電腦上**一個鈕都不用按**。
+
+   ── 合併規則沿用 v4 ─────────────────────────────────────
+   一律取兩邊比較高的那個（bkMerge），所以「每次開機都合併一次」是安全的：
+   同一個檔讀一百次結果和讀一次一樣。代價講清楚：這也表示**清除進度之後
+   只要隨身檔還在，下次開機又會被補回來** —— 所以進度頁那一段寫了怎麼停用。
+
+   ── 寫回 ───────────────────────────────────────────────
+   瀏覽器不能隨意寫檔，所以寫回分兩條路：
+
+     1. 綁定資料夾（File System Access，Chrome / Edge 的 http 版）
+        選一次資料夾之後，練習過程中會自動寫回，完全不用管。
+     2. 匯出隨身檔（到處都能用，包括 file:// 的單檔版）
+        下載一個固定檔名的 .js，自己丟進資料夾覆蓋掉舊的。
+
+   單檔版走第二條：file:// 的來源是 opaque，showDirectoryPicker 用不了。
+   不支援時會自己退回去，畫面上也會寫現在是哪一種。
+   ══════════════════════════════════════════════════════════ */
+
+const PGFILE = "english-lab-progress.js";      /* 檔名固定，開機才找得到 */
+const PGVAR  = "ENGLAB_PROGRESS";
+const PGDIR  = "進度";                          /* 預設放進度檔的資料夾 */
+const PGIDB  = "eng-lab-fs";                   /* 資料夾把手存這裡（localStorage 存不了把手） */
+const PGWAIT = 4000;                           /* 自動寫回的合併等待：別每按一次都寫檔 */
+
+let PGgot   = null;     /* 這次開機讀到的隨身檔：{at, kind, n, who} */
+let PGdir   = null;     /* 綁定的資料夾把手（FileSystemDirectoryHandle） */
+let PGstore = null;     /* 把手存不存得起來（file:// 上 IndexedDB 開不起來） */
+let PGwhy   = "";       /* 綁不起來的原因，寫在畫面上，不要讓人猜 */
+
+function migrate19(){
+  if(S.pgAuto === undefined) S.pgAuto = true;   /* 開機自動讀入 */
+  save();
+}
+
+/* ── 資料夾把手要存在 IndexedDB ───────────────────────────
+   FileSystemDirectoryHandle 是結構化複製得動、但 JSON 化不了的物件，
+   所以 localStorage 存不了它，只能用 IndexedDB。
+
+   而 file:// 上 IndexedDB 是**開不起來的** —— 實測 `indexedDB.open()`
+   既不 onsuccess 也不 onerror，就這樣掛著。所以一定要自己上一個逾時，
+   不然 pgRestore() 的 promise 會永遠不回來。 */
+const PGIDBMS = 1500;
+function pgIdb(){
+  return new Promise((ok, no) => {
+    let rq, settled = false;
+    const fin = f => (...a) => { if(!settled){ settled = true; f(...a); } };
+    const good = fin(ok), bad = fin(no);
+    setTimeout(() => bad(new Error("IndexedDB 沒有回應（file:// 開啟時不支援）")), PGIDBMS);
+    try{ rq = indexedDB.open(PGIDB, 1); }catch(e){ return bad(e); }
+    rq.onupgradeneeded = () => { rq.result.createObjectStore("h"); };
+    rq.onsuccess = () => good(rq.result);
+    rq.onerror = () => bad(rq.error);
+    rq.onblocked = () => bad(new Error("IndexedDB 被其他分頁卡住"));
+  });
+}
+function pgIdbDo(mode, fn){
+  return pgIdb().then(db => new Promise((ok, no) => {
+    const tx = db.transaction("h", mode);
+    const rq = fn(tx.objectStore("h"));
+    rq.onsuccess = () => ok(rq.result);
+    rq.onerror = () => no(rq.error);
+  }));
+}
+const pgHandleSave = h => pgIdbDo("readwrite", st => st.put(h, "dir"));
+const pgHandleLoad = () => pgIdbDo("readonly", st => st.get("dir"));
+const pgHandleDrop = () => pgIdbDo("readwrite", st => st.delete("dir"));
+
+/* ── 開機：把隨身檔載進來 ─────────────────────────────────
+   候選路徑要兩種都試：單檔版在 F:\English\english-lab.html，旁邊就是
+   進度\；多頁版在 site\ 底下，要往上一層找。哪個先試按目前網址決定，
+   純粹是為了少一次 console 上的載入失敗訊息。 */
+function pgPaths(){
+  const here = String(location.pathname || "");
+  const inSite = /\/site\//.test(here);
+  const rel = [PGDIR + "/" + PGFILE, "../" + PGDIR + "/" + PGFILE, PGFILE];
+  if(inSite) rel.unshift(rel.splice(1, 1)[0]);
+  return rel.map(p => p.split("/").map(encodeURIComponent).join("/"));
+}
+function pgLoadScript(src){
+  return new Promise(done => {
+    const s = document.createElement("script");
+    s.src = src;
+    s.async = true;
+    s.onload  = () => { s.remove(); done(true); };
+    s.onerror = () => { s.remove(); done(false); };
+    document.head.appendChild(s);
+  });
+}
+async function pgBootRead(){
+  if(!S.pgAuto) return;
+  for(const p of pgPaths()){
+    const ok = await pgLoadScript(p);
+    if(!ok) continue;
+    const data = window[PGVAR];
+    if(!data) continue;
+    try{ pgAdopt(data); }catch(e){ toast("隨身進度檔讀不進來：" + e); }
+    return;
+  }
+}
+
+/* 讀到的內容套進去。兩種格式都收：全部使用者（kind:"users"）走 v18 那一套，
+   單人檔走 v4 那一套。合併一律取大的，所以重複開機不會出事。 */
+function pgAdopt(data){
+  const text = JSON.stringify(data);
+  if(ULOCKED){
+    /* 鎖定畫面還在的時候不碰進度：解鎖之後 uEnter 會再叫一次 */
+    PGgot = {at:data.at || "", kind:"locked", n:0};
+    return;
+  }
+  /* 單人檔如果寫了名字，就當成「只有一個人的全部使用者檔」來套 ——
+     這樣 billy 的進度會進到 billy，找不到那個名字就新增一個人。
+     直接 bkMerge 進「目前這個人」是錯的：自動讀入沒有人在旁邊確認，
+     把別人的 1,543 XP 默默倒進「我」裡面，之後誰也說不清那是誰練的。 */
+  const named = !Array.isArray(data.users) && data.state && String(data.user || "").trim();
+  if(Array.isArray(data.users) || named){
+    const got = named
+      ? uParseAll(JSON.stringify({app:data.app, fmt:data.fmt, at:data.at,
+          users:[{name:data.user, state:data.state}]}))
+      : uParseAll(text);
+    const plan = uPlanAll(got.users).filter(p => p.act !== "skip");
+    uRunAll(plan);
+    PGgot = {at:got.at, kind:"users", n:plan.length,
+             who:got.users.map(u => u.name).join("、")};
+  }else{
+    /* 沒有名字的檔（v4 早期的匯出、或自己從 devtools 複製出來的）
+       就只能套進目前這個人 */
+    const got = bkParse(text);
+    bkApply(bkMerge(S, got.state));
+    PGgot = {at:got.at, kind:"one", n:1, who:uCurName()};
+  }
+  if(S.view) go(S.view);
+  toast("已讀入隨身進度檔"
+    + (PGgot.at ? "（匯出於 " + String(PGgot.at).slice(0, 16).replace("T", " ") + "）" : "")
+    + (PGgot.who ? "：" + PGgot.who : ""));
+}
+
+/* ── 寫回 ─────────────────────────────────────────────── */
+/* 隨身檔的內容就是「匯出全部使用者」那一包，只是外面包一行賦值。
+   帶全部使用者而不是只帶目前這個人：換電腦的重點就是整包搬走。 */
+function pgPayload(){
+  const obj = {
+    app:BK_APP, fmt:BK_FMT, kind:"users", at:new Date().toISOString(),
+    users:U.users.map(u => ({name:u.name, state:uStateOf(u.id)}))
+  };
+  return "/* 英文練功房 · 隨身進度檔 —— 放在 " + PGDIR + "\\ 裡，開站時會自動讀入。\n"
+    + "   這是一支 .js 而不是 .json，因為 file:// 的單檔版 fetch 不到旁邊的檔案，\n"
+    + "   只有 <script src> 載得到。內容和「匯出全部使用者」的 JSON 一模一樣。 */\n"
+    + "window." + PGVAR + " = " + JSON.stringify(obj, null, 1) + ";\n";
+}
+
+/* 有綁資料夾就直接覆蓋，沒有就退回下載。回傳做了哪一種。 */
+async function pgWrite(){
+  const text = pgPayload();
+  if(PGdir){
+    try{
+      const perm = await PGdir.requestPermission({mode:"readwrite"});
+      if(perm !== "granted") throw "資料夾權限被拒";
+      const fh = await PGdir.getFileHandle(PGFILE, {create:true});
+      const w  = await fh.createWritable();
+      await w.write(text);
+      await w.close();
+      return {how:"dir", size:text.length};
+    }catch(e){
+      PGwhy = String((e && e.message) || e);
+    }
+  }
+  const blob = new Blob([text], {type:"text/javascript"});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url; a.download = PGFILE;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 30000);
+  return {how:"download", size:text.length};
+}
+
+/* 綁資料夾。file:// 的來源是 opaque，showDirectoryPicker 根本不存在
+   或一叫就丟例外，所以這裡把原因記下來顯示，不要讓人以為是自己選錯。 */
+async function pgBind(){
+  if(typeof window.showDirectoryPicker !== "function"){
+    PGwhy = "這個開啟方式不支援選資料夾（單檔版用 file:// 開，瀏覽器不給）";
+    return false;
+  }
+  try{
+    const h = await window.showDirectoryPicker({mode:"readwrite", id:"englab-progress"});
+    /* 先認這次開站，再試著存起來 —— 存不起來（file://）也不該讓這次白選 */
+    PGdir = h;
+    PGwhy = "";
+    try{ await pgHandleSave(h); PGstore = true; }
+    catch(e2){
+      PGstore = false;
+      PGwhy = "這次可以用，但下次開站記不住（這個開啟方式存不住資料夾授權）";
+    }
+    return true;
+  }catch(e){
+    /* 使用者自己按取消不算錯，不要留下嚇人的訊息 */
+    PGwhy = (e && e.name === "AbortError") ? "" : String((e && e.message) || e);
+    return false;
+  }
+}
+async function pgRestore(){
+  try{
+    const h = await pgHandleLoad();
+    PGstore = true;                      /* 把手存得起來，綁資料夾這條路才走得通 */
+    if(!h) return;
+    PGdir = h;
+    /* 這裡只「查」不「要」：要權限必須有使用者手勢，開機時沒有。
+       所以開機不寫檔，等你按鈕或真的有進度變動時再要。 */
+    if(typeof h.queryPermission === "function"){
+      const p = await h.queryPermission({mode:"readwrite"});
+      if(p !== "granted") PGwhy = "資料夾還在，但這次開站還沒授權（按一次「立即寫回」就好）";
+    }
+  }catch(e){
+    PGdir = null;
+    PGstore = false;
+    PGwhy = "這個開啟方式存不住資料夾授權（" + String((e && e.message) || e) + "）";
+  }
+}
+
+/* ── 自動寫回 ─────────────────────────────────────────────
+   進度是每答一題就 save() 一次的，所以不能每次都寫檔。包一層合併等待，
+   而且只有「資料夾已經授權過」才會自動寫 —— 沒授權時預設不打擾，
+   不然每次開站都會跳權限框。 */
+let pgTimer = 0;
+let pgOK = false;          /* 這次開站已經拿到 readwrite 權限了嗎 */
+function pgTouch(){
+  if(!PGdir || !pgOK) return;
+  clearTimeout(pgTimer);
+  pgTimer = setTimeout(() => { pgWrite().catch(() => {}); }, PGWAIT);
+}
+const _save19 = save;
+save = function(){
+  const r = _save19.apply(this, arguments);
+  pgTouch();
+  return r;
+};
+
+/* ── 進度頁：隨身進度檔 ───────────────────────────────────── */
+const _progress19 = VIEWS.progress;
+VIEWS.progress = () => {
+  _progress19();
+  /* file:// 上 showDirectoryPicker 這個函式「存在」但一叫就丟例外（來源是 opaque），
+     而且把手也存不起來，所以要看 PGstore 而不是只看函式在不在。 */
+  const canBind = typeof window.showDirectoryPicker === "function" && PGstore !== false;
+  const box = document.createElement("div");
+  box.innerHTML = `
+    <h2 style="margin:26px 0 12px">隨身進度檔</h2>
+    <section class="card">
+      <p class="sub" style="margin:0">
+        把整個資料夾複製到另一台電腦，打開就已經是你的進度 ——
+        <b>不必再按一次「從檔案還原」</b>。做法是在 <code>${esc(PGDIR)}\\</code> 裡放一支固定檔名的
+        <code>${esc(PGFILE)}</code>，開站時自動讀入並<b>合併</b>（一律取兩邊較高的那個，
+        所以同一個檔讀幾次結果都一樣）。</p>
+      <p class="sub" style="margin:10px 0 0">
+        ${PGgot
+          ? `這次開站<b>讀到了</b>隨身檔${PGgot.at ? `（匯出於 ${esc(String(PGgot.at).slice(0, 16).replace("T", " "))}）` : ""}${
+              PGgot.kind === "locked" ? "，但當時還在鎖定畫面，選了人之後才會套用"
+                : PGgot.who ? `，套用到 <b>${esc(PGgot.who)}</b>` : ""}。`
+          : `這次開站<b>沒有</b>讀到隨身檔。先按下面的鈕產生一個，放進 <code>${esc(PGDIR)}\\</code> 就會生效。`}</p>
+      <div class="row" style="margin-top:14px;align-items:center;gap:10px;flex-wrap:wrap">
+        <button class="btn" id="pgOut">${PGdir ? "立即寫回" : "匯出隨身檔"}</button>
+        ${canBind ? `<button class="btn line" id="pgBind">${PGdir ? "換一個資料夾" : "綁定資料夾（之後自動寫回）"}</button>` : ""}
+        ${PGdir ? `<button class="btn line sm" id="pgUnbind">解除綁定</button>` : ""}
+        <button class="chip-btn" id="pgAuto" aria-pressed="${!!S.pgAuto}">開機自動讀入</button>
+      </div>
+      <p class="sub" style="margin:10px 0 0" id="pgMsg">
+        ${PGdir ? `已綁定資料夾 <b>${esc(PGdir.name || "")}</b>：練習過程中會自動寫回（第一次要按一下授權）。`
+                : canBind ? "還沒綁資料夾，所以按「匯出隨身檔」會走下載，再自己丟進資料夾覆蓋舊的。"
+                          : `這個開啟方式（<code>file://</code> 單檔版）不支援選資料夾，
+                             所以只能用下載再自己放進 <code>${esc(PGDIR)}\\</code>。自動<b>讀取</b>不受影響，照樣有效。`}
+        ${PGwhy ? `<br><span class="faint mono" style="font-size:11.5px">${esc(PGwhy)}</span>` : ""}</p>
+      <p class="sub" style="margin:10px 0 0">
+        <b>代價講清楚</b>：既然每次開機都會合併，<b>清除進度之後只要隨身檔還在，
+        下次開機又會被補回來</b>。真的要從零開始，先把
+        <code>${esc(PGDIR)}\\${esc(PGFILE)}</code> 刪掉，或把上面的「開機自動讀入」關掉。</p>
+    </section>`;
+  main.appendChild(box);
+
+  const msg = box.querySelector("#pgMsg");
+  box.querySelector("#pgOut").onclick = async () => {
+    try{
+      const r = await pgWrite();
+      if(r.how === "dir"){
+        pgOK = true;
+        msg.innerHTML = "已寫回 <b>" + esc(PGdir.name || "") + "\\" + esc(PGFILE)
+          + "</b>（約 " + (r.size / 1024).toFixed(0) + " KB）。之後練習會自動寫回。";
+      }else{
+        msg.innerHTML = "已下載 <b>" + esc(PGFILE) + "</b>（約 " + (r.size / 1024).toFixed(0)
+          + " KB）。把它放進 <code>" + esc(PGDIR) + "\\</code>（蓋掉舊的那支）就會在下次開站自動讀入。";
+      }
+    }catch(e){ msg.textContent = "寫不出來：" + e; }
+  };
+  const bind = box.querySelector("#pgBind");
+  if(bind) bind.onclick = async () => {
+    if(await pgBind()){
+      pgOK = true;
+      await pgWrite();
+      toast("已綁定，並寫回一份");
+    }
+    go("progress");
+  };
+  const unbind = box.querySelector("#pgUnbind");
+  if(unbind) unbind.onclick = async () => {
+    await pgHandleDrop().catch(() => {});
+    PGdir = null; pgOK = false; PGwhy = "";
+    toast("已解除綁定（資料夾裡的檔案沒有動）");
+    go("progress");
+  };
+  box.querySelector("#pgAuto").onclick = () => {
+    S.pgAuto = !S.pgAuto; save();
+    toast(S.pgAuto ? "開機時會自動讀入隨身檔" : "已關閉：開機不再自動讀入");
+    go("progress");
+  };
+};
+
+/* 鎖定畫面擋住的那一次要補回來：uEnter 是「選了人、解開鎖」的入口，
+   這時候 S 才真的是那個人的進度，才輪得到合併。 */
+if(typeof uEnter === "function"){
+  const _uEnter19 = uEnter;
+  uEnter = function(){
+    const r = _uEnter19.apply(this, arguments);
+    if(PGgot && PGgot.kind === "locked" && window[PGVAR] && !ULOCKED){
+      PGgot = null;
+      try{ pgAdopt(window[PGVAR]); }catch(e){}
+    }
+    return r;
+  };
+}
+
+/* ── 開機 ───────────────────────────────────────────────── */
+/* uReady() 之後才跑：S 要載好、migrate 要跑完、U 要初始化好，
+   而且鎖定畫面的狀態（ULOCKED）也要已經定下來。 */
+function pgBoot(){
+  pgRestore().catch(() => {});
+  pgBootRead().catch(e => console.info("隨身進度檔：沒有讀到（" + e + "）"));
+}
+setTimeout(pgBoot, 0);
+
+
+/* ════════════════════════════════════════════════════════
+   以下為附加模組 v20（單字卡的鍵盤操作：每一顆鈕都有一個鍵）
+   ════════════════════════════════════════════════════════ */
+/* ══════════════════════════════════════════════════════════
+   附加模組 v20：單字卡的鍵盤操作
+
+   單字卡原本只有兩個鍵：← → 換卡、空白鍵翻面。其餘三件事 —— 發音、
+   隨機跳一個字、標記熟記 —— 非得把手移到滑鼠上按一下不可。背單字是
+   「一張接一張」的節奏，手離開鍵盤一次就斷一次，所以這裡把卡片上每
+   一顆鈕都補上一個鍵：
+
+       ← →     上一個 / 下一個        （原本就有）
+       空白鍵   翻面                   （原本就有）
+       S       唸這個字                按住 Shift 放慢
+       E       唸例句                  按住 Shift 放慢
+       R       隨機
+       K       標記熟記 / 取消熟記
+       ?       收起或展開畫面上那行提示
+
+   ── 鍵盤與滑鼠是同一條路 ────────────────────────────────
+   每一個鍵按下去做的事，就是去按畫面上那顆鈕（btn.click()），不是另外
+   寫一份邏輯。這樣「熟記 +2 XP」「開著只看未熟記時整頁重畫」「發音鍵
+   要攔住冒泡免得把卡片翻面」這些既有行為不必重寫一遍，也就沒有兩邊
+   走針的機會 —— 鍵盤壞掉的唯一可能是那顆鈕本來就壞了。
+   反過來也成立：鈕上用 ::after 標著對應的鍵，看得到才用得到。
+   ::after 是 CSS 畫的，setCard() 改 textContent（標記熟記 ⇄ 取消熟記）
+   不會把它洗掉，所以不必每次換卡都補一次。
+
+   ── 順手修掉一個舊毛病 ──────────────────────────────────
+   全域的鍵盤處理原本沒有看焦點在哪裡。在單字頁的搜尋框裡打一個空白，
+   卡片會翻面，而且空白被 preventDefault 吃掉，根本打不出來；按 ← →
+   是換卡而不是移動游標；在別頁的輸入框打 a–d、1–4 也會被當成作答和
+   選遊戲。補上字母鍵之後這個毛病只會更明顯，所以這裡在捕獲階段先攔
+   一手：焦點落在可以打字的地方時，把這些鍵擋在全域處理之前。
+
+   擋的是傳遞（stopPropagation），不是預設行為 —— 字照樣打得出來。
+   Enter 不擋，因為好幾個輸入框自己接 Enter 送出。選人畫面（v18）蓋著
+   的時候同樣全擋：那時候畫面上根本不是單字卡，不該有鍵在動它。
+   ══════════════════════════════════════════════════════════ */
+
+/* 焦點在這些地方時，全域快捷鍵一律讓路 */
+function kbdTyping(el){
+  if(!el || !el.tagName) return false;
+  if(el.isContentEditable) return true;
+  return /^(input|textarea|select)$/i.test(el.tagName);
+}
+
+/* 全域處理會吃掉的鍵：字母、數字、← →、空白。Enter / Esc / Tab 不在裡面 */
+const KBDSTEAL = /^([a-zA-Z0-9?]|ArrowLeft|ArrowRight| )$/;
+
+/* 單字卡在不在畫面上（多頁版換頁之後就不在了） */
+const kbdOn = () => !!(document.getElementById("flip") && document.getElementById("nextW"));
+
+/* 去按畫面上那顆鈕。按不到就當沒這個鍵。 */
+function kbdHit(id){
+  const b = document.getElementById(id);
+  if(!b || b.disabled) return false;
+  b.click();
+  return true;
+}
+
+/* 發音：按的是 speakBtns() 畫出來的鈕，一組兩顆（正常速度、慢速） */
+function kbdSay(where, slow){
+  const face = document.getElementById(where === "ex" ? "faceBack" : "faceFront");
+  const btns = face ? face.querySelectorAll("[data-say]") : [];
+  if(!btns.length){
+    toast(!TTS.ok ? "這個瀏覽器沒有語音功能"
+                  : where === "ex" ? "這個字沒有例句可以唸" : "這張卡沒有可以唸的字");
+    return;
+  }
+  (slow ? (btns[1] || btns[0]) : btns[0]).click();
+}
+
+/* ── 畫面上的提示 ───────────────────────────────────────── */
+const KBDHINT = [
+  ["← →", "換卡"], ["space", "翻面"], ["S", "發音"],
+  ["E", "唸例句"], ["R", "隨機"], ["K", "標記熟記"],
+];
+function kbdHintHTML(){
+  if(!S.kbdHint) return `<kbd>?</kbd> 鍵盤操作`;
+  return "鍵盤也行："
+    + KBDHINT.map(([k, t]) => `<kbd>${k}</kbd>${t}`).join(" · ")
+    + ` · 按住 <kbd>Shift</kbd> 放慢發音 · <kbd>?</kbd> 收起`;
+}
+/* 這一行自己也是二選一：按 ? 收得起來，用點的也收得起來 */
+function kbdToggleHint(){
+  S.kbdHint = S.kbdHint ? 0 : 1; save();
+  const p = document.getElementById("kbdhint");
+  if(p){
+    p.innerHTML = kbdHintHTML();
+    p.setAttribute("aria-expanded", String(!!S.kbdHint));
+  }
+}
+
+function kbdDeck(){
+  if(!kbdOn() || document.getElementById("kbdhint")) return;
+  /* 鈕上標鍵：只標沒寫在標籤裡的。上一個 / 下一個的標籤本來就有 ← → */
+  [["randW", "R"], ["knowW", "K"]].forEach(([id, key]) => {
+    const b = document.getElementById(id);
+    if(!b) return;
+    b.classList.add("haskey");
+    b.dataset.key = key;
+  });
+  const row = document.getElementById("nextW").closest(".between");
+  if(!row) return;
+  const p = document.createElement("p");
+  p.id = "kbdhint";
+  p.className = "kbdhint";
+  p.setAttribute("role", "button");
+  p.setAttribute("tabindex", "0");
+  p.setAttribute("aria-expanded", String(!!S.kbdHint));
+  p.innerHTML = kbdHintHTML();
+  p.onclick = kbdToggleHint;
+  p.onkeydown = e => { if(e.key === "Enter" || e.key === " "){ e.preventDefault(); kbdToggleHint(); } };
+  row.after(p);
+}
+
+const _vocab20 = VIEWS.vocab;
+VIEWS.vocab = () => { _vocab20(); kbdDeck(); };
+
+/* ── 鍵盤 ───────────────────────────────────────────────
+   捕獲階段：要排在基底那個 document 的 keydown 之前，才擋得住它。 */
+document.addEventListener("keydown", e => {
+  if(e.metaKey || e.ctrlKey || e.altKey) return;
+
+  /* 在輸入框裡打字、或選人畫面蓋著的時候，全域快捷鍵一律讓路 */
+  if(kbdTyping(e.target) || document.getElementById("ulock")){
+    if(KBDSTEAL.test(e.key)) e.stopPropagation();
+    return;
+  }
+  if(!kbdOn()) return;
+
+  const take = () => { e.preventDefault(); e.stopPropagation(); };
+  if(e.key === "?"){ take(); kbdToggleHint(); return; }
+
+  switch(e.key.length === 1 ? e.key.toUpperCase() : e.key){
+    case "S": take(); kbdSay("word", e.shiftKey); return;
+    case "E": take(); kbdSay("ex", e.shiftKey); return;
+    case "R": take(); kbdHit("randW"); return;
+    case "K": take(); kbdHit("knowW"); return;
+  }
+}, true);
+
+function migrate20(){
+  if(S.kbdHint === undefined) S.kbdHint = 1;
+  save();
+}
+
+
 /* ══════════════════════════════════════════════════════════
    啟動
    ══════════════════════════════════════════════════════════ */
@@ -34774,6 +35840,8 @@ migrate10();
 migrate12();
 migrate15();
 migrate17();
+migrate19();
+migrate20();
 uReady();
 if(S.theme) document.documentElement.setAttribute("data-theme", S.theme);
 paintRail();
