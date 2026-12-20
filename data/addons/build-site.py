@@ -110,7 +110,7 @@ wr(os.path.join(ASSETS, "vocab-stub.js"),
 
 PAGE_TMPL = u"""<meta charset="utf-8">
 <title>%(title)s · 英文練功房</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 %(links)s
 <link rel="stylesheet" href="assets/app.css">
 

@@ -77,6 +77,8 @@ portable = rd(os.path.join(HERE, "lab-portable.js"))
 css18   = rd(os.path.join(HERE, "lab-users.css"))
 keys    = rd(os.path.join(HERE, "lab-keys.js"))
 css20   = rd(os.path.join(HERE, "lab-keys.css"))
+mobile  = rd(os.path.join(HERE, "lab-mobile.js"))
+css21   = rd(os.path.join(HERE, "lab-mobile.css"))
 
 # ── 3. v3 的資料層 ────────────────────────────────────────
 phrases = {
@@ -154,12 +156,19 @@ if "charset" not in src[:400].lower():
     assert src.startswith("<title>")
     src = '<meta charset="utf-8">\n' + src
 
+# v21：沒有 viewport，手機會把整頁當成 980px 寬的桌機版縮小顯示。
+# viewport-fit=cover 讓 lab-mobile.css 的 env(safe-area-inset-*) 在 iPhone 上有值。
+if "viewport" not in src[:600]:
+    assert src.count("</title>\n") == 1
+    src = src.replace("</title>\n", "</title>\n<meta name=\"viewport\" "
+                      "content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n", 1)
+
 # ── 5. CSS 插在 </style> 前 ───────────────────────────────
 assert src.count("</style>") == 1
 src = src.replace("</style>", "\n" + css + "\n" + css3 + "\n" + css4
                   + "\n" + css5 + "\n" + css6 + "\n" + css8 + "\n" + css9
                   + "\n" + css10 + "\n" + css12 + "\n" + css15 + "\n" + css17
-                  + "\n" + css18 + "\n" + css20 + "\n</style>")
+                  + "\n" + css18 + "\n" + css20 + "\n" + css21 + "\n</style>")
 
 # ── 6. 導覽列 ─────────────────────────────────────────────
 def navbtn(view, label, path):
@@ -452,7 +461,11 @@ block = ("/* ══════════════════════�
          + "/* ════════════════════════════════════════════════════════\n"
            "   以下為附加模組 v20（單字卡的鍵盤操作：每一顆鈕都有一個鍵）\n"
            "   ════════════════════════════════════════════════════════ */\n"
-         + keys + "\n\n")
+         + keys + "\n\n"
+         + "/* ════════════════════════════════════════════════════════\n"
+           "   以下為附加模組 v21（手機與平板版面：底部分頁列＋側邊抽屜）\n"
+           "   ════════════════════════════════════════════════════════ */\n"
+         + mobile + "\n\n")
 src = src.replace(marker, block + marker)
 
 assert src.count("\nload();\n") == 1

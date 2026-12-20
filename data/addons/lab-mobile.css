@@ -1,0 +1,108 @@
+/* ── v21：手機與平板版面 ─────────────────────────────────
+   桌機（> 1100px）完全不變。
+   平板（761–1100px）側邊欄收窄、內容留白縮一點。
+   手機（≤ 760px）：上方一條品牌列＋連續天數／XP；下方五格分頁列
+   （總覽、單字、練習、複習、全部）；「全部」打開側邊抽屜，
+   裡面是完整導覽、目前使用者、切換配色。
+   ──────────────────────────────────────────────────────── */
+html{-webkit-text-size-adjust:100%; text-size-adjust:100%}
+.mbar,.mtabs,.mscrim{display:none}
+
+/* 觸控裝置：按鈕不能小到手指按不準 */
+@media (pointer:coarse){
+  .nav button{padding:11px 12px}
+  .btn{min-height:42px}
+  .btn.sm{min-height:36px}
+  button,a,[data-game]{-webkit-tap-highlight-color:transparent}
+}
+
+/* ── 平板 ── */
+@media (min-width:761px) and (max-width:1100px){
+  .shell{grid-template-columns:200px minmax(0,1fr)}
+  .rail{padding:22px 12px; gap:22px}
+  .brand b{font-size:21px}
+  main{padding:26px 24px 80px}
+}
+
+/* ── 手機 ── */
+@media (max-width:760px){
+  /* 側邊欄改成從左邊滑出的抽屜（蓋掉 760px 舊版那條擠成一排的底部列） */
+  .rail{
+    position:fixed; top:0; bottom:0; left:0; right:auto; z-index:56;
+    width:min(300px, 86vw); height:100%; height:100dvh;
+    flex-direction:column; align-items:stretch; gap:22px;
+    padding:calc(22px + env(safe-area-inset-top)) 14px calc(22px + env(safe-area-inset-bottom))
+            max(14px, env(safe-area-inset-left));
+    border-top:0; border-right:1px solid var(--line);
+    overflow-y:auto; overscroll-behavior:contain;
+    box-shadow:0 0 48px rgba(0,0,0,.22);
+    transform:translateX(-104%); visibility:hidden;
+    transition:transform .26s cubic-bezier(.2,.7,.3,1), visibility 0s .26s;
+  }
+  html.mnav-open .rail{transform:none; visibility:visible; transition:transform .26s cubic-bezier(.2,.7,.3,1)}
+  .brand,.railfoot{display:flex}
+  .nav-en{display:block}
+  .nav{flex-direction:column; width:auto; justify-content:flex-start}
+  .nav button{flex-direction:row; gap:12px; font-size:15px; padding:11px 12px; align-items:center}
+
+  .mscrim{
+    display:block; position:fixed; inset:0; z-index:55; background:rgba(6,20,18,.42);
+    opacity:0; pointer-events:none; transition:opacity .26s;
+  }
+  html.mnav-open .mscrim{opacity:1; pointer-events:auto}
+  html.mnav-open body{overflow:hidden}
+
+  /* 上方品牌列：跟著頁面捲走，不佔閱讀空間 */
+  .mbar{
+    display:flex; align-items:center; justify-content:space-between; gap:12px;
+    padding:calc(12px + env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 12px max(16px, env(safe-area-inset-left));
+    background:var(--card); border-bottom:1px solid var(--line);
+  }
+  .mbrand{font-family:var(--f-display); font-weight:600; font-size:19px; letter-spacing:-.01em; line-height:1.2}
+  .mstat{display:flex; gap:8px; flex:none}
+  .mstat span{
+    display:inline-flex; align-items:baseline; gap:5px; border:1px solid var(--line); border-radius:999px;
+    padding:3px 10px; background:var(--card-2);
+    font-family:var(--f-mono); font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);
+  }
+  .mstat b{font-size:13px; font-weight:600; letter-spacing:0; color:var(--ink); font-variant-numeric:tabular-nums}
+
+  /* 下方分頁列 */
+  .mtabs{
+    display:grid; grid-template-columns:repeat(5,minmax(0,1fr));
+    position:fixed; left:0; right:0; bottom:0; z-index:50;
+    background:var(--card);
+    background:color-mix(in srgb, var(--card) 90%, transparent);
+    -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px);
+    border-top:1px solid var(--line);
+    padding:5px max(4px, env(safe-area-inset-right)) calc(5px + env(safe-area-inset-bottom)) max(4px, env(safe-area-inset-left));
+  }
+  .mtabs button{
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px;
+    min-height:54px; padding:4px 2px; background:none; border:0; border-radius:var(--r);
+    color:var(--ink-faint); font-family:var(--f-body); font-size:11px; line-height:1.2; cursor:pointer;
+  }
+  .mtabs .tpill{
+    display:flex; align-items:center; justify-content:center; width:52px; height:28px; border-radius:999px;
+    transition:background .16s;
+  }
+  .mtabs .ico{width:21px; height:21px; stroke:currentColor; fill:none; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round}
+  .mtabs button[aria-current="page"]{color:var(--accent); font-weight:500}
+  .mtabs button[aria-current="page"] .tpill{background:var(--accent-wash)}
+
+  /* 內容區 */
+  main{
+    padding:20px max(16px, env(safe-area-inset-right)) calc(92px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  .topbar{gap:14px; margin-bottom:18px}
+  .card{padding:16px}
+  .card.tick::before{left:16px; right:16px}
+  .levels{width:100%}
+  .levels button{flex:1 1 0; min-width:0; padding:9px 6px 10px}
+  .rootgrid{grid-template-columns:minmax(0,1fr)}
+  .toast{bottom:calc(84px + env(safe-area-inset-bottom)); max-width:calc(100vw - 32px)}
+
+  /* iOS 在字小於 16px 的輸入框聚焦時會自動放大整頁 */
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]),
+  textarea, select{font-size:16px}
+}
